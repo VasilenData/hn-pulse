@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:31:27+00:00",
+ "generated_at": "2026-11-29T17:54:24+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -220,24 +220,24 @@
   },
   {
    "day": "2026-11-29",
-   "snapshots": 1,
-   "distinct_stories": 100,
-   "avg_score": 175.9,
-   "avg_comments": 73.8
+   "snapshots": 2,
+   "distinct_stories": 140,
+   "avg_score": 184.5,
+   "avg_comments": 76.9
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 264,
-   "avg_peak_score": 146.0,
-   "total_comments": 16106
+   "stories": 269,
+   "avg_peak_score": 146.7,
+   "total_comments": 16544
   },
   {
    "domain": "twitter.com",
-   "stories": 57,
-   "avg_peak_score": 168.1,
-   "total_comments": 5478
+   "stories": 59,
+   "avg_peak_score": 175.6,
+   "total_comments": 5873
   },
   {
    "domain": "nytimes.com",
@@ -259,9 +259,9 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 35,
-   "avg_peak_score": 82.7,
-   "total_comments": 950
+   "stories": 36,
+   "avg_peak_score": 88.4,
+   "total_comments": 1036
   },
   {
    "domain": "arstechnica.com",
@@ -306,10 +306,10 @@
    "total_comments": 1118
   },
   {
-   "domain": "tomshardware.com",
-   "stories": 17,
-   "avg_peak_score": 88.2,
-   "total_comments": 570
+   "domain": "ft.com",
+   "stories": 18,
+   "avg_peak_score": 76.9,
+   "total_comments": 794
   },
   {
    "domain": "bloomberg.com",
@@ -322,37 +322,37 @@
   {
    "posted_hour_utc": 0,
    "stories": 116,
-   "avg_peak_score": 103.6
+   "avg_peak_score": 104.3
   },
   {
    "posted_hour_utc": 1,
    "stories": 100,
-   "avg_peak_score": 116.7
+   "avg_peak_score": 119.0
   },
   {
    "posted_hour_utc": 2,
    "stories": 102,
-   "avg_peak_score": 125.7
+   "avg_peak_score": 128.3
   },
   {
    "posted_hour_utc": 3,
    "stories": 110,
-   "avg_peak_score": 113.6
+   "avg_peak_score": 114.7
   },
   {
    "posted_hour_utc": 4,
-   "stories": 78,
-   "avg_peak_score": 122.2
+   "stories": 79,
+   "avg_peak_score": 121.5
   },
   {
    "posted_hour_utc": 5,
-   "stories": 87,
-   "avg_peak_score": 109.2
+   "stories": 88,
+   "avg_peak_score": 109.0
   },
   {
    "posted_hour_utc": 6,
-   "stories": 53,
-   "avg_peak_score": 162.2
+   "stories": 54,
+   "avg_peak_score": 164.3
   },
   {
    "posted_hour_utc": 7,
@@ -361,58 +361,58 @@
   },
   {
    "posted_hour_utc": 8,
-   "stories": 58,
-   "avg_peak_score": 132.5
+   "stories": 62,
+   "avg_peak_score": 127.7
   },
   {
    "posted_hour_utc": 9,
-   "stories": 77,
-   "avg_peak_score": 156.4
+   "stories": 78,
+   "avg_peak_score": 154.6
   },
   {
    "posted_hour_utc": 10,
-   "stories": 80,
-   "avg_peak_score": 218.4
+   "stories": 83,
+   "avg_peak_score": 218.2
   },
   {
    "posted_hour_utc": 11,
-   "stories": 101,
-   "avg_peak_score": 195.4
+   "stories": 102,
+   "avg_peak_score": 195.9
   },
   {
    "posted_hour_utc": 12,
-   "stories": 118,
-   "avg_peak_score": 190.2
+   "stories": 120,
+   "avg_peak_score": 188.3
   },
   {
    "posted_hour_utc": 13,
-   "stories": 148,
-   "avg_peak_score": 180.1
+   "stories": 150,
+   "avg_peak_score": 179.8
   },
   {
    "posted_hour_utc": 14,
-   "stories": 215,
-   "avg_peak_score": 177.9
+   "stories": 222,
+   "avg_peak_score": 176.2
   },
   {
    "posted_hour_utc": 15,
-   "stories": 262,
-   "avg_peak_score": 151.8
+   "stories": 266,
+   "avg_peak_score": 151.1
   },
   {
    "posted_hour_utc": 16,
-   "stories": 211,
-   "avg_peak_score": 156.9
+   "stories": 217,
+   "avg_peak_score": 153.1
   },
   {
    "posted_hour_utc": 17,
-   "stories": 234,
-   "avg_peak_score": 184.2
+   "stories": 238,
+   "avg_peak_score": 182.0
   },
   {
    "posted_hour_utc": 18,
-   "stories": 226,
-   "avg_peak_score": 167.3
+   "stories": 228,
+   "avg_peak_score": 166.2
   },
   {
    "posted_hour_utc": 19,
@@ -422,324 +422,324 @@
   {
    "posted_hour_utc": 20,
    "stories": 216,
-   "avg_peak_score": 115.5
+   "avg_peak_score": 117.2
   },
   {
    "posted_hour_utc": 21,
    "stories": 192,
-   "avg_peak_score": 169.9
+   "avg_peak_score": 171.4
   },
   {
    "posted_hour_utc": 22,
    "stories": 174,
-   "avg_peak_score": 128.7
+   "avg_peak_score": 129.3
   },
   {
    "posted_hour_utc": 23,
    "stories": 146,
-   "avg_peak_score": 130.7
+   "avg_peak_score": 130.8
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50684400,
-   "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-   "domain": "attentionshoppers.net",
-   "score": 217,
-   "comments": 61,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689903,
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "domain": "arxiv.org",
+   "score": 67,
+   "comments": 13,
+   "author": "hvp1621",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 2,
-   "story_id": 50685334,
-   "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-   "domain": "johngustafson.net",
-   "score": 26,
+   "story_id": 50689816,
+   "title": "If you want failover to work well, use it often",
+   "domain": "bencane.com",
+   "score": 32,
    "comments": 5,
-   "author": "xenophonf",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "author": "madflojo",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 3,
-   "story_id": 50656350,
-   "title": "People who refuse to let their gadgets die",
-   "domain": "theatlantic.com",
-   "score": 27,
-   "comments": 16,
-   "author": "FinnLobsien",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50687538,
+   "title": "Your family should have a shared two-factor authentication code",
+   "domain": "shkspr.mobi",
+   "score": 187,
+   "comments": 65,
+   "author": "robin_reala",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 4,
-   "story_id": 50641990,
-   "title": "Optimizing Rustc's next trait solver",
-   "domain": "donsz.nl",
-   "score": 90,
-   "comments": 6,
-   "author": "g0xA52A2A",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50686688,
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "domain": "github.com",
+   "score": 468,
+   "comments": 227,
+   "author": "bloopernova",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 5,
-   "story_id": 50682659,
-   "title": "PocketBase has moved off GitHub",
+   "story_id": 50687448,
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
    "domain": "github.com",
-   "score": 290,
-   "comments": 122,
-   "author": "p2detar",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "score": 125,
+   "comments": 41,
+   "author": "frostbyte7",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 6,
-   "story_id": 50681616,
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "domain": "tinysfo.com",
-   "score": 438,
-   "comments": 127,
-   "author": "eiiot",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50678242,
+   "title": "An exhaustive review of design tool hover areas",
+   "domain": "tldraw.dev",
+   "score": 89,
+   "comments": 11,
+   "author": "bpierre",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 7,
-   "story_id": 50683972,
-   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-   "domain": "adamgreenough.net",
-   "score": 65,
-   "comments": 24,
-   "author": "xadz",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689469,
+   "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+   "domain": "bbenchoff.com",
+   "score": 17,
+   "comments": 10,
+   "author": "wanderingjew",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 8,
-   "story_id": 50682381,
-   "title": "The importance of understanding what the fuck is going on",
-   "domain": "blog.jsbarretto.com",
-   "score": 312,
-   "comments": 191,
-   "author": "notfried",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689389,
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "domain": "torrentfreak.com",
+   "score": 60,
+   "comments": 9,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 9,
-   "story_id": 50685105,
-   "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-   "domain": "github.com",
-   "score": 21,
-   "comments": 5,
-   "author": "petabyt",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50665337,
+   "title": "The Math Behind Counter-Strike Surfing",
+   "domain": "healeycodes.com",
+   "score": 116,
+   "comments": 19,
+   "author": "v3gas",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 10,
-   "story_id": 50685643,
-   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-   "domain": "arxiv.org",
-   "score": 5,
-   "comments": 1,
-   "author": "peter_d_sherman",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50678153,
+   "title": "Disk Utility needs loving care and attention",
+   "domain": "eclecticlight.co",
+   "score": 123,
+   "comments": 78,
+   "author": "zdw",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 11,
-   "story_id": 50681509,
-   "title": "Gmail \"Send as\" ends January 2027",
-   "domain": "emailfa.st",
-   "score": 384,
-   "comments": 216,
-   "author": "tombakerbuilds",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50685643,
+   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+   "domain": "arxiv.org",
+   "score": 185,
+   "comments": 56,
+   "author": "peter_d_sherman",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 12,
-   "story_id": 50636799,
-   "title": "The Rise of Low Precision Floating Point",
-   "domain": "arxiv.org",
-   "score": 25,
-   "comments": 4,
-   "author": "matt_d",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50688934,
+   "title": "Perplexity and Cloudflare decision models carry China bias",
+   "domain": "hirundo.io",
+   "score": 73,
+   "comments": 46,
+   "author": "mishana4life",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 13,
-   "story_id": 50678901,
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "domain": "twitter.com",
-   "score": 793,
-   "comments": 321,
-   "author": "tosh",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689083,
+   "title": "A portable SCTP userland stack",
+   "domain": "github.com",
+   "score": 12,
+   "comments": 7,
+   "author": "mococa",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 14,
-   "story_id": 50646798,
-   "title": "Guitar Hero, but for Hand Bells",
-   "domain": "dingdonghero.com",
-   "score": 18,
-   "comments": 2,
-   "author": "devbytes",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50686078,
+   "title": "Get a Cable Modem Go to Jail (1999)",
+   "domain": "telecom.csail.mit.edu",
+   "score": 137,
+   "comments": 67,
+   "author": "romania1",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 15,
-   "story_id": 50679708,
-   "title": "Computer Disease (2020)",
-   "domain": "blog.adafruit.com",
-   "score": 233,
-   "comments": 90,
-   "author": "jvanderbot",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50684400,
+   "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+   "domain": "attentionshoppers.net",
+   "score": 438,
+   "comments": 128,
+   "author": "ChrisArchitect",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 16,
-   "story_id": 50683945,
-   "title": "Cryptography Incident Review Group",
-   "domain": "cirg.org",
-   "score": 57,
-   "comments": 22,
-   "author": "heavensteeth",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689977,
+   "title": "Building an Unpopular World",
+   "domain": "writingruxandrabio.com",
+   "score": 3,
+   "comments": 1,
+   "author": "Luc",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 17,
-   "story_id": 50676723,
-   "title": "Audible removes download option for purchased audiobooks",
-   "domain": "consumerrights.wiki",
-   "score": 1289,
-   "comments": 479,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50687017,
+   "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+   "domain": "danilafe.com",
+   "score": 56,
+   "comments": 22,
+   "author": "mpweiher",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 18,
-   "story_id": 50683565,
-   "title": "Lua as a Query Language",
-   "domain": "remy.wang",
-   "score": 60,
-   "comments": 17,
-   "author": "remywang",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50652028,
+   "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+   "domain": "akkartik.name",
+   "score": 96,
+   "comments": 50,
+   "author": "akkartik",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 19,
-   "story_id": 50651289,
-   "title": "Doug Lea's Malloc",
-   "domain": "gee.cs.oswego.edu",
-   "score": 29,
-   "comments": 12,
-   "author": "grep_it",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50651729,
+   "title": "Study explains why radiation-triggered failures occur in electronics",
+   "domain": "news.ncsu.edu",
+   "score": 11,
+   "comments": 2,
+   "author": "giuliomagnifico",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 20,
-   "story_id": 50682132,
-   "title": "Show HN: Archive95, an independent archive of the early web",
-   "domain": "archive95.net",
-   "score": 96,
-   "comments": 13,
-   "author": "WumboSpasm",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50669961,
+   "title": "An open-source version of z-biotics",
+   "domain": "oliviali.me",
+   "score": 3,
+   "comments": 0,
+   "author": "nharada",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 21,
-   "story_id": 50659844,
-   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-   "domain": "spectrum.ieee.org",
-   "score": 46,
-   "comments": 8,
-   "author": "dverlaeckt80",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50683972,
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "domain": "adamgreenough.net",
+   "score": 222,
+   "comments": 104,
+   "author": "xadz",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 22,
-   "story_id": 50680175,
-   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-   "domain": "earthquake.usgs.gov",
-   "score": 188,
-   "comments": 119,
-   "author": "dboreham",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50689523,
+   "title": "Spectral imaging through time \u2013 Elad Orbach",
+   "domain": "eladorbach.com",
+   "score": 5,
+   "comments": 0,
+   "author": "rbanffy",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 23,
-   "story_id": 50685172,
-   "title": "An Update from Lapham's Quarterly",
-   "domain": "laphamsquarterly.substack.com",
-   "score": 26,
-   "comments": 0,
-   "author": "m-hodges",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50629853,
+   "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+   "domain": "hashbangcode.com",
+   "score": 138,
+   "comments": 88,
+   "author": "speckx",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 24,
-   "story_id": 50682897,
-   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "story_id": 50667154,
+   "title": "Torqwave \u2013 Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
    "domain": "github.com",
-   "score": 72,
-   "comments": 13,
-   "author": "uptownhr",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "score": 30,
+   "comments": 11,
+   "author": "hjm",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 25,
-   "story_id": 50658063,
-   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-   "domain": "rishigoomar.com",
-   "score": 97,
-   "comments": 24,
-   "author": "rgoomar",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50681616,
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "domain": "tinysfo.com",
+   "score": 540,
+   "comments": 163,
+   "author": "eiiot",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 26,
-   "story_id": 50684792,
-   "title": "Hacker Laws",
-   "domain": "github.com",
-   "score": 19,
-   "comments": 2,
-   "author": "Olshansky",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50681509,
+   "title": "Gmail \"Send as\" ends January 2027",
+   "domain": "emailfa.st",
+   "score": 550,
+   "comments": 293,
+   "author": "tombakerbuilds",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 27,
-   "story_id": 50642567,
-   "title": "Tilapia are multi-jawed monsters",
-   "domain": "signoregalilei.com",
-   "score": 77,
-   "comments": 23,
-   "author": "surprisetalk",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50641990,
+   "title": "Optimizing Rustc's next trait solver",
+   "domain": "donsz.nl",
+   "score": 195,
+   "comments": 29,
+   "author": "g0xA52A2A",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 28,
-   "story_id": 50637487,
-   "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-   "domain": "sega-dreamcast-info.com",
-   "score": 105,
-   "comments": 38,
-   "author": "zdw",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50687944,
+   "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+   "domain": "constructionenquirer.com",
+   "score": 8,
+   "comments": 0,
+   "author": "edent",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 29,
-   "story_id": 50681878,
-   "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-   "domain": "allthingsdistributed.com",
-   "score": 82,
-   "comments": 30,
-   "author": "simonebrunozzi",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50686603,
+   "title": "Domes",
+   "domain": "shelterpub.com",
+   "score": 36,
+   "comments": 11,
+   "author": "tosh",
+   "snapshot_at": "2026-11-29T17:54:18"
   },
   {
    "rank": 30,
-   "story_id": 50676390,
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "domain": "xinyadu.github.io",
-   "score": 961,
-   "comments": 375,
-   "author": "abedelez",
-   "snapshot_at": "2026-11-29T07:31:20"
+   "story_id": 50682659,
+   "title": "PocketBase has moved off GitHub",
+   "domain": "github.com",
+   "score": 382,
+   "comments": 208,
+   "author": "p2detar",
+   "snapshot_at": "2026-11-29T17:54:18"
   }
  ],
  "quality": {
@@ -756,10 +756,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 11295,
-   "fct_stories": 3374
+   "stg_snapshots": 11395,
+   "fct_stories": 3413
   },
-  "newest_snapshot_at": "2026-11-29T07:31:20+00:00",
+  "newest_snapshot_at": "2026-11-29T17:54:18+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
