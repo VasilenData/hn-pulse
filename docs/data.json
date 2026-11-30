@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:54:24+00:00",
+ "generated_at": "2026-11-30T00:21:05+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -224,20 +224,27 @@
    "distinct_stories": 140,
    "avg_score": 184.5,
    "avg_comments": 76.9
+  },
+  {
+   "day": "2026-11-30",
+   "snapshots": 1,
+   "distinct_stories": 100,
+   "avg_score": 149.5,
+   "avg_comments": 63.9
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 269,
-   "avg_peak_score": 146.7,
-   "total_comments": 16544
+   "stories": 273,
+   "avg_peak_score": 146.5,
+   "total_comments": 16842
   },
   {
    "domain": "twitter.com",
-   "stories": 59,
-   "avg_peak_score": 175.6,
-   "total_comments": 5873
+   "stories": 61,
+   "avg_peak_score": 171.2,
+   "total_comments": 5896
   },
   {
    "domain": "nytimes.com",
@@ -260,8 +267,8 @@
   {
    "domain": "arxiv.org",
    "stories": 36,
-   "avg_peak_score": 88.4,
-   "total_comments": 1036
+   "avg_peak_score": 93.0,
+   "total_comments": 1098
   },
   {
    "domain": "arstechnica.com",
@@ -322,37 +329,37 @@
   {
    "posted_hour_utc": 0,
    "stories": 116,
-   "avg_peak_score": 104.3
+   "avg_peak_score": 104.4
   },
   {
    "posted_hour_utc": 1,
    "stories": 100,
-   "avg_peak_score": 119.0
+   "avg_peak_score": 119.8
   },
   {
    "posted_hour_utc": 2,
    "stories": 102,
-   "avg_peak_score": 128.3
+   "avg_peak_score": 129.0
   },
   {
    "posted_hour_utc": 3,
    "stories": 110,
-   "avg_peak_score": 114.7
+   "avg_peak_score": 114.9
   },
   {
    "posted_hour_utc": 4,
-   "stories": 79,
-   "avg_peak_score": 121.5
+   "stories": 80,
+   "avg_peak_score": 120.2
   },
   {
    "posted_hour_utc": 5,
    "stories": 88,
-   "avg_peak_score": 109.0
+   "avg_peak_score": 109.6
   },
   {
    "posted_hour_utc": 6,
    "stories": 54,
-   "avg_peak_score": 164.3
+   "avg_peak_score": 165.8
   },
   {
    "posted_hour_utc": 7,
@@ -362,7 +369,7 @@
   {
    "posted_hour_utc": 8,
    "stories": 62,
-   "avg_peak_score": 127.7
+   "avg_peak_score": 128.7
   },
   {
    "posted_hour_utc": 9,
@@ -372,374 +379,374 @@
   {
    "posted_hour_utc": 10,
    "stories": 83,
-   "avg_peak_score": 218.2
+   "avg_peak_score": 221.6
   },
   {
    "posted_hour_utc": 11,
-   "stories": 102,
-   "avg_peak_score": 195.9
+   "stories": 103,
+   "avg_peak_score": 194.9
   },
   {
    "posted_hour_utc": 12,
    "stories": 120,
-   "avg_peak_score": 188.3
+   "avg_peak_score": 189.5
   },
   {
    "posted_hour_utc": 13,
-   "stories": 150,
-   "avg_peak_score": 179.8
+   "stories": 151,
+   "avg_peak_score": 180.0
   },
   {
    "posted_hour_utc": 14,
-   "stories": 222,
-   "avg_peak_score": 176.2
+   "stories": 223,
+   "avg_peak_score": 176.4
   },
   {
    "posted_hour_utc": 15,
-   "stories": 266,
-   "avg_peak_score": 151.1
+   "stories": 267,
+   "avg_peak_score": 151.4
   },
   {
    "posted_hour_utc": 16,
    "stories": 217,
-   "avg_peak_score": 153.1
+   "avg_peak_score": 154.4
   },
   {
    "posted_hour_utc": 17,
-   "stories": 238,
-   "avg_peak_score": 182.0
+   "stories": 240,
+   "avg_peak_score": 183.3
   },
   {
    "posted_hour_utc": 18,
-   "stories": 228,
-   "avg_peak_score": 166.2
+   "stories": 237,
+   "avg_peak_score": 165.1
   },
   {
    "posted_hour_utc": 19,
-   "stories": 210,
-   "avg_peak_score": 160.9
+   "stories": 215,
+   "avg_peak_score": 157.6
   },
   {
    "posted_hour_utc": 20,
-   "stories": 216,
-   "avg_peak_score": 117.2
+   "stories": 222,
+   "avg_peak_score": 116.0
   },
   {
    "posted_hour_utc": 21,
-   "stories": 192,
-   "avg_peak_score": 171.4
+   "stories": 196,
+   "avg_peak_score": 169.6
   },
   {
    "posted_hour_utc": 22,
-   "stories": 174,
-   "avg_peak_score": 129.3
+   "stories": 176,
+   "avg_peak_score": 128.5
   },
   {
    "posted_hour_utc": 23,
-   "stories": 146,
-   "avg_peak_score": 130.8
+   "stories": 156,
+   "avg_peak_score": 124.2
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50689903,
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "domain": "arxiv.org",
-   "score": 67,
-   "comments": 13,
-   "author": "hvp1621",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50692564,
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "domain": "github.com",
+   "score": 259,
+   "comments": 151,
+   "author": "nettlin",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 2,
-   "story_id": 50689816,
-   "title": "If you want failover to work well, use it often",
-   "domain": "bencane.com",
-   "score": 32,
-   "comments": 5,
-   "author": "madflojo",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693315,
+   "title": "Banned from Google?",
+   "domain": "bannedfromgoogle.com",
+   "score": 122,
+   "comments": 54,
+   "author": "ondas",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 3,
-   "story_id": 50687538,
-   "title": "Your family should have a shared two-factor authentication code",
-   "domain": "shkspr.mobi",
-   "score": 187,
-   "comments": 65,
-   "author": "robin_reala",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50690685,
+   "title": "Why I can't sell you a \u20ac1 email inbox",
+   "domain": "jannis.io",
+   "score": 621,
+   "comments": 301,
+   "author": "amaccuish",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 4,
-   "story_id": 50686688,
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "domain": "github.com",
-   "score": 468,
-   "comments": 227,
-   "author": "bloopernova",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693326,
+   "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+   "domain": "researchgate.net",
+   "score": 55,
+   "comments": 13,
+   "author": "simonebrunozzi",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 5,
-   "story_id": 50687448,
-   "title": "Borland's DOS compilers, rebuilt from their own binaries",
-   "domain": "github.com",
-   "score": 125,
-   "comments": 41,
-   "author": "frostbyte7",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693623,
+   "title": "Cyanobacterium can adapt to simulated Martian conditions",
+   "domain": "bioengineer.org",
+   "score": 19,
+   "comments": 1,
+   "author": "hackthemack",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 6,
-   "story_id": 50678242,
-   "title": "An exhaustive review of design tool hover areas",
-   "domain": "tldraw.dev",
-   "score": 89,
+   "story_id": 50693649,
+   "title": "Claude and I Found a Dwarf Planet Candidate",
+   "domain": "joshuawolk.com",
+   "score": 22,
    "comments": 11,
-   "author": "bpierre",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "author": "nhatcher",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 7,
-   "story_id": 50689469,
-   "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-   "domain": "bbenchoff.com",
-   "score": 17,
-   "comments": 10,
-   "author": "wanderingjew",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50689816,
+   "title": "If you want failover to work well, use it often",
+   "domain": "bencane.com",
+   "score": 270,
+   "comments": 68,
+   "author": "madflojo",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 8,
-   "story_id": 50689389,
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "domain": "torrentfreak.com",
-   "score": 60,
-   "comments": 9,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693617,
+   "title": "Self-hosted software development factory",
+   "domain": "kudmitry.com",
+   "score": 14,
+   "comments": 5,
+   "author": "ingve",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 9,
-   "story_id": 50665337,
-   "title": "The Math Behind Counter-Strike Surfing",
-   "domain": "healeycodes.com",
-   "score": 116,
-   "comments": 19,
-   "author": "v3gas",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50689903,
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "domain": "arxiv.org",
+   "score": 183,
+   "comments": 67,
+   "author": "hvp1621",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 10,
-   "story_id": 50678153,
-   "title": "Disk Utility needs loving care and attention",
-   "domain": "eclecticlight.co",
-   "score": 123,
-   "comments": 78,
-   "author": "zdw",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693569,
+   "title": "Post-Quantum Encryption Adoption",
+   "domain": "radar.cloudflare.com",
+   "score": 8,
+   "comments": 0,
+   "author": "mfiguiere",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 11,
-   "story_id": 50685643,
-   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-   "domain": "arxiv.org",
-   "score": 185,
-   "comments": 56,
-   "author": "peter_d_sherman",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50690043,
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "domain": "expressvpn.com",
+   "score": 178,
+   "comments": 89,
+   "author": "basilgohar",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 12,
-   "story_id": 50688934,
-   "title": "Perplexity and Cloudflare decision models carry China bias",
-   "domain": "hirundo.io",
-   "score": 73,
-   "comments": 46,
-   "author": "mishana4life",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693574,
+   "title": "Increased Capacity Amplifies Direction",
+   "domain": "oak.ninja",
+   "score": 11,
+   "comments": 3,
+   "author": "OakNinja",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 13,
-   "story_id": 50689083,
-   "title": "A portable SCTP userland stack",
+   "story_id": 50686688,
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "domain": "github.com",
-   "score": 12,
-   "comments": 7,
-   "author": "mococa",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "score": 585,
+   "comments": 291,
+   "author": "bloopernova",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 14,
-   "story_id": 50686078,
-   "title": "Get a Cable Modem Go to Jail (1999)",
-   "domain": "telecom.csail.mit.edu",
-   "score": 137,
-   "comments": 67,
-   "author": "romania1",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50690267,
+   "title": "Microplastics in household dust",
+   "domain": "idw-online.de",
+   "score": 126,
+   "comments": 141,
+   "author": "randycupertino",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 15,
-   "story_id": 50684400,
-   "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-   "domain": "attentionshoppers.net",
-   "score": 438,
-   "comments": 128,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50692592,
+   "title": "The End of Robot Learning and the Last Research Agenda",
+   "domain": "vedder.io",
+   "score": 29,
+   "comments": 13,
+   "author": "gmays",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 16,
-   "story_id": 50689977,
-   "title": "Building an Unpopular World",
-   "domain": "writingruxandrabio.com",
-   "score": 3,
-   "comments": 1,
-   "author": "Luc",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50690404,
+   "title": "Underrated reasons to be thankful VI",
+   "domain": "dynomight.net",
+   "score": 117,
+   "comments": 39,
+   "author": "Curiositry",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 17,
-   "story_id": 50687017,
-   "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-   "domain": "danilafe.com",
-   "score": 56,
-   "comments": 22,
-   "author": "mpweiher",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50693390,
+   "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+   "domain": "github.com",
+   "score": 8,
+   "comments": 1,
+   "author": "oxydizer",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 18,
-   "story_id": 50652028,
-   "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-   "domain": "akkartik.name",
-   "score": 96,
-   "comments": 50,
-   "author": "akkartik",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50671342,
+   "title": "So, I rewrote my game in C3",
+   "domain": "madrigalgames.com",
+   "score": 9,
+   "comments": 0,
+   "author": "lerno",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 19,
-   "story_id": 50651729,
-   "title": "Study explains why radiation-triggered failures occur in electronics",
-   "domain": "news.ncsu.edu",
-   "score": 11,
-   "comments": 2,
-   "author": "giuliomagnifico",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50687448,
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "domain": "github.com",
+   "score": 191,
+   "comments": 76,
+   "author": "frostbyte7",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 20,
-   "story_id": 50669961,
-   "title": "An open-source version of z-biotics",
-   "domain": "oliviali.me",
-   "score": 3,
-   "comments": 0,
-   "author": "nharada",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50670180,
+   "title": "A Completely Useless Instruction?",
+   "domain": "os2museum.com",
+   "score": 35,
+   "comments": 1,
+   "author": "ingve",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 21,
-   "story_id": 50683972,
-   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-   "domain": "adamgreenough.net",
-   "score": 222,
-   "comments": 104,
-   "author": "xadz",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50692780,
+   "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+   "domain": "futurism.com",
+   "score": 114,
+   "comments": 76,
+   "author": "pseudolus",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 22,
-   "story_id": 50689523,
-   "title": "Spectral imaging through time \u2013 Elad Orbach",
-   "domain": "eladorbach.com",
-   "score": 5,
+   "story_id": 50693631,
+   "title": "Porting Old Llamasoft Games to iOS",
+   "domain": "blog.gingerbeardman.com",
+   "score": 4,
    "comments": 0,
-   "author": "rbanffy",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "author": "ingve",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 23,
-   "story_id": 50629853,
-   "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-   "domain": "hashbangcode.com",
-   "score": 138,
-   "comments": 88,
-   "author": "speckx",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50690625,
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "domain": "ailately.com",
+   "score": 196,
+   "comments": 84,
+   "author": "ryanedennis",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 24,
-   "story_id": 50667154,
-   "title": "Torqwave \u2013 Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
-   "domain": "github.com",
-   "score": 30,
-   "comments": 11,
-   "author": "hjm",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50680841,
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "domain": "unsung.aresluna.org",
+   "score": 208,
+   "comments": 132,
+   "author": "firloop",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 25,
-   "story_id": 50681616,
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "domain": "tinysfo.com",
-   "score": 540,
-   "comments": 163,
-   "author": "eiiot",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50665337,
+   "title": "The Math Behind Counter-Strike Surfing",
+   "domain": "healeycodes.com",
+   "score": 271,
+   "comments": 43,
+   "author": "v3gas",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 26,
-   "story_id": 50681509,
-   "title": "Gmail \"Send as\" ends January 2027",
-   "domain": "emailfa.st",
-   "score": 550,
-   "comments": 293,
-   "author": "tombakerbuilds",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50667361,
+   "title": "Menutr: My favorite network condition diagnostic tool, now in your menu bar",
+   "domain": "davepedu.com",
+   "score": 11,
+   "comments": 0,
+   "author": "dpedu",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 27,
-   "story_id": 50641990,
-   "title": "Optimizing Rustc's next trait solver",
-   "domain": "donsz.nl",
-   "score": 195,
-   "comments": 29,
-   "author": "g0xA52A2A",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50678242,
+   "title": "An exhaustive review of design tool hover areas",
+   "domain": "tldraw.dev",
+   "score": 172,
+   "comments": 22,
+   "author": "bpierre",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 28,
-   "story_id": 50687944,
-   "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
-   "domain": "constructionenquirer.com",
-   "score": 8,
-   "comments": 0,
-   "author": "edent",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50666051,
+   "title": "Marmot, an Alternative Go Compiler",
+   "domain": "marmot.gaurav.zip",
+   "score": 90,
+   "comments": 23,
+   "author": "andreynering",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 29,
-   "story_id": 50686603,
-   "title": "Domes",
-   "domain": "shelterpub.com",
-   "score": 36,
-   "comments": 11,
-   "author": "tosh",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50689389,
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "domain": "torrentfreak.com",
+   "score": 290,
+   "comments": 81,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-11-30T00:21:00"
   },
   {
    "rank": 30,
-   "story_id": 50682659,
-   "title": "PocketBase has moved off GitHub",
-   "domain": "github.com",
-   "score": 382,
-   "comments": 208,
-   "author": "p2detar",
-   "snapshot_at": "2026-11-29T17:54:18"
+   "story_id": 50687538,
+   "title": "Your family should have a shared two-factor authentication code",
+   "domain": "shkspr.mobi",
+   "score": 337,
+   "comments": 117,
+   "author": "robin_reala",
+   "snapshot_at": "2026-11-30T00:21:00"
   }
  ],
  "quality": {
@@ -756,10 +763,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 11395,
-   "fct_stories": 3413
+   "stg_snapshots": 11495,
+   "fct_stories": 3456
   },
-  "newest_snapshot_at": "2026-11-29T17:54:18+00:00",
+  "newest_snapshot_at": "2026-11-30T00:21:00+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
