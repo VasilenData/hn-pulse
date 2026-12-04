@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:22:12+00:00",
+ "generated_at": "2026-12-04T14:54:23+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -255,18 +255,18 @@
   },
   {
    "day": "2026-12-04",
-   "snapshots": 1,
-   "distinct_stories": 99,
-   "avg_score": 274.0,
-   "avg_comments": 160.4
+   "snapshots": 2,
+   "distinct_stories": 123,
+   "avg_score": 295.2,
+   "avg_comments": 170.5
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 300,
+   "stories": 303,
    "avg_peak_score": 148.3,
-   "total_comments": 18523
+   "total_comments": 18655
   },
   {
    "domain": "twitter.com",
@@ -282,9 +282,9 @@
   },
   {
    "domain": "theguardian.com",
-   "stories": 44,
-   "avg_peak_score": 123.2,
-   "total_comments": 3517
+   "stories": 45,
+   "avg_peak_score": 120.8,
+   "total_comments": 3518
   },
   {
    "domain": "reuters.com",
@@ -300,9 +300,9 @@
   },
   {
    "domain": "arstechnica.com",
-   "stories": 33,
-   "avg_peak_score": 100.1,
-   "total_comments": 2287
+   "stories": 34,
+   "avg_peak_score": 97.5,
+   "total_comments": 2291
   },
   {
    "domain": "youtube.com",
@@ -331,8 +331,8 @@
   {
    "domain": "openai.com",
    "stories": 21,
-   "avg_peak_score": 286.3,
-   "total_comments": 4176
+   "avg_peak_score": 286.5,
+   "total_comments": 4179
   },
   {
    "domain": "wired.com",
@@ -342,9 +342,9 @@
   },
   {
    "domain": "reddit.com",
-   "stories": 18,
-   "avg_peak_score": 247.2,
-   "total_comments": 2123
+   "stories": 19,
+   "avg_peak_score": 241.3,
+   "total_comments": 2170
   },
   {
    "domain": "ft.com",
@@ -357,112 +357,112 @@
   {
    "posted_hour_utc": 0,
    "stories": 134,
-   "avg_peak_score": 106.2
+   "avg_peak_score": 110.7
   },
   {
    "posted_hour_utc": 1,
-   "stories": 117,
-   "avg_peak_score": 114.0
+   "stories": 118,
+   "avg_peak_score": 114.4
   },
   {
    "posted_hour_utc": 2,
    "stories": 116,
-   "avg_peak_score": 124.5
+   "avg_peak_score": 129.2
   },
   {
    "posted_hour_utc": 3,
    "stories": 119,
-   "avg_peak_score": 122.2
+   "avg_peak_score": 122.3
   },
   {
    "posted_hour_utc": 4,
-   "stories": 87,
-   "avg_peak_score": 115.1
+   "stories": 90,
+   "avg_peak_score": 117.2
   },
   {
    "posted_hour_utc": 5,
-   "stories": 93,
-   "avg_peak_score": 105.7
+   "stories": 95,
+   "avg_peak_score": 107.9
   },
   {
    "posted_hour_utc": 6,
-   "stories": 56,
-   "avg_peak_score": 161.2
+   "stories": 58,
+   "avg_peak_score": 159.4
   },
   {
    "posted_hour_utc": 7,
-   "stories": 63,
-   "avg_peak_score": 178.0
+   "stories": 65,
+   "avg_peak_score": 180.8
   },
   {
    "posted_hour_utc": 8,
    "stories": 70,
-   "avg_peak_score": 155.9
+   "avg_peak_score": 156.2
   },
   {
    "posted_hour_utc": 9,
-   "stories": 82,
-   "avg_peak_score": 157.6
+   "stories": 84,
+   "avg_peak_score": 158.7
   },
   {
    "posted_hour_utc": 10,
-   "stories": 88,
-   "avg_peak_score": 214.3
+   "stories": 89,
+   "avg_peak_score": 212.5
   },
   {
    "posted_hour_utc": 11,
-   "stories": 110,
-   "avg_peak_score": 200.2
+   "stories": 111,
+   "avg_peak_score": 199.1
   },
   {
    "posted_hour_utc": 12,
-   "stories": 136,
+   "stories": 137,
    "avg_peak_score": 216.7
   },
   {
    "posted_hour_utc": 13,
-   "stories": 163,
-   "avg_peak_score": 182.4
+   "stories": 168,
+   "avg_peak_score": 179.1
   },
   {
    "posted_hour_utc": 14,
-   "stories": 235,
-   "avg_peak_score": 175.5
+   "stories": 238,
+   "avg_peak_score": 173.5
   },
   {
    "posted_hour_utc": 15,
-   "stories": 286,
-   "avg_peak_score": 165.8
+   "stories": 287,
+   "avg_peak_score": 165.9
   },
   {
    "posted_hour_utc": 16,
    "stories": 241,
-   "avg_peak_score": 155.7
+   "avg_peak_score": 156.6
   },
   {
    "posted_hour_utc": 17,
    "stories": 264,
-   "avg_peak_score": 192.7
+   "avg_peak_score": 194.2
   },
   {
    "posted_hour_utc": 18,
    "stories": 265,
-   "avg_peak_score": 167.7
+   "avg_peak_score": 168.4
   },
   {
    "posted_hour_utc": 19,
    "stories": 235,
-   "avg_peak_score": 162.6
+   "avg_peak_score": 162.9
   },
   {
    "posted_hour_utc": 20,
    "stories": 240,
-   "avg_peak_score": 121.5
+   "avg_peak_score": 122.3
   },
   {
    "posted_hour_utc": 21,
    "stories": 221,
-   "avg_peak_score": 169.6
+   "avg_peak_score": 171.1
   },
   {
    "posted_hour_utc": 22,
@@ -472,309 +472,309 @@
   {
    "posted_hour_utc": 23,
    "stories": 170,
-   "avg_peak_score": 143.7
+   "avg_peak_score": 144.6
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50754860,
-   "title": "I quit big tech to build with AI",
-   "domain": "drawsolve.com",
-   "score": 256,
-   "comments": 150,
-   "author": "James_Stryker_D",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50758376,
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "domain": "blog.hboeck.de",
+   "score": 235,
+   "comments": 43,
+   "author": "hannob",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 2,
-   "story_id": 50755448,
-   "title": "Qwen4-35B-A3B",
-   "domain": "huggingface.co",
-   "score": 286,
-   "comments": 53,
-   "author": "Philpax",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50759568,
+   "title": "Got PQC?",
+   "domain": "gotpqc.com",
+   "score": 67,
+   "comments": 37,
+   "author": "owenthejumper",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 3,
-   "story_id": 50751970,
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "domain": "axel-labs.com",
-   "score": 257,
-   "comments": 53,
-   "author": "bobbitybobob",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50758542,
+   "title": "An OS with no threads: The Actor Model",
+   "domain": "timdbg.com",
+   "score": 168,
+   "comments": 75,
+   "author": "ingve",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 4,
-   "story_id": 50748168,
-   "title": "How far behind are open-weight models?",
-   "domain": "sebastianraschka.com",
-   "score": 575,
-   "comments": 460,
-   "author": "ModelForge",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50760520,
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "domain": "reddit.com",
+   "score": 135,
+   "comments": 47,
+   "author": "sheep1165",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 5,
-   "story_id": 50749139,
-   "title": "Rex is now available to everyone",
-   "domain": "superlogical.com",
-   "score": 728,
-   "comments": 255,
-   "author": "kylebarron",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50756729,
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "domain": "blog.google",
+   "score": 386,
+   "comments": 207,
+   "author": "arwt",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 6,
-   "story_id": 50750276,
-   "title": "Post-quantum key exchange in Tailscale v1.106",
-   "domain": "tailscale.com",
-   "score": 357,
-   "comments": 61,
-   "author": "tatersolid",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50757548,
+   "title": "Avoiding embarrassment is getting expensive",
+   "domain": "tornikeo.com",
+   "score": 250,
+   "comments": 159,
+   "author": "tornikeo",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 7,
-   "story_id": 50744609,
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "domain": "blog.cloudflare.com",
-   "score": 788,
-   "comments": 415,
-   "author": "jupenur",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50759957,
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "domain": "melurna.com",
+   "score": 80,
+   "comments": 23,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 8,
-   "story_id": 50747624,
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-   "domain": "github.com",
-   "score": 445,
-   "comments": 150,
-   "author": "cmrdporcupine",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50746915,
+   "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+   "domain": "righto.com",
+   "score": 6,
+   "comments": 0,
+   "author": "dverlaeckt80",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 9,
-   "story_id": 50748433,
-   "title": "Laravel for COBOL",
-   "domain": "github.com",
-   "score": 405,
-   "comments": 124,
-   "author": "choult",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50748168,
+   "title": "How far behind are open-weight models?",
+   "domain": "sebastianraschka.com",
+   "score": 739,
+   "comments": 583,
+   "author": "ModelForge",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 10,
-   "story_id": 50749376,
-   "title": "Prelude 9B open European model",
-   "domain": "openeurollm.eu",
-   "score": 835,
-   "comments": 210,
-   "author": "magru",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50749139,
+   "title": "Rex is now available to everyone",
+   "domain": "superlogical.com",
+   "score": 965,
+   "comments": 337,
+   "author": "kylebarron",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 11,
-   "story_id": 50751763,
-   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-   "domain": "ethresear.ch",
-   "score": 143,
-   "comments": 50,
-   "author": "olaird25",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50756380,
+   "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+   "domain": "github.com",
+   "score": 127,
+   "comments": 5,
+   "author": "FiderHi",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 12,
-   "story_id": 50736151,
-   "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-   "domain": "thedrive.com",
-   "score": 190,
-   "comments": 105,
-   "author": "thehoff",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50760374,
+   "title": "Why Aren't We Working Less?",
+   "domain": "teodordermendzhiev.com",
+   "score": 160,
+   "comments": 226,
+   "author": "tdermendjiev",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 13,
-   "story_id": 50752861,
-   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-   "domain": "wojciechkulik.pl",
-   "score": 242,
-   "comments": 178,
-   "author": "latexr",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50751970,
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "domain": "axel-labs.com",
+   "score": 369,
+   "comments": 90,
+   "author": "bobbitybobob",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 14,
-   "story_id": 50755775,
-   "title": "Qwen4 35B A3B \u2013 Artificial Analysis",
-   "domain": "artificialanalysis.ai",
-   "score": 6,
-   "comments": 0,
-   "author": "cobychapple",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50757517,
+   "title": "Intellectual Debt After Generative AI",
+   "domain": "noemamag.com",
+   "score": 285,
+   "comments": 233,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 15,
-   "story_id": 50736311,
-   "title": "Launching S3 Wormhole",
-   "domain": "daemonology.net",
-   "score": 179,
-   "comments": 48,
-   "author": "lewww",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50754860,
+   "title": "I quit big tech to build with AI",
+   "domain": "drawsolve.com",
+   "score": 722,
+   "comments": 365,
+   "author": "James_Stryker_D",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 16,
-   "story_id": 50747426,
-   "title": "Fingerprinting Chess Players by Their Move Timings",
-   "domain": "healeycodes.com",
-   "score": 108,
-   "comments": 33,
-   "author": "healeycodes",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50744609,
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "domain": "blog.cloudflare.com",
+   "score": 883,
+   "comments": 442,
+   "author": "jupenur",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 17,
-   "story_id": 50753804,
-   "title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
-   "domain": "politico.com",
-   "score": 136,
-   "comments": 431,
-   "author": "JumpCrisscross",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50750276,
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "domain": "tailscale.com",
+   "score": 473,
+   "comments": 88,
+   "author": "tatersolid",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 18,
-   "story_id": 50754549,
-   "title": "Personal Finance in Claude",
-   "domain": "claude.com",
-   "score": 95,
-   "comments": 116,
-   "author": "alwillis",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50756452,
+   "title": "Plain Text Accounting",
+   "domain": "plaintextaccounting.org",
+   "score": 90,
+   "comments": 29,
+   "author": "saikatsg",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 19,
-   "story_id": 50750293,
-   "title": "Flux 3.1 Image",
-   "domain": "bfl.ai",
-   "score": 119,
-   "comments": 40,
-   "author": "leumon",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50747624,
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "domain": "github.com",
+   "score": 537,
+   "comments": 182,
+   "author": "cmrdporcupine",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 20,
-   "story_id": 50754649,
-   "title": "The post-quantum right answers for December 2026",
-   "domain": "latacora.com",
-   "score": 20,
-   "comments": 9,
-   "author": "DASD",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50755448,
+   "title": "Qwen4-35B-A3B",
+   "domain": "huggingface.co",
+   "score": 834,
+   "comments": 203,
+   "author": "Philpax",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 21,
-   "story_id": 50752625,
-   "title": "Honeypots that hack the hacking agent back",
-   "domain": "github.com",
-   "score": 56,
-   "comments": 17,
-   "author": "_____k",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50760716,
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "domain": "theguardian.com",
+   "score": 14,
+   "comments": 1,
+   "author": "jcolot",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 22,
-   "story_id": 50754944,
-   "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-   "domain": "ctlogs.dev",
-   "score": 16,
-   "comments": 0,
-   "author": "sea-gold",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50748433,
+   "title": "Laravel for COBOL",
+   "domain": "github.com",
+   "score": 461,
+   "comments": 161,
+   "author": "choult",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 23,
-   "story_id": 50713045,
-   "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-   "domain": "nhm.ac.uk",
-   "score": 155,
-   "comments": 54,
-   "author": "zeristor",
-   "snapshot_at": "2026-12-04T04:22:05"
-  },
-  {
-   "rank": 24,
-   "story_id": 50751083,
-   "title": "NixOS 26.11",
-   "domain": "nixos.org",
-   "score": 426,
-   "comments": 178,
-   "author": "lostmsu",
-   "snapshot_at": "2026-12-04T04:22:05"
-  },
-  {
-   "rank": 25,
    "story_id": 50755297,
    "title": "Am I a developer or just a good Googler? (2013)",
    "domain": "hanselman.com",
-   "score": 8,
-   "comments": 4,
+   "score": 131,
+   "comments": 62,
    "author": "bariumbitmap",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "snapshot_at": "2026-12-04T14:54:16"
+  },
+  {
+   "rank": 24,
+   "story_id": 50757204,
+   "title": "Future of Software Is Open Source",
+   "domain": "bexx.io",
+   "score": 168,
+   "comments": 128,
+   "author": "bexxmodd",
+   "snapshot_at": "2026-12-04T14:54:16"
+  },
+  {
+   "rank": 25,
+   "story_id": 50749376,
+   "title": "Prelude 9B open European model",
+   "domain": "openeurollm.eu",
+   "score": 934,
+   "comments": 252,
+   "author": "magru",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 26,
-   "story_id": 50745164,
-   "title": "All software sucks (2007)",
-   "domain": "harmful.cat-v.org",
-   "score": 193,
-   "comments": 221,
-   "author": "archargelod",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50736311,
+   "title": "Launching S3 Wormhole",
+   "domain": "daemonology.net",
+   "score": 230,
+   "comments": 62,
+   "author": "lewww",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 27,
-   "story_id": 50706368,
-   "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
-   "domain": "playground.archlang.uk",
-   "score": 202,
-   "comments": 57,
-   "author": "chanmeng",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50736151,
+   "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+   "domain": "thedrive.com",
+   "score": 252,
+   "comments": 134,
+   "author": "thehoff",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 28,
-   "story_id": 50702816,
-   "title": "This Lady Is Hitting Every Shop in NYC (2024)",
-   "domain": "annekadet.substack.com",
-   "score": 113,
-   "comments": 46,
-   "author": "NaOH",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50751763,
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+   "domain": "ethresear.ch",
+   "score": 178,
+   "comments": 73,
+   "author": "olaird25",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 29,
-   "story_id": 50752914,
-   "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-   "domain": "technology.doximity.com",
-   "score": 44,
-   "comments": 37,
-   "author": "nilbus",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50752625,
+   "title": "Honeypots that hack the hacking agent back",
+   "domain": "github.com",
+   "score": 132,
+   "comments": 36,
+   "author": "_____k",
+   "snapshot_at": "2026-12-04T14:54:16"
   },
   {
    "rank": 30,
-   "story_id": 50746009,
-   "title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs",
-   "domain": "github.com",
-   "score": 132,
-   "comments": 49,
-   "author": "zener79",
-   "snapshot_at": "2026-12-04T04:22:05"
+   "story_id": 50747426,
+   "title": "Fingerprinting Chess Players by Their Move Timings",
+   "domain": "healeycodes.com",
+   "score": 154,
+   "comments": 50,
+   "author": "healeycodes",
+   "snapshot_at": "2026-12-04T14:54:16"
   }
  ],
  "quality": {
@@ -791,10 +791,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 11993,
-   "fct_stories": 3788
+   "stg_snapshots": 12092,
+   "fct_stories": 3812
   },
-  "newest_snapshot_at": "2026-12-04T04:22:05+00:00",
+  "newest_snapshot_at": "2026-12-04T14:54:16+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
