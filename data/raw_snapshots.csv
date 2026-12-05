@@ -12190,3 +12190,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-04T22:31:20+00:00,98,50746447,Bayer's 'Feed a Bee' campaign was used to fight bee protections,https://www.grilled.media/feed-a-bee/,randycupertino,537,194,2026-12-03T14:43:06+00:00
 2026-12-04T22:31:20+00:00,99,50765935,GPU chips could be vital for quantum computing as well as AI,https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/,rbanffy,4,0,2026-12-04T19:52:37+00:00
 2026-12-04T22:31:20+00:00,100,50718402,"Amazon Ergo: A fast, cost-effective open-weights model",https://www.aboutamazon.com/amazon-ergo,mtw14,1824,717,2026-12-01T17:52:30+00:00
+2026-12-05T07:51:24+00:00,1,50768834,My OpenAI Dot made a discovery without me asking,https://echo.ls/dots-cwc/,maplet,493,206,2026-12-05T00:32:42+00:00
+2026-12-05T07:51:24+00:00,2,50770294,What broke when I enabled PQC for Git and SSH,https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f,tukHelix,70,21,2026-12-05T04:34:53+00:00
+2026-12-05T07:51:24+00:00,3,50770393,"BetterSPICE is a free, open-source SPICE circuit simulator",https://bspicesim.com/,zdw,61,21,2026-12-05T04:52:49+00:00
+2026-12-05T07:51:24+00:00,4,50762585,Did AI rediscover a cryptographic attack NSA had known since 2015?,https://an.dywa.ng/ecc.html,cbeuw,861,599,2026-12-04T16:00:11+00:00
+2026-12-05T07:51:24+00:00,5,50769342,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf,xhevahir,173,96,2026-12-05T01:56:13+00:00
+2026-12-05T07:51:24+00:00,6,50767519,OpenAI's matrix multiplication paper solved a harder problem in computer science,https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/,shinryuu,170,25,2026-12-04T22:01:24+00:00
+2026-12-05T07:51:24+00:00,7,50767789,"How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys,lumpa,230,92,2026-12-04T22:28:51+00:00
+2026-12-05T07:51:24+00:00,8,50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,https://andonlabs.com/evals/mmm-bench,lukaspetersson,67,49,2026-12-05T01:02:50+00:00
+2026-12-05T07:51:24+00:00,9,50769304,Tinybrowser: A browser running directly in the browser,https://tinybrowser.ericc.ch/,auraham,97,42,2026-12-05T01:48:41+00:00
+2026-12-05T07:51:24+00:00,10,50746337,The IceCube Neutrino Observatory,https://icecube.wisc.edu/science/icecube/,tzury,8,0,2026-12-03T14:35:33+00:00
+2026-12-05T07:51:24+00:00,11,50762368,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,https://cleanyour.tv,kls0e,501,169,2026-12-04T15:44:29+00:00
+2026-12-05T07:51:24+00:00,12,50764235,Into which trinitarian heresy hath ye fallen?,https://blesswrong.com,rachelshu,459,344,2026-12-04T17:48:54+00:00
+2026-12-05T07:51:24+00:00,13,50764475,Claude still falls for old jailbreak exploits,https://spectrum.ieee.org/anthropic-ipo-security,speckx,346,198,2026-12-04T18:03:19+00:00
+2026-12-05T07:51:24+00:00,14,50748207,The Demise of Deno,https://kitsonkelly.com/posts/demise-of-deno,todsacerdoti,43,21,2026-12-03T16:25:15+00:00
+2026-12-05T07:51:24+00:00,15,50729878,Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA,https://nand2mario.github.io/posts/2026/z86/,wicket,27,2,2026-12-02T15:01:22+00:00
+2026-12-05T07:51:24+00:00,16,50764364,"Rare books destroyed in truck crash, upending Oakland man's future",https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/,gnabgib,242,73,2026-12-04T17:56:12+00:00
+2026-12-05T07:51:24+00:00,17,50757517,Intellectual Debt After Generative AI,https://www.noemamag.com/intellectual-debt-after-generative-ai/,theanonymousone,555,380,2026-12-04T07:24:44+00:00
+2026-12-05T07:51:24+00:00,18,50770684,Pipedream Cybersecurity Incident,https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE,xishi,13,2,2026-12-05T05:43:42+00:00
+2026-12-05T07:51:24+00:00,19,50764602,Our next chapter: Thunderbird Technologies Corporation,https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/,abraham,213,131,2026-12-04T18:12:51+00:00
+2026-12-05T07:51:24+00:00,20,50739109,Boris and Tibo: Silicon Valley Embraces the Franchise Player,https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html,dbreunig,35,14,2026-12-03T00:58:03+00:00
+2026-12-05T07:51:24+00:00,21,50765700,Measuring model capabilities for pacing the frontier,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier,georgehill,165,82,2026-12-04T19:32:35+00:00
+2026-12-05T07:51:24+00:00,22,50770896,"NSA, NIST, and post-quantum cryptography",https://blog.cr.yp.to/20220805-nsa.html,frostbyte64,4,0,2026-12-05T06:29:36+00:00
+2026-12-05T07:51:24+00:00,23,50758542,An OS with no threads: The Actor Model,https://www.timdbg.com/posts/dbgos-actor-model/,ingve,326,144,2026-12-04T09:34:13+00:00
+2026-12-05T07:51:24+00:00,24,50763084,The spectrum between coding and vibe coding,https://dmitryfrank.com/articles/ai_for_coding_in_2026,dimonomid,185,111,2026-12-04T16:33:53+00:00
+2026-12-05T07:51:24+00:00,25,50764457,Open Source Volumetric Capture,https://ritmps.github.io/chumps/,bongoherbert,153,1,2026-12-04T18:01:59+00:00
+2026-12-05T07:51:24+00:00,26,50767100,I just heard from a reliable source that ECC P-256 was broken,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,arto,395,179,2026-12-04T21:25:29+00:00
+2026-12-05T07:51:24+00:00,27,50762625,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",https://github.com/weavon/weavon,deyvium,277,126,2026-12-04T16:03:19+00:00
+2026-12-05T07:51:24+00:00,28,50765213,Rust (game) is being rewritten in C#,https://rust.facepunch.com/news/skin-deep#RustEngine,flykespice,114,129,2026-12-04T18:57:46+00:00
+2026-12-05T07:51:24+00:00,29,50769564,"Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",https://www.triplebit.org/blog/pqc-2026-caddy/,reader9274,18,0,2026-12-05T02:33:21+00:00
+2026-12-05T07:51:24+00:00,30,50764816,"Darling: Steam, WebKit and the Road to Mac OS 9",https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/,LubosD,140,27,2026-12-04T18:28:08+00:00
+2026-12-05T07:51:24+00:00,31,50763308,I pen plotted secp256k1 (Bitcoin's elliptic curve),https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve,futurecat,205,48,2026-12-04T16:47:29+00:00
+2026-12-05T07:51:24+00:00,32,50761885,Wax: A User-Friendly Syntax for WebAssembly,https://tarides.com/blog/2026-11-26-wax/,theanonymousone,201,47,2026-12-04T15:12:21+00:00
+2026-12-05T07:51:24+00:00,33,50763626,Icewind Dale,https://www.filfre.net/2026/12/icewind-dale/,doppp,184,111,2026-12-04T17:08:25+00:00
+2026-12-05T07:51:24+00:00,34,50770612,FreeHand,https://microsoft.github.io/FreeHand/,jhack,4,0,2026-12-05T05:29:40+00:00
+2026-12-05T07:51:24+00:00,35,50767641,Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls,https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645,recsv-heredoc,181,133,2026-12-04T22:12:40+00:00
+2026-12-05T07:51:24+00:00,36,50759957,"Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/,DeepLogin,679,275,2026-12-04T12:37:52+00:00
+2026-12-05T07:51:24+00:00,37,50763966,Acute Effects of Fasting on Cognitive Performance: A Systematic Review,https://psycnet.apa.org/fulltext/2026-76741-001.html,bpierre,90,48,2026-12-04T17:31:39+00:00
+2026-12-05T07:51:24+00:00,38,50766453,Minimax M4 Benchmarks on Artificial Analysis,https://artificialanalysis.ai/models/minimax-m4,waximabbax,58,29,2026-12-04T20:35:27+00:00
+2026-12-05T07:51:24+00:00,39,50719049,Termite Mounds as Colimits,https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html,unprovable,4,0,2026-12-01T18:35:55+00:00
+2026-12-05T07:51:24+00:00,40,50765708,C64 3D first person game written in assembly by an LLM,https://github.com/needlestack/lest-c64,cyril-crutches,114,45,2026-12-04T19:33:25+00:00
+2026-12-05T07:51:24+00:00,41,50762554,HN Jobs Trends,https://hnjobs.mathieularose.com/,rzk,326,177,2026-12-04T15:57:57+00:00
+2026-12-05T07:51:24+00:00,42,50767154,Post-Quantum GitHub SSH,https://bauer.codes/post/2026/12/post-quantum-github-ssh/,embeng4096,51,24,2026-12-04T21:29:43+00:00
+2026-12-05T07:51:24+00:00,43,50769528,ASCII Validation from 2.5 to 114 GB/s with SIMD,https://modulovalue.com/blog/vectorizing-ascii-decoding/,modulovalue,8,4,2026-12-05T02:28:20+00:00
+2026-12-05T07:51:24+00:00,44,50770044,Show HN: Rust Commander,https://github.com/hbbio/rc,hbbio,6,2,2026-12-05T03:50:03+00:00
+2026-12-05T07:51:24+00:00,45,50760520,Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill),https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/,sheep1165,589,329,2026-12-04T13:35:38+00:00
+2026-12-05T07:51:24+00:00,46,50745210,Transferring human thoughts into Qwen,https://ruxytrace.com/research/thought-transfer/,pioborgelt,247,128,2026-12-03T13:20:42+00:00
+2026-12-05T07:51:24+00:00,47,50770682,OpenAI hasn't proved P=BQP,https://twitter.com/markchen90/status/2129032404861907422,espeed,8,0,2026-12-05T05:43:25+00:00
+2026-12-05T07:51:24+00:00,48,50770216,Terraform Industries market expansion strategy,https://roadmap.terraformindustries.com,pmcjones,5,1,2026-12-05T04:20:35+00:00
+2026-12-05T07:51:24+00:00,49,50746915,"Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html,dverlaeckt80,97,20,2026-12-03T15:11:15+00:00
+2026-12-05T07:51:24+00:00,50,50756452,Plain Text Accounting,https://plaintextaccounting.org/,saikatsg,187,71,2026-12-04T04:29:23+00:00
+2026-12-05T07:51:24+00:00,51,50759568,Got PQC?,https://www.gotpqc.com,owenthejumper,329,164,2026-12-04T11:50:20+00:00
+2026-12-05T07:51:24+00:00,52,50766754,Show HN: AI tools that run in browser via WebGPU with no uploads,https://offlaneai.com/,MykhailoSailor,33,15,2026-12-04T20:58:12+00:00
+2026-12-05T07:51:24+00:00,53,50765576,Hafenbaron – an economic simulation in the style of 'Ports of Call',https://amiga-news.de/en/news/AN-2026-12-00023-EN.html,doener,33,2,2026-12-04T19:23:31+00:00
+2026-12-05T07:51:24+00:00,54,50756380,Memtest86+ v9.10 adds NUMA support for multi-socket servers,https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10,FiderHi,150,9,2026-12-04T04:17:06+00:00
+2026-12-05T07:51:24+00:00,55,50756729,Keeping HTTPS Connections Safe in Chrome,https://blog.google/security/keeping-https-connections-safe-in-chrome/,arwt,513,279,2026-12-04T05:16:56+00:00
+2026-12-05T07:51:24+00:00,56,50758376,How I almost found the eMudhra d=4 Private Key,https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html,hannob,358,75,2026-12-04T09:15:31+00:00
+2026-12-05T07:51:24+00:00,57,50770069,"UBS: 3,302 billionaires now hold almost $20T wealth",https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html,hliyan,41,57,2026-12-05T03:53:54+00:00
+2026-12-05T07:51:24+00:00,58,50760716,Fears over OpenAI missing revenue targets prompt tech sell-off,https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off,jcolot,258,148,2026-12-04T13:52:04+00:00
+2026-12-05T07:51:24+00:00,59,50757548,Avoiding embarrassment is getting expensive,https://tornikeo.com/avoiding-embarrassment/,tornikeo,474,267,2026-12-04T07:29:18+00:00
+2026-12-05T07:51:24+00:00,60,50755448,Qwen4-35B-A3B,https://huggingface.co/Qwen/Qwen4-35B-A3B,Philpax,982,240,2026-12-04T02:12:12+00:00
+2026-12-05T07:51:24+00:00,61,50730738,NSA advises immediate transition to post-quantum cryptography,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,intunderflow,2764,1296,2026-12-02T15:52:27+00:00
+2026-12-05T07:51:24+00:00,62,50765531,Who is accountable for the acts of AI systems?,https://www.harvardmagazine.com/ai/ai-legal-responsibility,nadis,50,66,2026-12-04T19:20:57+00:00
+2026-12-05T07:51:24+00:00,63,50755297,Am I a developer or just a good Googler? (2013),https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler,bariumbitmap,181,93,2026-12-04T01:49:01+00:00
+2026-12-05T07:51:24+00:00,64,50754860,I quit big tech to build with AI,https://drawsolve.com/blog/building-with-ai,James_Stryker_D,850,466,2026-12-04T00:55:48+00:00
+2026-12-05T07:51:24+00:00,65,50748168,How far behind are open-weight models?,https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html,ModelForge,805,623,2026-12-03T16:22:57+00:00
+2026-12-05T07:51:24+00:00,66,50753784,You probably don't care about Unix File Mode and octmode bitwise comparison,https://delicate-pegasus-aac583.netlify.app/posts/octmode.html,sebg,9,1,2026-12-03T23:07:46+00:00
+2026-12-05T07:51:24+00:00,67,50736311,Launching S3 Wormhole,https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html,lewww,257,68,2026-12-02T21:15:08+00:00
+2026-12-05T07:51:24+00:00,68,50770557,Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption,https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html,jonbaer,8,0,2026-12-05T05:18:06+00:00
+2026-12-05T07:51:24+00:00,69,50749139,Rex is now available to everyone,https://www.superlogical.com/updates/rex-available-to-everyone,kylebarron,1075,375,2026-12-03T17:20:53+00:00
+2026-12-05T07:51:24+00:00,70,50769777,"Cannabis smoking probably causes cancer, WHO research agency says",https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/,geox,16,7,2026-12-05T03:03:37+00:00
+2026-12-05T07:51:24+00:00,71,50767719,Is Elliptic Curve Crypto Broken?,https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/,connorboyle,15,0,2026-12-04T22:20:17+00:00
+2026-12-05T07:51:24+00:00,72,50744609,Cloudflare will be fully post-quantum in 2027,https://blog.cloudflare.com/project-quantum-leap/,jupenur,913,459,2026-12-03T12:26:38+00:00
+2026-12-05T07:51:24+00:00,73,50768261,BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins,https://twitter.com/WatcherGuru/status/2128990513831494106,haunter,56,19,2026-12-04T23:20:43+00:00
+2026-12-05T07:51:24+00:00,74,50751763,How to hard-fork to save most funds in a quantum emergency (2024),https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901,olaird25,186,79,2026-12-03T20:15:19+00:00
+2026-12-05T07:51:24+00:00,75,50769913,GameStop's Game Informer Auction Hits eBay's $100M Limit,https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html,reaperducer,9,0,2026-12-05T03:30:04+00:00
+2026-12-05T07:51:24+00:00,76,50736151,Man hooks up his 1994 Jeep Cherokee to ChatGPT,https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding,thehoff,278,162,2026-12-02T21:04:24+00:00
+2026-12-05T07:51:24+00:00,77,50765469,Show HN: Plastic disk force chain simulator,https://forcechains.jkool.dev/,qtk8,22,9,2026-12-04T19:15:57+00:00
+2026-12-05T07:51:24+00:00,78,50770223,"OpenAI growth stalls, reigniting fears about the AI boom",https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom,gwu78,9,0,2026-12-05T04:22:13+00:00
+2026-12-05T07:51:24+00:00,79,50747426,Fingerprinting Chess Players by Their Move Timings,https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings,healeycodes,163,59,2026-12-03T15:40:53+00:00
+2026-12-05T07:51:24+00:00,80,50752625,Honeypots that hack the hacking agent back,https://github.com/NebuSec/ArtexPot,_____k,149,47,2026-12-03T21:20:34+00:00
+2026-12-05T07:51:24+00:00,81,50713045,Steller's sea cow: First historical extinction of a marine mammal at human hands,https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html,zeristor,198,77,2026-12-01T10:17:41+00:00
+2026-12-05T07:51:24+00:00,82,50750293,Flux 3.1 Image,https://bfl.ai/blog/flux-3-1,leumon,184,76,2026-12-03T18:30:20+00:00
+2026-12-05T07:51:24+00:00,83,50770129,"Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears,gwu78,9,1,2026-12-05T04:02:45+00:00
+2026-12-05T07:51:24+00:00,84,50769329,"The Woman Who ""Debunked"" the Claude-Alpöge Riemann Proof",https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman,hydrolox,30,1,2026-12-05T01:54:12+00:00
+2026-12-05T07:51:24+00:00,85,50745164,All software sucks (2007),https://harmful.cat-v.org/software/,archargelod,217,263,2026-12-03T13:16:56+00:00
+2026-12-05T07:51:24+00:00,86,50742379,"Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",https://github.com/welcome-to-the-sunny-side/misa77/tree/main,nonadhocproblem,281,92,2026-12-03T08:07:51+00:00
+2026-12-05T07:51:24+00:00,87,50751970,Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090,https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090,bobbitybobob,404,105,2026-12-03T20:30:54+00:00
+2026-12-05T07:51:24+00:00,88,50769041,A Single HTML P2P Chat – The Simplest Functional Chat App on the Internet,https://github.com/kgacorp/onefilechat,pltc,4,2,2026-12-05T01:01:26+00:00
+2026-12-05T07:51:24+00:00,89,50770197,Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally',https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/,gwu78,7,0,2026-12-05T04:16:56+00:00
+2026-12-05T07:51:24+00:00,91,50747624,"MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",https://github.com/MiniMax-AI/MiniMax-M4,cmrdporcupine,564,203,2026-12-03T15:52:34+00:00
+2026-12-05T07:51:24+00:00,92,50750276,Post-quantum key exchange in Tailscale v1.106,https://tailscale.com/blog/pqc-key-exchange,tatersolid,507,99,2026-12-03T18:29:02+00:00
+2026-12-05T07:51:24+00:00,93,50770145,"Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC",https://twitter.com/Polymarket/status/2128903743504629762,JDDunn9,10,3,2026-12-05T04:05:50+00:00
+2026-12-05T07:51:24+00:00,94,50753804,Jensen Huang’s defiant approach during appearance before Senate committee,https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031,JumpCrisscross,300,948,2026-12-03T23:09:47+00:00
+2026-12-05T07:51:24+00:00,95,50766634,"Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/,shipbastion,11,0,2026-12-04T20:48:20+00:00
+2026-12-05T07:51:24+00:00,96,50763534,Show HN: My little VHS digitization project that turned into a family archive,https://tapesplit.org,installer,22,10,2026-12-04T17:01:04+00:00
+2026-12-05T07:51:24+00:00,97,50746009,"Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",https://github.com/giovantenne/nixorium,zener79,146,52,2026-12-03T14:15:12+00:00
+2026-12-05T07:51:24+00:00,98,50745806,"Mistral Crash Dynamics, aka Crashtral",https://mistral.ai/news/mistral-crash-dynamics/,acossta,175,17,2026-12-03T14:02:25+00:00
+2026-12-05T07:51:24+00:00,99,50770565,Qdrant security incident notice – 2026-12-04,https://twitter.com/jedisct1/status/2128905258248360438,dr_pardee,3,0,2026-12-05T05:19:29+00:00
+2026-12-05T07:51:24+00:00,100,50769755,G.Skill's Site Appears to Have Been Hijacked to Serve Malware,https://www.pcmag.com/news/gskills-site-appears-to-have-been-hijacked-to-serve-malware,Kuraj,9,1,2026-12-05T03:01:11+00:00
