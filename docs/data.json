@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:51:31+00:00",
+ "generated_at": "2026-12-05T18:02:30+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -262,18 +262,18 @@
   },
   {
    "day": "2026-12-05",
-   "snapshots": 1,
-   "distinct_stories": 99,
-   "avg_score": 239.9,
-   "avg_comments": 119.3
+   "snapshots": 2,
+   "distinct_stories": 152,
+   "avg_score": 216.3,
+   "avg_comments": 105.4
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 308,
-   "avg_peak_score": 148.0,
-   "total_comments": 18972
+   "stories": 314,
+   "avg_peak_score": 147.4,
+   "total_comments": 19347
   },
   {
    "domain": "twitter.com",
@@ -307,14 +307,14 @@
   },
   {
    "domain": "arstechnica.com",
-   "stories": 34,
-   "avg_peak_score": 97.5,
-   "total_comments": 2291
+   "stories": 35,
+   "avg_peak_score": 97.1,
+   "total_comments": 2333
   },
   {
    "domain": "youtube.com",
-   "stories": 26,
-   "avg_peak_score": 92.5,
+   "stories": 27,
+   "avg_peak_score": 89.3,
    "total_comments": 1709
   },
   {
@@ -330,28 +330,28 @@
    "total_comments": 1620
   },
   {
+   "domain": "openai.com",
+   "stories": 23,
+   "avg_peak_score": 265.7,
+   "total_comments": 4232
+  },
+  {
    "domain": "theregister.com",
    "stories": 23,
    "avg_peak_score": 86.2,
    "total_comments": 1126
   },
   {
-   "domain": "openai.com",
+   "domain": "reddit.com",
    "stories": 21,
-   "avg_peak_score": 286.5,
-   "total_comments": 4179
+   "avg_peak_score": 249.7,
+   "total_comments": 2611
   },
   {
    "domain": "wired.com",
    "stories": 20,
    "avg_peak_score": 242.4,
    "total_comments": 3504
-  },
-  {
-   "domain": "reddit.com",
-   "stories": 19,
-   "avg_peak_score": 265.2,
-   "total_comments": 2452
   },
   {
    "domain": "cnbc.com",
@@ -363,103 +363,103 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 136,
-   "avg_peak_score": 114.0
+   "stories": 137,
+   "avg_peak_score": 115.9
   },
   {
    "posted_hour_utc": 1,
    "stories": 123,
-   "avg_peak_score": 113.2
+   "avg_peak_score": 115.6
   },
   {
    "posted_hour_utc": 2,
    "stories": 118,
-   "avg_peak_score": 128.5
+   "avg_peak_score": 128.8
   },
   {
    "posted_hour_utc": 3,
-   "stories": 124,
-   "avg_peak_score": 118.0
+   "stories": 125,
+   "avg_peak_score": 117.2
   },
   {
    "posted_hour_utc": 4,
    "stories": 97,
-   "avg_peak_score": 112.1
+   "avg_peak_score": 115.0
   },
   {
    "posted_hour_utc": 5,
-   "stories": 100,
-   "avg_peak_score": 104.1
+   "stories": 101,
+   "avg_peak_score": 105.9
   },
   {
    "posted_hour_utc": 6,
-   "stories": 59,
-   "avg_peak_score": 156.8
+   "stories": 60,
+   "avg_peak_score": 167.3
   },
   {
    "posted_hour_utc": 7,
    "stories": 65,
-   "avg_peak_score": 188.4
+   "avg_peak_score": 190.0
   },
   {
    "posted_hour_utc": 8,
-   "stories": 70,
-   "avg_peak_score": 156.2
+   "stories": 73,
+   "avg_peak_score": 156.7
   },
   {
    "posted_hour_utc": 9,
    "stories": 84,
-   "avg_peak_score": 162.0
+   "avg_peak_score": 162.3
   },
   {
    "posted_hour_utc": 10,
-   "stories": 89,
-   "avg_peak_score": 212.5
+   "stories": 92,
+   "avg_peak_score": 216.8
   },
   {
    "posted_hour_utc": 11,
-   "stories": 111,
-   "avg_peak_score": 201.5
+   "stories": 115,
+   "avg_peak_score": 195.3
   },
   {
    "posted_hour_utc": 12,
-   "stories": 138,
-   "avg_peak_score": 220.1
+   "stories": 143,
+   "avg_peak_score": 216.0
   },
   {
    "posted_hour_utc": 13,
-   "stories": 169,
-   "avg_peak_score": 183.1
+   "stories": 179,
+   "avg_peak_score": 175.3
   },
   {
    "posted_hour_utc": 14,
-   "stories": 239,
-   "avg_peak_score": 175.2
+   "stories": 249,
+   "avg_peak_score": 169.8
   },
   {
    "posted_hour_utc": 15,
-   "stories": 292,
-   "avg_peak_score": 167.4
+   "stories": 296,
+   "avg_peak_score": 166.3
   },
   {
    "posted_hour_utc": 16,
-   "stories": 249,
-   "avg_peak_score": 158.5
+   "stories": 250,
+   "avg_peak_score": 158.6
   },
   {
    "posted_hour_utc": 17,
-   "stories": 270,
-   "avg_peak_score": 194.2
+   "stories": 278,
+   "avg_peak_score": 190.1
   },
   {
    "posted_hour_utc": 18,
    "stories": 273,
-   "avg_peak_score": 167.3
+   "avg_peak_score": 167.7
   },
   {
    "posted_hour_utc": 19,
    "stories": 244,
-   "avg_peak_score": 158.7
+   "avg_peak_score": 159.0
   },
   {
    "posted_hour_utc": 20,
@@ -469,12 +469,12 @@
   {
    "posted_hour_utc": 21,
    "stories": 225,
-   "avg_peak_score": 170.7
+   "avg_peak_score": 171.1
   },
   {
    "posted_hour_utc": 22,
    "stories": 201,
-   "avg_peak_score": 128.3
+   "avg_peak_score": 129.2
   },
   {
    "posted_hour_utc": 23,
@@ -485,303 +485,303 @@
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50768834,
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "domain": "echo.ls",
-   "score": 493,
-   "comments": 206,
-   "author": "maplet",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50772977,
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "domain": "github.com",
+   "score": 322,
+   "comments": 143,
+   "author": "throw0101d",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 2,
-   "story_id": 50770294,
-   "title": "What broke when I enabled PQC for Git and SSH",
-   "domain": "nordlenord.github.io",
-   "score": 70,
-   "comments": 21,
-   "author": "tukHelix",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50774578,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "domain": "mistral.ai",
+   "score": 87,
+   "comments": 27,
+   "author": "doener",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 3,
-   "story_id": 50770393,
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "domain": "bspicesim.com",
-   "score": 61,
-   "comments": 21,
-   "author": "zdw",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50770970,
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "domain": "consumerrights.wiki",
+   "score": 613,
+   "comments": 272,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 4,
-   "story_id": 50762585,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "domain": "an.dywa.ng",
-   "score": 861,
-   "comments": 599,
-   "author": "cbeuw",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50775641,
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "domain": "anthropic.com",
+   "score": 82,
+   "comments": 22,
+   "author": "aghuang",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 5,
-   "story_id": 50769342,
-   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-   "domain": "github.com",
-   "score": 173,
-   "comments": 96,
-   "author": "xhevahir",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50772881,
+   "title": "OpenEMR Electronic Health Record Platform Under Siege",
+   "domain": "vulncheck.com",
+   "score": 83,
+   "comments": 21,
+   "author": "ersinesen",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 6,
-   "story_id": 50767519,
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "domain": "newscientist.com",
-   "score": 170,
-   "comments": 25,
-   "author": "shinryuu",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773827,
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "domain": "rlvrbook.com",
+   "score": 42,
+   "comments": 2,
+   "author": "jonbaer",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 7,
-   "story_id": 50767789,
-   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-   "domain": "sethmlarson.dev",
-   "score": 230,
-   "comments": 92,
-   "author": "lumpa",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773867,
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "domain": "journals.sagepub.com",
+   "score": 34,
+   "comments": 5,
+   "author": "rbanffy",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 8,
-   "story_id": 50769052,
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "domain": "andonlabs.com",
-   "score": 67,
-   "comments": 49,
-   "author": "lukaspetersson",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773105,
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "domain": "github.com",
+   "score": 64,
+   "comments": 35,
+   "author": "tosh",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 9,
-   "story_id": 50769304,
-   "title": "Tinybrowser: A browser running directly in the browser",
-   "domain": "tinybrowser.ericc.ch",
-   "score": 97,
-   "comments": 42,
-   "author": "auraham",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773634,
+   "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+   "domain": "vpetersson.com",
+   "score": 39,
+   "comments": 15,
+   "author": "mvip",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 10,
-   "story_id": 50746337,
-   "title": "The IceCube Neutrino Observatory",
-   "domain": "icecube.wisc.edu",
-   "score": 8,
-   "comments": 0,
-   "author": "tzury",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50772972,
+   "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+   "domain": "github.com",
+   "score": 47,
+   "comments": 15,
+   "author": "dpeckett",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 11,
-   "story_id": 50762368,
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "domain": "cleanyour.tv",
-   "score": 501,
-   "comments": 169,
-   "author": "kls0e",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50772169,
+   "title": "Your Attention Costs $100k",
+   "domain": "tornikeo.com",
+   "score": 820,
+   "comments": 373,
+   "author": "tornikeo",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 12,
-   "story_id": 50764235,
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "domain": "blesswrong.com",
-   "score": 459,
-   "comments": 344,
-   "author": "rachelshu",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50734761,
+   "title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
+   "domain": "scene.p10node.org",
+   "score": 74,
+   "comments": 5,
+   "author": "pierreneter",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 13,
-   "story_id": 50764475,
-   "title": "Claude still falls for old jailbreak exploits",
-   "domain": "spectrum.ieee.org",
-   "score": 346,
-   "comments": 198,
-   "author": "speckx",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773386,
+   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+   "domain": "kidger.site",
+   "score": 23,
+   "comments": 7,
+   "author": "learner_yearner",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 14,
-   "story_id": 50748207,
-   "title": "The Demise of Deno",
-   "domain": "kitsonkelly.com",
-   "score": 43,
-   "comments": 21,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773964,
+   "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+   "domain": "cell.com",
+   "score": 91,
+   "comments": 25,
+   "author": "gavinray",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 15,
-   "story_id": 50729878,
-   "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-   "domain": "nand2mario.github.io",
-   "score": 27,
-   "comments": 2,
-   "author": "wicket",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50770612,
+   "title": "FreeHand",
+   "domain": "microsoft.github.io",
+   "score": 253,
+   "comments": 118,
+   "author": "jhack",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 16,
-   "story_id": 50764364,
-   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "domain": "oaklandside.org",
-   "score": 242,
-   "comments": 73,
-   "author": "gnabgib",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50770393,
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "domain": "bspicesim.com",
+   "score": 212,
+   "comments": 76,
+   "author": "zdw",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 17,
-   "story_id": 50757517,
-   "title": "Intellectual Debt After Generative AI",
-   "domain": "noemamag.com",
-   "score": 555,
-   "comments": 380,
-   "author": "theanonymousone",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50769052,
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "domain": "andonlabs.com",
+   "score": 232,
+   "comments": 165,
+   "author": "lukaspetersson",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 18,
-   "story_id": 50770684,
-   "title": "Pipedream Cybersecurity Incident",
-   "domain": "status.perplexity.com",
-   "score": 13,
-   "comments": 2,
-   "author": "xishi",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50742755,
+   "title": "Forced Colour Testing",
+   "domain": "24a11y.com",
+   "score": 6,
+   "comments": 0,
+   "author": "robin_reala",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 19,
-   "story_id": 50764602,
-   "title": "Our next chapter: Thunderbird Technologies Corporation",
-   "domain": "blog.thunderbird.net",
-   "score": 213,
-   "comments": 131,
-   "author": "abraham",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773516,
+   "title": "Website where an animated cat generates your password",
+   "domain": "catpassword.com",
+   "score": 135,
+   "comments": 45,
+   "author": "thunderbong",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 20,
-   "story_id": 50739109,
-   "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-   "domain": "dbreunig.com",
-   "score": 35,
-   "comments": 14,
-   "author": "dbreunig",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50771319,
+   "title": "California to require businesses to provide customers with human support",
+   "domain": "calmatters.digitaldemocracy.org",
+   "score": 487,
+   "comments": 301,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 21,
-   "story_id": 50765700,
-   "title": "Measuring model capabilities for pacing the frontier",
-   "domain": "anthropic.com",
-   "score": 165,
-   "comments": 82,
-   "author": "georgehill",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50769342,
+   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+   "domain": "github.com",
+   "score": 244,
+   "comments": 152,
+   "author": "xhevahir",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 22,
-   "story_id": 50770896,
-   "title": "NSA, NIST, and post-quantum cryptography",
-   "domain": "blog.cr.yp.to",
-   "score": 4,
-   "comments": 0,
-   "author": "frostbyte64",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50773224,
+   "title": "Why not rewrite ESLint in Rust?",
+   "domain": "github.com",
+   "score": 129,
+   "comments": 120,
+   "author": "ksec",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 23,
-   "story_id": 50758542,
-   "title": "An OS with no threads: The Actor Model",
-   "domain": "timdbg.com",
-   "score": 326,
-   "comments": 144,
-   "author": "ingve",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50774533,
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "domain": "ctvnews.ca",
+   "score": 45,
+   "comments": 9,
+   "author": "ClearwayLaw",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 24,
-   "story_id": 50763084,
-   "title": "The spectrum between coding and vibe coding",
-   "domain": "dmitryfrank.com",
-   "score": 185,
-   "comments": 111,
-   "author": "dimonomid",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50770294,
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "domain": "nordlenord.github.io",
+   "score": 187,
+   "comments": 72,
+   "author": "tukHelix",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 25,
-   "story_id": 50764457,
-   "title": "Open Source Volumetric Capture",
-   "domain": "ritmps.github.io",
-   "score": 153,
-   "comments": 1,
-   "author": "bongoherbert",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50723145,
+   "title": "Making cement in seconds just needs a big microwave",
+   "domain": "arstechnica.com",
+   "score": 85,
+   "comments": 42,
+   "author": "amooe",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 26,
-   "story_id": 50767100,
-   "title": "I just heard from a reliable source that ECC P-256 was broken",
-   "domain": "schneier.com",
-   "score": 395,
-   "comments": 179,
-   "author": "arto",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50770896,
+   "title": "NSA, NIST, and post-quantum cryptography (2022)",
+   "domain": "blog.cr.yp.to",
+   "score": 178,
+   "comments": 22,
+   "author": "frostbyte64",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 27,
-   "story_id": 50762625,
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "story_id": 50772813,
+   "title": "Drop the FFN \u2013 A Column Attention Transformer for TinyStories",
    "domain": "github.com",
-   "score": 277,
-   "comments": 126,
-   "author": "deyvium",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "score": 23,
+   "comments": 1,
+   "author": "gaojiamin",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 28,
-   "story_id": 50765213,
-   "title": "Rust (game) is being rewritten in C#",
-   "domain": "rust.facepunch.com",
-   "score": 114,
-   "comments": 129,
-   "author": "flykespice",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50775658,
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "domain": "openai.com",
+   "score": 77,
+   "comments": 50,
+   "author": "robbiet480",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 29,
-   "story_id": 50769564,
-   "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-   "domain": "triplebit.org",
-   "score": 18,
+   "story_id": 50773480,
+   "title": "A growing number of heists target cargoes of kit for data centres",
+   "domain": "economist.com",
+   "score": 11,
    "comments": 0,
-   "author": "reader9274",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "author": "edward",
+   "snapshot_at": "2026-12-05T18:02:23"
   },
   {
    "rank": 30,
-   "story_id": 50764816,
-   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-   "domain": "blog.darlinghq.org",
-   "score": 140,
-   "comments": 27,
-   "author": "LubosD",
-   "snapshot_at": "2026-12-05T07:51:24"
+   "story_id": 50768834,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "domain": "echo.ls",
+   "score": 771,
+   "comments": 389,
+   "author": "maplet",
+   "snapshot_at": "2026-12-05T18:02:23"
   }
  ],
  "quality": {
@@ -798,10 +798,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 12290,
-   "fct_stories": 3892
+   "stg_snapshots": 12389,
+   "fct_stories": 3944
   },
-  "newest_snapshot_at": "2026-12-05T07:51:24+00:00",
+  "newest_snapshot_at": "2026-12-05T18:02:23+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
