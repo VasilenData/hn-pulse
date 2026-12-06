@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:08:46+00:00",
+ "generated_at": "2026-12-06T07:38:41+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -269,18 +269,18 @@
   },
   {
    "day": "2026-12-06",
-   "snapshots": 1,
-   "distinct_stories": 100,
-   "avg_score": 170.3,
-   "avg_comments": 84.1
+   "snapshots": 2,
+   "distinct_stories": 137,
+   "avg_score": 185.0,
+   "avg_comments": 88.5
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 318,
-   "avg_peak_score": 146.8,
-   "total_comments": 19597
+   "stories": 325,
+   "avg_peak_score": 145.1,
+   "total_comments": 19742
   },
   {
    "domain": "twitter.com",
@@ -302,21 +302,21 @@
   },
   {
    "domain": "reuters.com",
-   "stories": 44,
-   "avg_peak_score": 109.0,
-   "total_comments": 4657
+   "stories": 45,
+   "avg_peak_score": 107.6,
+   "total_comments": 4665
   },
   {
    "domain": "arxiv.org",
    "stories": 40,
-   "avg_peak_score": 89.6,
+   "avg_peak_score": 90.1,
    "total_comments": 1138
   },
   {
    "domain": "arstechnica.com",
    "stories": 35,
-   "avg_peak_score": 98.0,
-   "total_comments": 2346
+   "avg_peak_score": 98.3,
+   "total_comments": 2348
   },
   {
    "domain": "youtube.com",
@@ -370,57 +370,57 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 137,
-   "avg_peak_score": 116.3
+   "stories": 141,
+   "avg_peak_score": 116.2
   },
   {
    "posted_hour_utc": 1,
-   "stories": 123,
-   "avg_peak_score": 116.0
+   "stories": 124,
+   "avg_peak_score": 115.2
   },
   {
    "posted_hour_utc": 2,
-   "stories": 118,
-   "avg_peak_score": 128.9
+   "stories": 124,
+   "avg_peak_score": 125.3
   },
   {
    "posted_hour_utc": 3,
-   "stories": 125,
-   "avg_peak_score": 117.2
+   "stories": 128,
+   "avg_peak_score": 115.0
   },
   {
    "posted_hour_utc": 4,
-   "stories": 97,
-   "avg_peak_score": 115.5
+   "stories": 101,
+   "avg_peak_score": 113.3
   },
   {
    "posted_hour_utc": 5,
-   "stories": 101,
-   "avg_peak_score": 107.2
+   "stories": 107,
+   "avg_peak_score": 102.4
   },
   {
    "posted_hour_utc": 6,
-   "stories": 60,
-   "avg_peak_score": 170.6
+   "stories": 62,
+   "avg_peak_score": 165.8
   },
   {
    "posted_hour_utc": 7,
    "stories": 65,
-   "avg_peak_score": 190.4
+   "avg_peak_score": 190.6
   },
   {
    "posted_hour_utc": 8,
    "stories": 73,
-   "avg_peak_score": 159.0
+   "avg_peak_score": 159.5
   },
   {
    "posted_hour_utc": 9,
    "stories": 85,
-   "avg_peak_score": 160.7
+   "avg_peak_score": 161.0
   },
   {
    "posted_hour_utc": 10,
-   "stories": 92,
+   "stories": 93,
    "avg_peak_score": 219.0
   },
   {
@@ -430,365 +430,365 @@
   },
   {
    "posted_hour_utc": 12,
-   "stories": 143,
-   "avg_peak_score": 218.2
+   "stories": 144,
+   "avg_peak_score": 217.6
   },
   {
    "posted_hour_utc": 13,
    "stories": 179,
-   "avg_peak_score": 177.4
+   "avg_peak_score": 178.0
   },
   {
    "posted_hour_utc": 14,
-   "stories": 249,
-   "avg_peak_score": 170.9
+   "stories": 250,
+   "avg_peak_score": 172.2
   },
   {
    "posted_hour_utc": 15,
-   "stories": 296,
-   "avg_peak_score": 167.2
+   "stories": 298,
+   "avg_peak_score": 166.4
   },
   {
    "posted_hour_utc": 16,
-   "stories": 252,
-   "avg_peak_score": 157.6
+   "stories": 253,
+   "avg_peak_score": 157.2
   },
   {
    "posted_hour_utc": 17,
    "stories": 281,
-   "avg_peak_score": 192.3
+   "avg_peak_score": 193.6
   },
   {
    "posted_hour_utc": 18,
    "stories": 281,
-   "avg_peak_score": 163.4
+   "avg_peak_score": 163.5
   },
   {
    "posted_hour_utc": 19,
    "stories": 251,
-   "avg_peak_score": 156.1
+   "avg_peak_score": 157.0
   },
   {
    "posted_hour_utc": 20,
-   "stories": 250,
-   "avg_peak_score": 119.6
+   "stories": 251,
+   "avg_peak_score": 120.3
   },
   {
    "posted_hour_utc": 21,
    "stories": 234,
-   "avg_peak_score": 167.1
+   "avg_peak_score": 169.1
   },
   {
    "posted_hour_utc": 22,
    "stories": 205,
-   "avg_peak_score": 126.8
+   "avg_peak_score": 127.2
   },
   {
    "posted_hour_utc": 23,
-   "stories": 173,
+   "stories": 175,
    "avg_peak_score": 142.7
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50775641,
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "domain": "anthropic.com",
-   "score": 830,
-   "comments": 611,
-   "author": "aghuang",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50781297,
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "domain": "github.com",
+   "score": 57,
+   "comments": 13,
+   "author": "weeha",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 2,
-   "story_id": 50778049,
-   "title": "OpenBridge, a modern standard for industrial UIs",
-   "domain": "openbridge.no",
-   "score": 128,
-   "comments": 18,
-   "author": "starkparker",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780836,
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "domain": "microsoft.ai",
+   "score": 165,
+   "comments": 37,
+   "author": "gmays",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 3,
-   "story_id": 50776787,
-   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "domain": "dreamstation.systems",
-   "score": 147,
-   "comments": 25,
-   "author": "robinpie",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50775641,
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "domain": "anthropic.com",
+   "score": 1064,
+   "comments": 720,
+   "author": "aghuang",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 4,
-   "story_id": 50772169,
-   "title": "Your Attention Costs $100k",
-   "domain": "tornikeo.com",
-   "score": 974,
-   "comments": 427,
-   "author": "tornikeo",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780204,
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "domain": "esa.int",
+   "score": 107,
+   "comments": 35,
+   "author": "rexbee",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 5,
-   "story_id": 50777765,
-   "title": "Cryptography rumors are getting more specific",
-   "domain": "johndcook.com",
-   "score": 74,
-   "comments": 39,
-   "author": "christophetd",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50779419,
+   "title": "The bitter lesson for agent memory",
+   "domain": "hatchery.build",
+   "score": 267,
+   "comments": 86,
+   "author": "tosh",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 6,
-   "story_id": 50777899,
-   "title": "I'm Archiving the GTK Bindings",
-   "domain": "forum.crystal-lang.org",
-   "score": 52,
-   "comments": 28,
-   "author": "ht_th",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50778976,
+   "title": "I gave Claude a $100 drone and some instructions",
+   "domain": "oleksgorpynich.com",
+   "score": 155,
+   "comments": 51,
+   "author": "oleksg",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 7,
-   "story_id": 50772977,
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "domain": "github.com",
-   "score": 523,
-   "comments": 266,
-   "author": "throw0101d",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780145,
+   "title": "Open Music Theory",
+   "domain": "viva.pressbooks.pub",
+   "score": 119,
+   "comments": 22,
+   "author": "gregsadetsky",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 8,
-   "story_id": 50778105,
-   "title": "RSS Still Works",
-   "domain": "toolbox.rss.here.now",
-   "score": 190,
-   "comments": 80,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50778049,
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "domain": "openbridge.no",
+   "score": 275,
+   "comments": 52,
+   "author": "starkparker",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 9,
-   "story_id": 50774578,
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "domain": "mistral.ai",
-   "score": 302,
-   "comments": 114,
-   "author": "doener",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50727227,
+   "title": "Two-Photon Mesoscope",
+   "domain": "github.com",
+   "score": 40,
+   "comments": 3,
+   "author": "tobr",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 10,
-   "story_id": 50778103,
-   "title": "Royal Society Publishing Photography Competition Finalists 2026",
-   "domain": "royalsociety.org",
-   "score": 34,
-   "comments": 3,
-   "author": "gnabgib",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50779630,
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "domain": "github.com",
+   "score": 112,
+   "comments": 31,
+   "author": "hochmartinez",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 11,
-   "story_id": 50776982,
-   "title": "The need for at least a third mobile OS option",
-   "domain": "blog.ovalerio.net",
-   "score": 79,
-   "comments": 53,
-   "author": "brazukadev",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50717499,
+   "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+   "domain": "github.com",
+   "score": 59,
+   "comments": 1,
+   "author": "tingletech",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 12,
-   "story_id": 50775795,
-   "title": "Yes, P-256 is probably cooked",
-   "domain": "int08h.com",
-   "score": 190,
-   "comments": 96,
-   "author": "int08h",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780294,
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "domain": "hazyresearch.stanford.edu",
+   "score": 57,
+   "comments": 4,
+   "author": "tomrod",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 13,
-   "story_id": 50777858,
-   "title": "Science Fiction for People Who Hate Science Fiction",
-   "domain": "classicsofsciencefiction.com",
-   "score": 47,
-   "comments": 68,
-   "author": "rdmuser",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50781172,
+   "title": "Pioneer Head Unit Animations",
+   "domain": "github.com",
+   "score": 14,
+   "comments": 4,
+   "author": "kakadu",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 14,
-   "story_id": 50743213,
-   "title": "Proof-oriented programming in Verus vs. Lean",
-   "domain": "willcrichton.net",
-   "score": 29,
-   "comments": 4,
-   "author": "fanf2",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50776982,
+   "title": "The need for at least a third mobile OS option",
+   "domain": "blog.ovalerio.net",
+   "score": 226,
+   "comments": 161,
+   "author": "brazukadev",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 15,
-   "story_id": 50777949,
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "domain": "latinamericanpost.com",
-   "score": 127,
-   "comments": 37,
-   "author": "gnabgib",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50774578,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "domain": "mistral.ai",
+   "score": 382,
+   "comments": 131,
+   "author": "doener",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 16,
-   "story_id": 50722754,
-   "title": "Celestial Navigation",
-   "domain": "calebkruse.com",
-   "score": 17,
-   "comments": 1,
-   "author": "oliverkwebb",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50722008,
+   "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+   "domain": "sciencefocus.com",
+   "score": 30,
+   "comments": 3,
+   "author": "ColinWright",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 17,
-   "story_id": 50777628,
-   "title": "Anthropic is not living up to its ideals",
-   "domain": "lesswrong.com",
-   "score": 225,
-   "comments": 154,
-   "author": "eatitraw",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780464,
+   "title": "Practical Quantum Safe Bitcoin",
+   "domain": "github.com",
+   "score": 34,
+   "comments": 20,
+   "author": "jv22222",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 18,
-   "story_id": 50778581,
-   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides \u2013 15 Models",
-   "domain": "roboticscenter.ai",
-   "score": 7,
-   "comments": 4,
-   "author": "extraextra",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50780803,
+   "title": "Time to Replace the Managers with AI?",
+   "domain": "openexecutive.ai",
+   "score": 20,
+   "comments": 18,
+   "author": "GrumpySciGuy",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 19,
-   "story_id": 50777717,
-   "title": "All-Attention Transformer",
-   "domain": "arxiv.org",
-   "score": 24,
-   "comments": 8,
-   "author": "E-Reverance",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50776787,
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "domain": "dreamstation.systems",
+   "score": 204,
+   "comments": 35,
+   "author": "robinpie",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 20,
-   "story_id": 50773224,
-   "title": "Why not rewrite ESLint in Rust?",
-   "domain": "github.com",
-   "score": 218,
-   "comments": 203,
-   "author": "ksec",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50781274,
+   "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+   "domain": "polyproto.org",
+   "score": 9,
+   "comments": 3,
+   "author": "matanyall",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 21,
-   "story_id": 50773867,
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "domain": "journals.sagepub.com",
-   "score": 102,
-   "comments": 43,
-   "author": "rbanffy",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50781605,
+   "title": "Minisign 2 Is Here",
+   "domain": "00f.net",
+   "score": 4,
+   "comments": 0,
+   "author": "chmaynard",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 22,
-   "story_id": 50773827,
-   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-   "domain": "rlvrbook.com",
-   "score": 100,
-   "comments": 12,
-   "author": "jonbaer",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50775795,
+   "title": "Yes, P-256 is probably cooked",
+   "domain": "int08h.com",
+   "score": 300,
+   "comments": 157,
+   "author": "int08h",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 23,
-   "story_id": 50772881,
-   "title": "OpenEMR Electronic Health Record Platform Under Siege",
-   "domain": "vulncheck.com",
-   "score": 123,
-   "comments": 48,
-   "author": "ersinesen",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50761662,
+   "title": "Owls in Towels",
+   "domain": "owlsintowels.org",
+   "score": 420,
+   "comments": 43,
+   "author": "jjgreen",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 24,
-   "story_id": 50773386,
-   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-   "domain": "kidger.site",
-   "score": 82,
-   "comments": 38,
-   "author": "learner_yearner",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50716402,
+   "title": "Investigating Phantom Memory in Kubernetes",
+   "domain": "hatchet.run",
+   "score": 10,
+   "comments": 0,
+   "author": "abelanger",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 25,
-   "story_id": 50770970,
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "domain": "consumerrights.wiki",
-   "score": 795,
-   "comments": 422,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50762542,
+   "title": "They should be dead: how snow insects survive freezing temps",
+   "domain": "quantamagazine.org",
+   "score": 10,
+   "comments": 1,
+   "author": "titusblair",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 26,
-   "story_id": 50778122,
-   "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
-   "domain": "d20bench.com",
-   "score": 8,
-   "comments": 1,
-   "author": "johnpolacek",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50744404,
+   "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+   "domain": "new.life.com",
+   "score": 20,
+   "comments": 2,
+   "author": "goatley",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 27,
-   "story_id": 50773105,
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "domain": "github.com",
-   "score": 109,
-   "comments": 57,
-   "author": "tosh",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50779417,
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "domain": "ghollbeck.github.io",
+   "score": 58,
+   "comments": 29,
+   "author": "flawn",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 28,
-   "story_id": 50773480,
-   "title": "A growing number of heists target cargoes of kit for data centres",
-   "domain": "economist.com",
-   "score": 70,
-   "comments": 18,
-   "author": "edward",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50777858,
+   "title": "Science fiction for people who hate science fiction",
+   "domain": "classicsofsciencefiction.com",
+   "score": 109,
+   "comments": 172,
+   "author": "rdmuser",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 29,
-   "story_id": 50734761,
-   "title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
-   "domain": "scene.p10node.org",
-   "score": 140,
-   "comments": 14,
-   "author": "pierreneter",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50777765,
+   "title": "Cryptography rumors are getting more specific",
+   "domain": "johndcook.com",
+   "score": 180,
+   "comments": 124,
+   "author": "christophetd",
+   "snapshot_at": "2026-12-06T07:38:35"
   },
   {
    "rank": 30,
-   "story_id": 50735798,
-   "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-   "domain": "quantumzeitgeist.com",
-   "score": 19,
-   "comments": 2,
-   "author": "rmason",
-   "snapshot_at": "2026-12-06T00:08:39"
+   "story_id": 50781026,
+   "title": "New York court bars Kalshi from offering sports bets to users under 21",
+   "domain": "reuters.com",
+   "score": 49,
+   "comments": 8,
+   "author": "gwu78",
+   "snapshot_at": "2026-12-06T07:38:35"
   }
  ],
  "quality": {
@@ -805,10 +805,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 12489,
-   "fct_stories": 3985
+   "stg_snapshots": 12589,
+   "fct_stories": 4020
   },
-  "newest_snapshot_at": "2026-12-06T00:08:39+00:00",
+  "newest_snapshot_at": "2026-12-06T07:38:35+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
