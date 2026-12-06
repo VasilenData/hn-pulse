@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:02:30+00:00",
+ "generated_at": "2026-12-06T00:08:46+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -266,14 +266,21 @@
    "distinct_stories": 152,
    "avg_score": 216.3,
    "avg_comments": 105.4
+  },
+  {
+   "day": "2026-12-06",
+   "snapshots": 1,
+   "distinct_stories": 100,
+   "avg_score": 170.3,
+   "avg_comments": 84.1
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 314,
-   "avg_peak_score": 147.4,
-   "total_comments": 19347
+   "stories": 318,
+   "avg_peak_score": 146.8,
+   "total_comments": 19597
   },
   {
    "domain": "twitter.com",
@@ -301,15 +308,15 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 38,
-   "avg_peak_score": 93.4,
-   "total_comments": 1130
+   "stories": 40,
+   "avg_peak_score": 89.6,
+   "total_comments": 1138
   },
   {
    "domain": "arstechnica.com",
    "stories": 35,
-   "avg_peak_score": 97.1,
-   "total_comments": 2333
+   "avg_peak_score": 98.0,
+   "total_comments": 2346
   },
   {
    "domain": "youtube.com",
@@ -349,9 +356,9 @@
   },
   {
    "domain": "wired.com",
-   "stories": 20,
-   "avg_peak_score": 242.4,
-   "total_comments": 3504
+   "stories": 21,
+   "avg_peak_score": 232.1,
+   "total_comments": 3509
   },
   {
    "domain": "cnbc.com",
@@ -364,17 +371,17 @@
   {
    "posted_hour_utc": 0,
    "stories": 137,
-   "avg_peak_score": 115.9
+   "avg_peak_score": 116.3
   },
   {
    "posted_hour_utc": 1,
    "stories": 123,
-   "avg_peak_score": 115.6
+   "avg_peak_score": 116.0
   },
   {
    "posted_hour_utc": 2,
    "stories": 118,
-   "avg_peak_score": 128.8
+   "avg_peak_score": 128.9
   },
   {
    "posted_hour_utc": 3,
@@ -384,37 +391,37 @@
   {
    "posted_hour_utc": 4,
    "stories": 97,
-   "avg_peak_score": 115.0
+   "avg_peak_score": 115.5
   },
   {
    "posted_hour_utc": 5,
    "stories": 101,
-   "avg_peak_score": 105.9
+   "avg_peak_score": 107.2
   },
   {
    "posted_hour_utc": 6,
    "stories": 60,
-   "avg_peak_score": 167.3
+   "avg_peak_score": 170.6
   },
   {
    "posted_hour_utc": 7,
    "stories": 65,
-   "avg_peak_score": 190.0
+   "avg_peak_score": 190.4
   },
   {
    "posted_hour_utc": 8,
    "stories": 73,
-   "avg_peak_score": 156.7
+   "avg_peak_score": 159.0
   },
   {
    "posted_hour_utc": 9,
-   "stories": 84,
-   "avg_peak_score": 162.3
+   "stories": 85,
+   "avg_peak_score": 160.7
   },
   {
    "posted_hour_utc": 10,
    "stories": 92,
-   "avg_peak_score": 216.8
+   "avg_peak_score": 219.0
   },
   {
    "posted_hour_utc": 11,
@@ -424,364 +431,364 @@
   {
    "posted_hour_utc": 12,
    "stories": 143,
-   "avg_peak_score": 216.0
+   "avg_peak_score": 218.2
   },
   {
    "posted_hour_utc": 13,
    "stories": 179,
-   "avg_peak_score": 175.3
+   "avg_peak_score": 177.4
   },
   {
    "posted_hour_utc": 14,
    "stories": 249,
-   "avg_peak_score": 169.8
+   "avg_peak_score": 170.9
   },
   {
    "posted_hour_utc": 15,
    "stories": 296,
-   "avg_peak_score": 166.3
+   "avg_peak_score": 167.2
   },
   {
    "posted_hour_utc": 16,
-   "stories": 250,
-   "avg_peak_score": 158.6
+   "stories": 252,
+   "avg_peak_score": 157.6
   },
   {
    "posted_hour_utc": 17,
-   "stories": 278,
-   "avg_peak_score": 190.1
+   "stories": 281,
+   "avg_peak_score": 192.3
   },
   {
    "posted_hour_utc": 18,
-   "stories": 273,
-   "avg_peak_score": 167.7
+   "stories": 281,
+   "avg_peak_score": 163.4
   },
   {
    "posted_hour_utc": 19,
-   "stories": 244,
-   "avg_peak_score": 159.0
+   "stories": 251,
+   "avg_peak_score": 156.1
   },
   {
    "posted_hour_utc": 20,
-   "stories": 244,
-   "avg_peak_score": 121.0
+   "stories": 250,
+   "avg_peak_score": 119.6
   },
   {
    "posted_hour_utc": 21,
-   "stories": 225,
-   "avg_peak_score": 171.1
+   "stories": 234,
+   "avg_peak_score": 167.1
   },
   {
    "posted_hour_utc": 22,
-   "stories": 201,
-   "avg_peak_score": 129.2
+   "stories": 205,
+   "avg_peak_score": 126.8
   },
   {
    "posted_hour_utc": 23,
-   "stories": 172,
-   "avg_peak_score": 143.5
+   "stories": 173,
+   "avg_peak_score": 142.7
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50772977,
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "domain": "github.com",
-   "score": 322,
-   "comments": 143,
-   "author": "throw0101d",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 2,
-   "story_id": 50774578,
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "domain": "mistral.ai",
-   "score": 87,
-   "comments": 27,
-   "author": "doener",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 3,
-   "story_id": 50770970,
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "domain": "consumerrights.wiki",
-   "score": 613,
-   "comments": 272,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 4,
    "story_id": 50775641,
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "domain": "anthropic.com",
-   "score": 82,
-   "comments": 22,
+   "score": 830,
+   "comments": 611,
    "author": "aghuang",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
-   "rank": 5,
-   "story_id": 50772881,
-   "title": "OpenEMR Electronic Health Record Platform Under Siege",
-   "domain": "vulncheck.com",
-   "score": 83,
-   "comments": 21,
-   "author": "ersinesen",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "rank": 2,
+   "story_id": 50778049,
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "domain": "openbridge.no",
+   "score": 128,
+   "comments": 18,
+   "author": "starkparker",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
-   "rank": 6,
-   "story_id": 50773827,
-   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-   "domain": "rlvrbook.com",
-   "score": 42,
-   "comments": 2,
-   "author": "jonbaer",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "rank": 3,
+   "story_id": 50776787,
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "domain": "dreamstation.systems",
+   "score": 147,
+   "comments": 25,
+   "author": "robinpie",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
-   "rank": 7,
-   "story_id": 50773867,
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "domain": "journals.sagepub.com",
-   "score": 34,
-   "comments": 5,
-   "author": "rbanffy",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 8,
-   "story_id": 50773105,
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
-   "domain": "github.com",
-   "score": 64,
-   "comments": 35,
-   "author": "tosh",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 9,
-   "story_id": 50773634,
-   "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-   "domain": "vpetersson.com",
-   "score": 39,
-   "comments": 15,
-   "author": "mvip",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 10,
-   "story_id": 50772972,
-   "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-   "domain": "github.com",
-   "score": 47,
-   "comments": 15,
-   "author": "dpeckett",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 11,
+   "rank": 4,
    "story_id": 50772169,
    "title": "Your Attention Costs $100k",
    "domain": "tornikeo.com",
-   "score": 820,
-   "comments": 373,
+   "score": 974,
+   "comments": 427,
    "author": "tornikeo",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 5,
+   "story_id": 50777765,
+   "title": "Cryptography rumors are getting more specific",
+   "domain": "johndcook.com",
+   "score": 74,
+   "comments": 39,
+   "author": "christophetd",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 6,
+   "story_id": 50777899,
+   "title": "I'm Archiving the GTK Bindings",
+   "domain": "forum.crystal-lang.org",
+   "score": 52,
+   "comments": 28,
+   "author": "ht_th",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 7,
+   "story_id": 50772977,
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "domain": "github.com",
+   "score": 523,
+   "comments": 266,
+   "author": "throw0101d",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 8,
+   "story_id": 50778105,
+   "title": "RSS Still Works",
+   "domain": "toolbox.rss.here.now",
+   "score": 190,
+   "comments": 80,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 9,
+   "story_id": 50774578,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "domain": "mistral.ai",
+   "score": 302,
+   "comments": 114,
+   "author": "doener",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 10,
+   "story_id": 50778103,
+   "title": "Royal Society Publishing Photography Competition Finalists 2026",
+   "domain": "royalsociety.org",
+   "score": 34,
+   "comments": 3,
+   "author": "gnabgib",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 11,
+   "story_id": 50776982,
+   "title": "The need for at least a third mobile OS option",
+   "domain": "blog.ovalerio.net",
+   "score": 79,
+   "comments": 53,
+   "author": "brazukadev",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 12,
-   "story_id": 50734761,
-   "title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
-   "domain": "scene.p10node.org",
-   "score": 74,
-   "comments": 5,
-   "author": "pierreneter",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50775795,
+   "title": "Yes, P-256 is probably cooked",
+   "domain": "int08h.com",
+   "score": 190,
+   "comments": 96,
+   "author": "int08h",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 13,
-   "story_id": 50773386,
-   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-   "domain": "kidger.site",
-   "score": 23,
-   "comments": 7,
-   "author": "learner_yearner",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50777858,
+   "title": "Science Fiction for People Who Hate Science Fiction",
+   "domain": "classicsofsciencefiction.com",
+   "score": 47,
+   "comments": 68,
+   "author": "rdmuser",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 14,
-   "story_id": 50773964,
-   "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-   "domain": "cell.com",
-   "score": 91,
-   "comments": 25,
-   "author": "gavinray",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50743213,
+   "title": "Proof-oriented programming in Verus vs. Lean",
+   "domain": "willcrichton.net",
+   "score": 29,
+   "comments": 4,
+   "author": "fanf2",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 15,
-   "story_id": 50770612,
-   "title": "FreeHand",
-   "domain": "microsoft.github.io",
-   "score": 253,
-   "comments": 118,
-   "author": "jhack",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50777949,
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "domain": "latinamericanpost.com",
+   "score": 127,
+   "comments": 37,
+   "author": "gnabgib",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 16,
-   "story_id": 50770393,
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "domain": "bspicesim.com",
-   "score": 212,
-   "comments": 76,
-   "author": "zdw",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50722754,
+   "title": "Celestial Navigation",
+   "domain": "calebkruse.com",
+   "score": 17,
+   "comments": 1,
+   "author": "oliverkwebb",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 17,
-   "story_id": 50769052,
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "domain": "andonlabs.com",
-   "score": 232,
-   "comments": 165,
-   "author": "lukaspetersson",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50777628,
+   "title": "Anthropic is not living up to its ideals",
+   "domain": "lesswrong.com",
+   "score": 225,
+   "comments": 154,
+   "author": "eatitraw",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 18,
-   "story_id": 50742755,
-   "title": "Forced Colour Testing",
-   "domain": "24a11y.com",
-   "score": 6,
-   "comments": 0,
-   "author": "robin_reala",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50778581,
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides \u2013 15 Models",
+   "domain": "roboticscenter.ai",
+   "score": 7,
+   "comments": 4,
+   "author": "extraextra",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 19,
-   "story_id": 50773516,
-   "title": "Website where an animated cat generates your password",
-   "domain": "catpassword.com",
-   "score": 135,
-   "comments": 45,
-   "author": "thunderbong",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50777717,
+   "title": "All-Attention Transformer",
+   "domain": "arxiv.org",
+   "score": 24,
+   "comments": 8,
+   "author": "E-Reverance",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 20,
-   "story_id": 50771319,
-   "title": "California to require businesses to provide customers with human support",
-   "domain": "calmatters.digitaldemocracy.org",
-   "score": 487,
-   "comments": 301,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 21,
-   "story_id": 50769342,
-   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-   "domain": "github.com",
-   "score": 244,
-   "comments": 152,
-   "author": "xhevahir",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 22,
    "story_id": 50773224,
    "title": "Why not rewrite ESLint in Rust?",
    "domain": "github.com",
-   "score": 129,
-   "comments": 120,
+   "score": 218,
+   "comments": 203,
    "author": "ksec",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 21,
+   "story_id": 50773867,
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "domain": "journals.sagepub.com",
+   "score": 102,
+   "comments": 43,
+   "author": "rbanffy",
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 22,
+   "story_id": 50773827,
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "domain": "rlvrbook.com",
+   "score": 100,
+   "comments": 12,
+   "author": "jonbaer",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 23,
-   "story_id": 50774533,
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-   "domain": "ctvnews.ca",
-   "score": 45,
-   "comments": 9,
-   "author": "ClearwayLaw",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50772881,
+   "title": "OpenEMR Electronic Health Record Platform Under Siege",
+   "domain": "vulncheck.com",
+   "score": 123,
+   "comments": 48,
+   "author": "ersinesen",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 24,
-   "story_id": 50770294,
-   "title": "What broke when I enabled PQC for Git and SSH",
-   "domain": "nordlenord.github.io",
-   "score": 187,
-   "comments": 72,
-   "author": "tukHelix",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50773386,
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "domain": "kidger.site",
+   "score": 82,
+   "comments": 38,
+   "author": "learner_yearner",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 25,
-   "story_id": 50723145,
-   "title": "Making cement in seconds just needs a big microwave",
-   "domain": "arstechnica.com",
-   "score": 85,
-   "comments": 42,
-   "author": "amooe",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50770970,
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "domain": "consumerrights.wiki",
+   "score": 795,
+   "comments": 422,
+   "author": "DeepLogin",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 26,
-   "story_id": 50770896,
-   "title": "NSA, NIST, and post-quantum cryptography (2022)",
-   "domain": "blog.cr.yp.to",
-   "score": 178,
-   "comments": 22,
-   "author": "frostbyte64",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50778122,
+   "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "domain": "d20bench.com",
+   "score": 8,
+   "comments": 1,
+   "author": "johnpolacek",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 27,
-   "story_id": 50772813,
-   "title": "Drop the FFN \u2013 A Column Attention Transformer for TinyStories",
+   "story_id": 50773105,
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
    "domain": "github.com",
-   "score": 23,
-   "comments": 1,
-   "author": "gaojiamin",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "score": 109,
+   "comments": 57,
+   "author": "tosh",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 28,
-   "story_id": 50775658,
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "domain": "openai.com",
-   "score": 77,
-   "comments": 50,
-   "author": "robbiet480",
-   "snapshot_at": "2026-12-05T18:02:23"
-  },
-  {
-   "rank": 29,
    "story_id": 50773480,
    "title": "A growing number of heists target cargoes of kit for data centres",
    "domain": "economist.com",
-   "score": 11,
-   "comments": 0,
+   "score": 70,
+   "comments": 18,
    "author": "edward",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "snapshot_at": "2026-12-06T00:08:39"
+  },
+  {
+   "rank": 29,
+   "story_id": 50734761,
+   "title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
+   "domain": "scene.p10node.org",
+   "score": 140,
+   "comments": 14,
+   "author": "pierreneter",
+   "snapshot_at": "2026-12-06T00:08:39"
   },
   {
    "rank": 30,
-   "story_id": 50768834,
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "domain": "echo.ls",
-   "score": 771,
-   "comments": 389,
-   "author": "maplet",
-   "snapshot_at": "2026-12-05T18:02:23"
+   "story_id": 50735798,
+   "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+   "domain": "quantumzeitgeist.com",
+   "score": 19,
+   "comments": 2,
+   "author": "rmason",
+   "snapshot_at": "2026-12-06T00:08:39"
   }
  ],
  "quality": {
@@ -798,10 +805,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 12389,
-   "fct_stories": 3944
+   "stg_snapshots": 12489,
+   "fct_stories": 3985
   },
-  "newest_snapshot_at": "2026-12-05T18:02:23+00:00",
+  "newest_snapshot_at": "2026-12-06T00:08:39+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
