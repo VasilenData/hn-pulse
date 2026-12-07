@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:35:26+00:00",
+ "generated_at": "2026-12-07T22:55:56+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -276,24 +276,24 @@
   },
   {
    "day": "2026-12-07",
-   "snapshots": 2,
-   "distinct_stories": 135,
-   "avg_score": 208.4,
-   "avg_comments": 92.5
+   "snapshots": 3,
+   "distinct_stories": 205,
+   "avg_score": 209.9,
+   "avg_comments": 95.2
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 332,
-   "avg_peak_score": 144.9,
-   "total_comments": 20120
+   "stories": 337,
+   "avg_peak_score": 144.4,
+   "total_comments": 20395
   },
   {
    "domain": "twitter.com",
-   "stories": 79,
-   "avg_peak_score": 169.7,
-   "total_comments": 8214
+   "stories": 80,
+   "avg_peak_score": 170.3,
+   "total_comments": 8289
   },
   {
    "domain": "nytimes.com",
@@ -304,8 +304,8 @@
   {
    "domain": "reuters.com",
    "stories": 47,
-   "avg_peak_score": 110.2,
-   "total_comments": 4970
+   "avg_peak_score": 113.8,
+   "total_comments": 5161
   },
   {
    "domain": "theguardian.com",
@@ -315,9 +315,9 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 41,
-   "avg_peak_score": 89.8,
-   "total_comments": 1144
+   "stories": 42,
+   "avg_peak_score": 91.0,
+   "total_comments": 1242
   },
   {
    "domain": "arstechnica.com",
@@ -327,9 +327,9 @@
   },
   {
    "domain": "youtube.com",
-   "stories": 28,
-   "avg_peak_score": 94.5,
-   "total_comments": 1796
+   "stories": 29,
+   "avg_peak_score": 92.3,
+   "total_comments": 1797
   },
   {
    "domain": "wsj.com",
@@ -377,23 +377,23 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 145,
-   "avg_peak_score": 116.8
+   "stories": 147,
+   "avg_peak_score": 116.5
   },
   {
    "posted_hour_utc": 1,
    "stories": 126,
-   "avg_peak_score": 118.2
+   "avg_peak_score": 119.1
   },
   {
    "posted_hour_utc": 2,
-   "stories": 126,
-   "avg_peak_score": 126.9
+   "stories": 128,
+   "avg_peak_score": 126.7
   },
   {
    "posted_hour_utc": 3,
    "stories": 135,
-   "avg_peak_score": 115.5
+   "avg_peak_score": 120.8
   },
   {
    "posted_hour_utc": 4,
@@ -412,390 +412,390 @@
   },
   {
    "posted_hour_utc": 7,
-   "stories": 68,
-   "avg_peak_score": 187.8
+   "stories": 69,
+   "avg_peak_score": 189.8
   },
   {
    "posted_hour_utc": 8,
-   "stories": 73,
-   "avg_peak_score": 160.0
+   "stories": 77,
+   "avg_peak_score": 159.7
   },
   {
    "posted_hour_utc": 9,
-   "stories": 87,
-   "avg_peak_score": 158.0
+   "stories": 90,
+   "avg_peak_score": 157.9
   },
   {
    "posted_hour_utc": 10,
-   "stories": 95,
-   "avg_peak_score": 216.9
+   "stories": 97,
+   "avg_peak_score": 217.8
   },
   {
    "posted_hour_utc": 11,
-   "stories": 118,
-   "avg_peak_score": 191.0
+   "stories": 122,
+   "avg_peak_score": 192.0
   },
   {
    "posted_hour_utc": 12,
-   "stories": 146,
-   "avg_peak_score": 219.7
+   "stories": 149,
+   "avg_peak_score": 218.8
   },
   {
    "posted_hour_utc": 13,
-   "stories": 184,
-   "avg_peak_score": 179.7
+   "stories": 186,
+   "avg_peak_score": 181.7
   },
   {
    "posted_hour_utc": 14,
-   "stories": 257,
-   "avg_peak_score": 171.2
+   "stories": 263,
+   "avg_peak_score": 172.7
   },
   {
    "posted_hour_utc": 15,
-   "stories": 302,
-   "avg_peak_score": 166.0
+   "stories": 311,
+   "avg_peak_score": 163.1
   },
   {
    "posted_hour_utc": 16,
-   "stories": 262,
-   "avg_peak_score": 160.6
+   "stories": 267,
+   "avg_peak_score": 162.3
   },
   {
    "posted_hour_utc": 17,
-   "stories": 285,
-   "avg_peak_score": 193.3
+   "stories": 289,
+   "avg_peak_score": 193.1
   },
   {
    "posted_hour_utc": 18,
-   "stories": 284,
-   "avg_peak_score": 162.4
+   "stories": 288,
+   "avg_peak_score": 162.5
   },
   {
    "posted_hour_utc": 19,
-   "stories": 256,
-   "avg_peak_score": 155.7
+   "stories": 264,
+   "avg_peak_score": 152.3
   },
   {
    "posted_hour_utc": 20,
-   "stories": 257,
-   "avg_peak_score": 123.5
+   "stories": 260,
+   "avg_peak_score": 123.4
   },
   {
    "posted_hour_utc": 21,
-   "stories": 245,
-   "avg_peak_score": 165.9
+   "stories": 250,
+   "avg_peak_score": 164.9
   },
   {
    "posted_hour_utc": 22,
-   "stories": 213,
+   "stories": 215,
    "avg_peak_score": 128.8
   },
   {
    "posted_hour_utc": 23,
    "stories": 182,
-   "avg_peak_score": 140.7
+   "avg_peak_score": 142.8
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50784883,
-   "title": "Making open-source models reliable research assistants for mathematicians",
-   "domain": "hy.tencent.ai",
-   "score": 883,
-   "comments": 313,
-   "author": "iamjs",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50800677,
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "domain": "openwall.com",
+   "score": 233,
+   "comments": 43,
+   "author": "acossta",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 2,
-   "story_id": 50753954,
-   "title": "Hardware design rules you should never break",
-   "domain": "predictabledesigns.com",
-   "score": 150,
-   "comments": 44,
-   "author": "teleforce",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50798828,
+   "title": "Thank You HN: Six Years of Mathematics",
+   "domain": "news.ycombinator.com",
+   "score": 487,
+   "comments": 66,
+   "author": "susam",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 3,
-   "story_id": 50790089,
-   "title": "Anonymous Lean proof of resolution of singularities",
-   "domain": "math.ias.edu",
-   "score": 371,
-   "comments": 218,
-   "author": "fireflysentinel",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50800830,
+   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+   "domain": "orca.security",
+   "score": 60,
+   "comments": 14,
+   "author": "talboren",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 4,
-   "story_id": 50790598,
-   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-   "domain": "lesswrong.com",
-   "score": 129,
-   "comments": 94,
-   "author": "eatitraw",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50799662,
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "domain": "cohere.com",
+   "score": 166,
+   "comments": 60,
+   "author": "handfuloflight",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 5,
-   "story_id": 50790743,
-   "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-   "domain": "chetaslua.github.io",
-   "score": 418,
-   "comments": 86,
-   "author": "FiderHi",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50797510,
+   "title": "They are vibecoding in the field",
+   "domain": "fig.blue",
+   "score": 359,
+   "comments": 227,
+   "author": "nathanfig",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 6,
-   "story_id": 50790663,
-   "title": "FreeCAD 26.3 released, moving to three releases a year",
-   "domain": "github.com",
-   "score": 90,
-   "comments": 45,
-   "author": "AlenaSato",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50779738,
+   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+   "domain": "bsky.app",
+   "score": 56,
+   "comments": 22,
+   "author": "luu",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 7,
-   "story_id": 50760568,
-   "title": "Visited Links Are Purple",
-   "domain": "dbushell.com",
-   "score": 58,
-   "comments": 21,
-   "author": "surprisetalk",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50797321,
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "domain": "vox.com",
+   "score": 219,
+   "comments": 145,
+   "author": "NaOH",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 8,
-   "story_id": 50787397,
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "domain": "reuters.com",
-   "score": 299,
-   "comments": 295,
-   "author": "m-hodges",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50793983,
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "domain": "teamviewer.com",
+   "score": 503,
+   "comments": 136,
+   "author": "gaybees",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 9,
-   "story_id": 50785014,
-   "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-   "domain": "dogatekin.com",
-   "score": 514,
-   "comments": 80,
-   "author": "thetrustworthy",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50744488,
+   "title": "Xbox CLI",
+   "domain": "github.com",
+   "score": 130,
+   "comments": 57,
+   "author": "tosh",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 10,
-   "story_id": 50788025,
-   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-   "domain": "github.com",
-   "score": 173,
-   "comments": 49,
-   "author": "mateusz6768",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50762214,
+   "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+   "domain": "psu.edu",
+   "score": 20,
+   "comments": 6,
+   "author": "gmays",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 11,
-   "story_id": 50716851,
-   "title": "I randomly started caring about coconut water",
-   "domain": "natewooding.com",
-   "score": 427,
-   "comments": 287,
-   "author": "mcbobgorge",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50797440,
+   "title": "GitHub needs collective moderation primitives",
+   "domain": "blog.yossarian.net",
+   "score": 160,
+   "comments": 86,
+   "author": "woodruffw",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 12,
-   "story_id": 50787943,
-   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-   "domain": "ashutoshai.com",
-   "score": 140,
-   "comments": 35,
-   "author": "robrain",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50797973,
+   "title": "Ask HN: Is Learning a Waste of Time?",
+   "domain": "news.ycombinator.com",
+   "score": 166,
+   "comments": 188,
+   "author": "dylanhouli",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 13,
-   "story_id": 50781892,
-   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-   "domain": "techpowerup.com",
-   "score": 322,
-   "comments": 151,
-   "author": "lucamark",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50799396,
+   "title": "Disruption with GitHub Actions",
+   "domain": "githubstatus.com",
+   "score": 81,
+   "comments": 48,
+   "author": "damontal",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 14,
-   "story_id": 50788058,
-   "title": "Show HN: German Enigma Machine Walkthrough",
-   "domain": "raemond.com",
-   "score": 124,
-   "comments": 10,
-   "author": "stingrae",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50794739,
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "domain": "int08h.com",
+   "score": 296,
+   "comments": 110,
+   "author": "int08h",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 15,
-   "story_id": 50758346,
-   "title": "The Arraylist That Never Moves",
-   "domain": "shkhuz.github.io",
-   "score": 36,
-   "comments": 16,
-   "author": "shkhuz",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50783437,
+   "title": "A Better UTF-8 Automaton",
+   "domain": "orlp.net",
+   "score": 66,
+   "comments": 10,
+   "author": "orlp",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 16,
-   "story_id": 50747451,
-   "title": "Funny Bugs: DMA Myths",
-   "domain": "blog.tigris.fr",
-   "score": 5,
-   "comments": 1,
-   "author": "Balinares",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50796259,
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "domain": "krebsonsecurity.com",
+   "score": 155,
+   "comments": 57,
+   "author": "Bender",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 17,
-   "story_id": 50785772,
-   "title": "How fast can you break an elliptic curve?",
-   "domain": "ecdlp.live",
-   "score": 261,
-   "comments": 77,
-   "author": "grittygrease",
-   "snapshot_at": "2026-12-07T08:35:21"
-  },
-  {
-   "rank": 18,
-   "story_id": 50779419,
-   "title": "The bitter lesson for agent memory",
-   "domain": "hatchery.build",
-   "score": 613,
-   "comments": 183,
-   "author": "tosh",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50796504,
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "domain": "news.ycombinator.com",
+   "score": 67,
+   "comments": 69,
+   "author": "nonethewiser",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 19,
-   "story_id": 50787332,
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "domain": "newrepublic.com",
-   "score": 627,
-   "comments": 354,
-   "author": "cdrnsf",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50793627,
+   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "domain": "jakobmaier.at",
+   "score": 474,
+   "comments": 163,
+   "author": "quintussss",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 20,
-   "story_id": 50788769,
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "domain": "twitter.com",
-   "score": 369,
-   "comments": 97,
-   "author": "bennydog224",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50794287,
+   "title": "Tesla and SpaceX end talks over merger",
+   "domain": "ft.com",
+   "score": 289,
+   "comments": 453,
+   "author": "ViktorRay",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 21,
-   "story_id": 50783703,
-   "title": "LLM UI smells and how to avoid them",
-   "domain": "gist.github.com",
-   "score": 925,
-   "comments": 304,
-   "author": "supermatt",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50774390,
+   "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+   "domain": "github.com",
+   "score": 37,
+   "comments": 6,
+   "author": "lemonmint",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 22,
-   "story_id": 50790538,
-   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-   "domain": "cnas.org",
-   "score": 85,
-   "comments": 69,
-   "author": "reasonableklout",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50797112,
+   "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+   "domain": "arxiv.org",
+   "score": 140,
+   "comments": 98,
+   "author": "bathory",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 23,
-   "story_id": 50790124,
-   "title": "The Proof in the Code",
-   "domain": "quantabooks.org",
-   "score": 25,
-   "comments": 2,
-   "author": "kristianpaul",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50746858,
+   "title": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust",
+   "domain": "github.com",
+   "score": 13,
+   "comments": 1,
+   "author": "mateodelnorte",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 24,
-   "story_id": 50788834,
-   "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-   "domain": "unseen-japan.com",
-   "score": 66,
-   "comments": 14,
-   "author": "gnabgib",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50792816,
+   "title": "So all software is free as in money now?",
+   "domain": "matduggan.com",
+   "score": 447,
+   "comments": 374,
+   "author": "self",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 25,
-   "story_id": 50790856,
-   "title": "A dispute over a startup CEO\u2019s $4.6M loan leads to wrongful-termination lawsuit",
-   "domain": "inc.com",
-   "score": 107,
-   "comments": 28,
-   "author": "alex_young",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50798894,
+   "title": "Show HN: A map of where your savings would last a lifetime",
+   "domain": "wheretoretire.app",
+   "score": 36,
+   "comments": 29,
+   "author": "theMamu",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 26,
-   "story_id": 50717212,
-   "title": "A Design for a Mechanical Computer",
-   "domain": "timhutton.github.io",
-   "score": 11,
-   "comments": 0,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50795676,
+   "title": "Materia-UI: A Final Fantasy VII UI component library",
+   "domain": "materia-ui.com",
+   "score": 680,
+   "comments": 136,
+   "author": "harmoni-pet",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 27,
-   "story_id": 50789142,
-   "title": "\"ARR\" Stands for \"Fraud\"",
-   "domain": "maddo.xxx",
-   "score": 168,
-   "comments": 82,
-   "author": "tyre",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50792971,
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "domain": "wasmdroid.dev",
+   "score": 290,
+   "comments": 60,
+   "author": "lucamark",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 28,
-   "story_id": 50785178,
-   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-   "domain": "issei.space",
-   "score": 126,
-   "comments": 84,
-   "author": "issei",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50796407,
+   "title": "Bento: Take Software Apart",
+   "domain": "takeitapart.app",
+   "score": 154,
+   "comments": 58,
+   "author": "auraham",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 29,
-   "story_id": 50787125,
-   "title": "Learnings from running an LLM honeypot network",
-   "domain": "vectoral.com",
-   "score": 101,
-   "comments": 19,
-   "author": "konnora",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50780292,
+   "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
+   "domain": "nsf.gov",
+   "score": 66,
+   "comments": 105,
+   "author": "aanet",
+   "snapshot_at": "2026-12-07T22:55:51"
   },
   {
    "rank": 30,
-   "story_id": 50788570,
-   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-   "domain": "twitter.com",
-   "score": 241,
-   "comments": 83,
-   "author": "MrBuddyCasino",
-   "snapshot_at": "2026-12-07T08:35:21"
+   "story_id": 50772399,
+   "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+   "domain": "modulovalue.com",
+   "score": 65,
+   "comments": 4,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-07T22:55:51"
+  },
+  {
+   "rank": 31,
+   "story_id": 50795410,
+   "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+   "domain": "news.ycombinator.com",
+   "score": 497,
+   "comments": 150,
+   "author": "jamesdwilson",
+   "snapshot_at": "2026-12-07T22:55:51"
   }
  ],
  "quality": {
@@ -812,10 +812,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 12886,
-   "fct_stories": 4122
+   "stg_snapshots": 12985,
+   "fct_stories": 4191
   },
-  "newest_snapshot_at": "2026-12-07T08:35:21+00:00",
+  "newest_snapshot_at": "2026-12-07T22:55:51+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
