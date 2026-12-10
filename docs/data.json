@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:12:49+00:00",
+ "generated_at": "2026-12-10T18:19:11+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -297,24 +297,24 @@
   },
   {
    "day": "2026-12-10",
-   "snapshots": 2,
-   "distinct_stories": 132,
-   "avg_score": 266.2,
-   "avg_comments": 139.5
+   "snapshots": 3,
+   "distinct_stories": 164,
+   "avg_score": 266.0,
+   "avg_comments": 132.6
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 346,
-   "avg_peak_score": 146.1,
-   "total_comments": 21112
+   "stories": 348,
+   "avg_peak_score": 147.2,
+   "total_comments": 21284
   },
   {
    "domain": "twitter.com",
-   "stories": 88,
-   "avg_peak_score": 184.8,
-   "total_comments": 11016
+   "stories": 89,
+   "avg_peak_score": 183.7,
+   "total_comments": 11077
   },
   {
    "domain": "nytimes.com",
@@ -330,33 +330,33 @@
   },
   {
    "domain": "reuters.com",
-   "stories": 47,
-   "avg_peak_score": 113.9,
-   "total_comments": 5173
+   "stories": 48,
+   "avg_peak_score": 113.5,
+   "total_comments": 5193
   },
   {
    "domain": "arxiv.org",
    "stories": 43,
-   "avg_peak_score": 93.9,
-   "total_comments": 1451
+   "avg_peak_score": 94.0,
+   "total_comments": 1454
   },
   {
    "domain": "arstechnica.com",
    "stories": 36,
-   "avg_peak_score": 103.9,
-   "total_comments": 2417
+   "avg_peak_score": 104.6,
+   "total_comments": 2425
   },
   {
    "domain": "youtube.com",
-   "stories": 30,
-   "avg_peak_score": 90.9,
-   "total_comments": 1809
+   "stories": 34,
+   "avg_peak_score": 80.7,
+   "total_comments": 1811
   },
   {
    "domain": "theregister.com",
    "stories": 28,
-   "avg_peak_score": 99.4,
-   "total_comments": 1410
+   "avg_peak_score": 100.8,
+   "total_comments": 1441
   },
   {
    "domain": "wsj.com",
@@ -373,14 +373,14 @@
   {
    "domain": "openai.com",
    "stories": 24,
-   "avg_peak_score": 264.8,
-   "total_comments": 4493
+   "avg_peak_score": 265.2,
+   "total_comments": 4504
   },
   {
    "domain": "wired.com",
-   "stories": 22,
-   "avg_peak_score": 225.6,
-   "total_comments": 3562
+   "stories": 24,
+   "avg_peak_score": 208.2,
+   "total_comments": 3570
   },
   {
    "domain": "reddit.com",
@@ -398,113 +398,113 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 160,
-   "avg_peak_score": 114.4
+   "stories": 161,
+   "avg_peak_score": 114.5
   },
   {
    "posted_hour_utc": 1,
-   "stories": 135,
-   "avg_peak_score": 121.6
+   "stories": 136,
+   "avg_peak_score": 122.2
   },
   {
    "posted_hour_utc": 2,
    "stories": 132,
-   "avg_peak_score": 126.6
+   "avg_peak_score": 127.1
   },
   {
    "posted_hour_utc": 3,
    "stories": 142,
-   "avg_peak_score": 126.9
+   "avg_peak_score": 127.4
   },
   {
    "posted_hour_utc": 4,
    "stories": 112,
-   "avg_peak_score": 113.6
+   "avg_peak_score": 115.3
   },
   {
    "posted_hour_utc": 5,
    "stories": 116,
-   "avg_peak_score": 104.9
+   "avg_peak_score": 105.4
   },
   {
    "posted_hour_utc": 6,
    "stories": 68,
-   "avg_peak_score": 160.8
+   "avg_peak_score": 161.7
   },
   {
    "posted_hour_utc": 7,
-   "stories": 74,
-   "avg_peak_score": 184.2
+   "stories": 75,
+   "avg_peak_score": 181.9
   },
   {
    "posted_hour_utc": 8,
    "stories": 81,
-   "avg_peak_score": 176.0
+   "avg_peak_score": 177.4
   },
   {
    "posted_hour_utc": 9,
    "stories": 99,
-   "avg_peak_score": 146.4
+   "avg_peak_score": 147.5
   },
   {
    "posted_hour_utc": 10,
    "stories": 106,
-   "avg_peak_score": 208.3
+   "avg_peak_score": 215.9
   },
   {
    "posted_hour_utc": 11,
    "stories": 126,
-   "avg_peak_score": 193.4
+   "avg_peak_score": 197.7
   },
   {
    "posted_hour_utc": 12,
-   "stories": 154,
-   "avg_peak_score": 221.2
+   "stories": 159,
+   "avg_peak_score": 234.7
   },
   {
    "posted_hour_utc": 13,
-   "stories": 197,
-   "avg_peak_score": 180.5
+   "stories": 200,
+   "avg_peak_score": 178.8
   },
   {
    "posted_hour_utc": 14,
-   "stories": 274,
-   "avg_peak_score": 181.4
+   "stories": 279,
+   "avg_peak_score": 179.5
   },
   {
    "posted_hour_utc": 15,
-   "stories": 320,
-   "avg_peak_score": 163.1
+   "stories": 324,
+   "avg_peak_score": 161.2
   },
   {
    "posted_hour_utc": 16,
-   "stories": 275,
-   "avg_peak_score": 166.5
+   "stories": 280,
+   "avg_peak_score": 164.0
   },
   {
    "posted_hour_utc": 17,
-   "stories": 300,
-   "avg_peak_score": 203.1
+   "stories": 304,
+   "avg_peak_score": 201.7
   },
   {
    "posted_hour_utc": 18,
-   "stories": 299,
-   "avg_peak_score": 173.0
+   "stories": 301,
+   "avg_peak_score": 172.7
   },
   {
    "posted_hour_utc": 19,
    "stories": 274,
-   "avg_peak_score": 157.2
+   "avg_peak_score": 157.6
   },
   {
    "posted_hour_utc": 20,
    "stories": 274,
-   "avg_peak_score": 121.9
+   "avg_peak_score": 122.0
   },
   {
    "posted_hour_utc": 21,
    "stories": 261,
-   "avg_peak_score": 170.7
+   "avg_peak_score": 171.7
   },
   {
    "posted_hour_utc": 22,
@@ -520,303 +520,303 @@
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50836606,
-   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-   "domain": "maccus.fr",
-   "score": 123,
-   "comments": 36,
-   "author": "qznc",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50837118,
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "domain": "hyperknot.com",
+   "score": 2430,
+   "comments": 593,
+   "author": "hyperknot",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 2,
-   "story_id": 50836021,
-   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-   "domain": "blog.cloudflare.com",
-   "score": 314,
-   "comments": 203,
-   "author": "janee",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50841026,
+   "title": "Gemini Transcribe 1",
+   "domain": "blog.google",
+   "score": 109,
+   "comments": 36,
+   "author": "acossta",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 3,
-   "story_id": 50833569,
-   "title": "Run iOS 27 as an App on Android",
-   "domain": "github.com",
-   "score": 330,
-   "comments": 120,
-   "author": "jeswin",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50836606,
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "domain": "maccus.fr",
+   "score": 670,
+   "comments": 303,
+   "author": "qznc",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 4,
-   "story_id": 50835942,
-   "title": "Apple tests locking iPhone apps over missed device payments",
-   "domain": "geekspin.co",
-   "score": 58,
-   "comments": 42,
-   "author": "walterbell",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50837516,
+   "title": "Qwen-SVG",
+   "domain": "github.com",
+   "score": 425,
+   "comments": 71,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 5,
-   "story_id": 50835779,
-   "title": "Stolen ebike recovery, the FLIT way",
-   "domain": "flit.bike",
-   "score": 46,
-   "comments": 34,
-   "author": "mark_undoio",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50838361,
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "domain": "deepmind.google",
+   "score": 180,
+   "comments": 20,
+   "author": "acossta",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 6,
-   "story_id": 50826306,
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "domain": "soghoian.net",
-   "score": 1147,
-   "comments": 441,
-   "author": "charlieok",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50836021,
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "domain": "blog.cloudflare.com",
+   "score": 827,
+   "comments": 517,
+   "author": "janee",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 7,
-   "story_id": 50817238,
-   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-   "domain": "rollingstone.com",
-   "score": 115,
-   "comments": 59,
-   "author": "toomuchtodo",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50798046,
+   "title": "Raspberry Pi 5 sees suspend to RAM support",
+   "domain": "blog.adafruit.com",
+   "score": 168,
+   "comments": 72,
+   "author": "ishikawa",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 8,
-   "story_id": 50835309,
-   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-   "domain": "ollyconn.com",
-   "score": 52,
-   "comments": 16,
-   "author": "romania1",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50821619,
+   "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+   "domain": "latimes.com",
+   "score": 138,
+   "comments": 58,
+   "author": "mooreds",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 9,
-   "story_id": 50807851,
-   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-   "domain": "blog.bosscher.ch",
-   "score": 204,
-   "comments": 69,
-   "author": "LaurensBER",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50840177,
+   "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+   "domain": "news.ycombinator.com",
+   "score": 60,
+   "comments": 51,
+   "author": "ilyaster",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 10,
-   "story_id": 50832741,
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "story_id": 50833569,
+   "title": "Run iOS 27 as an App on Android",
    "domain": "github.com",
-   "score": 254,
-   "comments": 149,
-   "author": "wondersky",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "score": 459,
+   "comments": 154,
+   "author": "jeswin",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 11,
-   "story_id": 50835970,
-   "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-   "domain": "clickhouse.com",
-   "score": 20,
-   "comments": 2,
-   "author": "tee-es-gee",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50792353,
+   "title": "The Future of Transistor Wires Is the Topological Conductor",
+   "domain": "spectrum.ieee.org",
+   "score": 14,
+   "comments": 4,
+   "author": "girish_r",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 12,
-   "story_id": 50831882,
-   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-   "domain": "fortiguard.com",
-   "score": 189,
-   "comments": 42,
-   "author": "wondersky",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50841736,
+   "title": "Fly consolidating 17 datacenters into 6",
+   "domain": "fly.io",
+   "score": 8,
+   "comments": 1,
+   "author": "blakeashleyjr",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 13,
-   "story_id": 50829167,
-   "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-   "domain": "olo-desktop.com",
-   "score": 470,
-   "comments": 229,
-   "author": "akka47",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50837498,
+   "title": "Programming Vehicles in Games",
+   "domain": "wassimulator.com",
+   "score": 117,
+   "comments": 29,
+   "author": "sph",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 14,
-   "story_id": 50804005,
-   "title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code",
-   "domain": "toaster.locust.lol",
-   "score": 113,
-   "comments": 18,
-   "author": "Aryon111",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50797314,
+   "title": "C# NATS: C# AI and distributed computing",
+   "domain": "github.com",
+   "score": 43,
+   "comments": 14,
+   "author": "northlondoner",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 15,
-   "story_id": 50834275,
-   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-   "domain": "github.com",
-   "score": 42,
-   "comments": 0,
-   "author": "ai2l",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50817238,
+   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "domain": "rollingstone.com",
+   "score": 222,
+   "comments": 112,
+   "author": "toomuchtodo",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 16,
-   "story_id": 50793339,
-   "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-   "domain": "causisresearch.com",
-   "score": 32,
-   "comments": 2,
-   "author": "notinvariant",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50837317,
+   "title": "Unpatched Critical Vulnerabilities in Orjson",
+   "domain": "blog.trailofbits.com",
+   "score": 145,
+   "comments": 24,
+   "author": "ingve",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 17,
-   "story_id": 50828804,
-   "title": ".NET Framework flaw lets unauthenticated attackers run code",
-   "domain": "radar.cloudflare.com",
-   "score": 260,
-   "comments": 102,
-   "author": "testemailfordg2",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50803339,
+   "title": "Beyond Booleans (2025)",
+   "domain": "overreacted.io",
+   "score": 23,
+   "comments": 3,
+   "author": "burntcaramel",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 18,
-   "story_id": 50799357,
-   "title": "A better description of LSM trees",
-   "domain": "scattered-thoughts.net",
-   "score": 38,
-   "comments": 2,
-   "author": "aray07",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50814585,
+   "title": "OpenWrt: Changes to the Security Support Policy",
+   "domain": "lists.openwrt.org",
+   "score": 28,
+   "comments": 5,
+   "author": "mzajc",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 19,
-   "story_id": 50831338,
-   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-   "domain": "sec.cloudapps.cisco.com",
-   "score": 189,
-   "comments": 77,
-   "author": "wondersky",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50831660,
+   "title": "The x86-64 levels do not match the hardware",
+   "domain": "lemire.me",
+   "score": 69,
+   "comments": 46,
+   "author": "zdw",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 20,
-   "story_id": 50823377,
-   "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-   "domain": "weightspacelabs.ai",
-   "score": 561,
-   "comments": 183,
-   "author": "goatley",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50807851,
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "domain": "blog.bosscher.ch",
+   "score": 288,
+   "comments": 90,
+   "author": "LaurensBER",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 21,
-   "story_id": 50817298,
-   "title": "Oranges (2002)",
-   "domain": "zefrank.com",
-   "score": 6,
-   "comments": 1,
-   "author": "colinprince",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50838714,
+   "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+   "domain": "reuters.com",
+   "score": 93,
+   "comments": 20,
+   "author": "geox",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 22,
-   "story_id": 50812380,
-   "title": "How to Cite a Fried Egg",
-   "domain": "joinreboot.org",
-   "score": 4,
-   "comments": 0,
-   "author": "NaOH",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50835309,
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "domain": "ollyconn.com",
+   "score": 165,
+   "comments": 59,
+   "author": "romania1",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 23,
-   "story_id": 50828982,
-   "title": "After Oakland installed classroom air purifiers, kids missed less school",
-   "domain": "oaklandside.org",
-   "score": 632,
-   "comments": 305,
-   "author": "ceejayoz",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50835970,
+   "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+   "domain": "clickhouse.com",
+   "score": 86,
+   "comments": 19,
+   "author": "tee-es-gee",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 24,
-   "story_id": 50803530,
-   "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
-   "domain": "amnh.org",
-   "score": 12,
-   "comments": 1,
-   "author": "Eridanus2",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50835942,
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "domain": "geekspin.co",
+   "score": 224,
+   "comments": 210,
+   "author": "walterbell",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 25,
-   "story_id": 50833479,
-   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "domain": "sarajacobs.house.gov",
-   "score": 356,
-   "comments": 255,
-   "author": "freakynit",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50812380,
+   "title": "How to Cite a Fried Egg",
+   "domain": "joinreboot.org",
+   "score": 53,
+   "comments": 11,
+   "author": "NaOH",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 26,
-   "story_id": 50803988,
-   "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
-   "domain": "perthirtysix.com",
-   "score": 61,
-   "comments": 4,
-   "author": "gmays",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50829167,
+   "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+   "domain": "olo-desktop.com",
+   "score": 549,
+   "comments": 272,
+   "author": "akka47",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 27,
-   "story_id": 50827147,
-   "title": "GPUI Has Its Own Repository",
-   "domain": "zed.dev",
-   "score": 258,
-   "comments": 82,
-   "author": "vquemener",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50832741,
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "domain": "github.com",
+   "score": 314,
+   "comments": 196,
+   "author": "wondersky",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 28,
-   "story_id": 50831582,
-   "title": "Oil Wells Hidden in Plain Sight in L.A",
-   "domain": "lamag.com",
-   "score": 90,
-   "comments": 39,
-   "author": "nixass",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50831882,
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "domain": "fortiguard.com",
+   "score": 221,
+   "comments": 51,
+   "author": "wondersky",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 29,
-   "story_id": 50826766,
-   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-   "domain": "twitter.com",
-   "score": 1029,
-   "comments": 564,
-   "author": "bigwheels",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50793339,
+   "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+   "domain": "causisresearch.com",
+   "score": 78,
+   "comments": 5,
+   "author": "notinvariant",
+   "snapshot_at": "2026-12-10T18:19:02"
   },
   {
    "rank": 30,
-   "story_id": 50808547,
-   "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
-   "domain": "sci.news",
-   "score": 76,
-   "comments": 33,
-   "author": "bookofjoe",
-   "snapshot_at": "2026-12-10T12:12:41"
+   "story_id": 50804005,
+   "title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code",
+   "domain": "toaster.locust.lol",
+   "score": 151,
+   "comments": 27,
+   "author": "Aryon111",
+   "snapshot_at": "2026-12-10T18:19:02"
   }
  ],
  "quality": {
@@ -833,10 +833,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 13480,
-   "fct_stories": 4399
+   "stg_snapshots": 13579,
+   "fct_stories": 4430
   },
-  "newest_snapshot_at": "2026-12-10T12:12:41+00:00",
+  "newest_snapshot_at": "2026-12-10T18:19:02+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
