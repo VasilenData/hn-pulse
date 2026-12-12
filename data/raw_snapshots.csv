@@ -13776,3 +13776,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-12T05:54:26+00:00,98,50842713,Behind the Curtain: Unsafe AI Houses,https://www.axios.com/2026/12/10/ai-nsa-safety-offices,biggerspoon,34,39,2026-12-10T19:12:12+00:00
 2026-12-12T05:54:26+00:00,99,50862180,"A Gem Maintainer Refused My Legacy Ruby Stack. Later, I Shut Down 80 Servers",https://medium.com/@drewdan/a-gem-maintainer-refused-to-maintain-legacy-ruby-four-weeks-later-i-shut-down-80-server-instances-b925e7f752fc,thunderbong,4,0,2026-12-12T03:04:09+00:00
 2026-12-12T05:54:26+00:00,100,50859293,Maryland declares emergency over cyberattacks targeting government agencies,https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292,ericlamb89,30,1,2026-12-11T21:10:15+00:00
+2026-12-12T22:15:33+00:00,1,50867875,The abc conjecture [pdf],https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf,asdfologist,396,390,2026-12-12T18:11:14+00:00
+2026-12-12T22:15:33+00:00,2,50870018,I found re-used images in Alzheimer's papers,https://science.caseyhandmer.com/alzheimers/,momentmaker,40,3,2026-12-12T21:44:48+00:00
+2026-12-12T22:15:33+00:00,3,50869920,OpenAI claims a proof of Schanuel's conjecture [pdf],https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf,ColinWright,32,4,2026-12-12T21:35:37+00:00
+2026-12-12T22:15:33+00:00,4,50869674,Zinc: An OCaml Bytecode CPU on FPGA,https://www.tunbury.org/2026/12/02/zinc-fpga/,UncleOxidant,29,0,2026-12-12T21:13:04+00:00
+2026-12-12T22:15:33+00:00,5,50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,https://github.com/McFredward/TableTop-Beamer,coconutrandom,210,44,2026-12-12T17:02:50+00:00
+2026-12-12T22:15:33+00:00,6,50867581,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",https://www.openwall.com/lists/oss-security/2026/12/12/5,throwaway887228,215,45,2026-12-12T17:42:47+00:00
+2026-12-12T22:15:33+00:00,7,50861722,Acorn Computers co-founder Chris Curry dies aged 80,https://www.bbc.co.uk/news/articles/cw62p1pevy79o,ninjascotsman,77,22,2026-12-12T01:44:48+00:00
+2026-12-12T22:15:33+00:00,8,50842627,A Brain Tumor Patient's Journey,https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/,sebg,39,2,2026-12-10T19:07:16+00:00
+2026-12-12T22:15:33+00:00,9,50867211,Critical security update in Home Assistant 2026.12.2,https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/,coryalthoff,104,108,2026-12-12T17:04:55+00:00
+2026-12-12T22:15:33+00:00,10,50863065,Search smuggling: AI rigs its research to prove its point,https://www.danshapiro.com/blog/2026/12/search-smuggling/,LatentFox,671,195,2026-12-12T06:09:21+00:00
+2026-12-12T22:15:33+00:00,11,50855927,Sony's Camera BootROM Backdoor,https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html,wondersky,23,22,2026-12-11T17:10:24+00:00
+2026-12-12T22:15:33+00:00,12,50865757,Ask HN: What are your favorite niche books?,,Rocka24,139,180,2026-12-12T14:19:14+00:00
+2026-12-12T22:15:33+00:00,13,50863119,Show HN: Turning an old iPad into an always-on wall dashboard,https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html,hzqtc,49,23,2026-12-12T06:23:05+00:00
+2026-12-12T22:15:33+00:00,14,50869666,Claude Ultra Plan now only 10x Pro,https://claude.com/pricing,franze,40,36,2026-12-12T21:12:15+00:00
+2026-12-12T22:15:33+00:00,15,50868134,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,https://github.com/tuct/alpstuga-esphome,tuct,28,6,2026-12-12T18:35:46+00:00
+2026-12-12T22:15:33+00:00,16,50869011,Deconstructing Creativity [pdf],https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf,jruohonen,16,0,2026-12-12T20:03:57+00:00
+2026-12-12T22:15:33+00:00,17,50867684,QEMU is wasting your time,https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time,ingve,101,41,2026-12-12T17:52:08+00:00
+2026-12-12T22:15:33+00:00,18,50864434,"Show HN: Building a peer to peer ""internet""",https://github.com/plainprince/pwb,plainprince,191,116,2026-12-12T10:35:10+00:00
+2026-12-12T22:15:33+00:00,19,50865101,Show HN: No Slop UI,https://no-slop-ui.dev/,LeoStehlik,60,31,2026-12-12T12:34:40+00:00
+2026-12-12T22:15:33+00:00,20,50861500,How Diplomats See the World,https://asteriskmag.com/issues/15/how-diplomats-see-the-world,jdjxicndkso,591,153,2026-12-12T01:09:04+00:00
+2026-12-12T22:15:33+00:00,21,50866224,"Where we live, and where we don't",https://wherewelive.bogachev.fr/,jonbaer,138,56,2026-12-12T15:10:30+00:00
+2026-12-12T22:15:33+00:00,22,50854703,Stop the STOP CSAM Act,https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/,matthewdgreen,837,264,2026-12-11T15:49:40+00:00
+2026-12-12T22:15:33+00:00,23,50866006,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon,https://github.com/dadanobel/ptolemy,ranger_danger,83,26,2026-12-12T14:46:13+00:00
+2026-12-12T22:15:33+00:00,24,50862859,Notes on the TRACE Act,https://neilmacintyre.com/posts/trace-act/,neil_macintyre,336,141,2026-12-12T05:16:54+00:00
+2026-12-12T22:15:33+00:00,25,50806711,Interoperable Context,https://interoperable-context.org/en/letter,trueduke,15,5,2026-12-08T11:00:19+00:00
+2026-12-12T22:15:33+00:00,26,50869932,Ask HN: How unsafe are old devices?,,trencedamp,8,3,2026-12-12T21:36:41+00:00
+2026-12-12T22:15:33+00:00,27,50869673,"AI has cracked Russia's doomsday radio, the most famous numbers station",https://100toolkit.com/blog/uvb-76/,defly,21,4,2026-12-12T21:12:56+00:00
+2026-12-12T22:15:33+00:00,28,50868442,"Show HN: OiaPeda, a tiny jukebox on your home WiFi",https://github.com/victorcarrico/oiapeda,vcarrico,17,9,2026-12-12T19:07:04+00:00
+2026-12-12T22:15:33+00:00,29,50869237,Solid PODS – Open standard file system to solve Major Data Breaches,https://solidcommunity.au/,evolve2k,6,1,2026-12-12T20:27:23+00:00
+2026-12-12T22:15:33+00:00,30,50833541,At the Mountains of Madness,https://antithesis.com/blog/madness/,jcbhmr,7,0,2026-12-10T04:33:44+00:00
+2026-12-12T22:15:33+00:00,31,50867755,Show HN: Hacker News Power Tools,https://veeragoni.github.io/hackernews-powertools/,veeragoni,32,11,2026-12-12T17:58:30+00:00
+2026-12-12T22:15:33+00:00,32,50869171,Cat Petting Simulator,https://pet-the-cat.pages.dev/,cainxinth,6,2,2026-12-12T20:19:27+00:00
+2026-12-12T22:15:33+00:00,33,50869526,The Making of a Market Maker (2025),https://colossus.com/article/thomas-peterffy-market-maker/,rafaelc,6,0,2026-12-12T20:57:52+00:00
+2026-12-12T22:15:33+00:00,34,50869544,OpenAI reportedly sees major revenue slowdown,https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98,serdemozkan,15,3,2026-12-12T21:00:02+00:00
+2026-12-12T22:15:33+00:00,35,50861338,Railway Websites: host static sites for free,https://blog.railway.com/p/railway-websites,4d66ba06,47,14,2026-12-12T00:43:59+00:00
+2026-12-12T22:15:33+00:00,36,50869116,A.I. Wealth Is Transforming Philanthropy,https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy,RickJWagner,4,0,2026-12-12T20:14:42+00:00
+2026-12-12T22:15:33+00:00,37,50869444,"Nordtally filters 1,505 bot patterns in about 29 microseconds",https://nordtally.com/blog/bot-filter,fishdevdk,4,2,2026-12-12T20:49:23+00:00
+2026-12-12T22:15:33+00:00,38,50870210,The mass delusion of RSI: Betting AI progress on hill climbing to local optima,https://twitter.com/kjaved_/status/2131425163702874339,thoughtpeddler,6,0,2026-12-12T22:03:58+00:00
+2026-12-12T22:15:33+00:00,39,50864336,Apple Store subscription trial sign-ups,https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups,DeepLogin,460,269,2026-12-12T10:14:16+00:00
+2026-12-12T22:15:33+00:00,40,50859956,Ask HN: Why doesn't Anthropic ship a software factory?,,memjay,75,99,2026-12-11T22:04:24+00:00
+2026-12-12T22:15:33+00:00,41,50805363,Show HN: I built a Simulink alternative that runs in the browser,https://modeloop.app/,lucamark,29,12,2026-12-08T07:40:02+00:00
+2026-12-12T22:15:33+00:00,42,50865159,Which UK city leaves you with the most money after rent?,https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026,ieie3366,71,81,2026-12-12T12:44:34+00:00
+2026-12-12T22:15:33+00:00,43,50869862,Alice Huang ran Megaspeed-linked firm for months after official departure,https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/,EA-3167,10,1,2026-12-12T21:30:23+00:00
+2026-12-12T22:15:33+00:00,44,50865651,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",https://github.com/Azzurriii/egron,azzurriii,78,27,2026-12-12T14:06:24+00:00
+2026-12-12T22:15:33+00:00,45,50843385,Spoken-word ode to M62 becomes first performance artwork to win Turner Prize,https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo,helsinkiandrew,15,4,2026-12-10T19:53:11+00:00
+2026-12-12T22:15:33+00:00,46,50857431,GPT-6.3 Astra,https://openai.com/index/introducing-gpt-6-3-astra/,sfkgtbor,1711,960,2026-12-11T18:57:48+00:00
+2026-12-12T22:15:33+00:00,47,50869198,The British Nationality Act as a logic program (1986) [pdf],https://www.doc.ic.ac.uk/~rak/papers/British%20Nationality%20Act.pdf,horsh1,5,0,2026-12-12T20:22:34+00:00
+2026-12-12T22:15:33+00:00,48,50853798,Phosphor3D (rendering 3D in HTML5 like it's 1996),https://engineersneedart.com/blog/phosphor/phosphor.html,JKCalhoun,86,15,2026-12-11T14:46:17+00:00
+2026-12-12T22:15:33+00:00,49,50869529,Ask HN: Would knowing the interview process upfront change where you apply?,,codemind,6,6,2026-12-12T20:58:24+00:00
+2026-12-12T22:15:33+00:00,50,50866496,Southern Ocean nears shell-dissolving threshold,https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold,pseudolus,176,190,2026-12-12T15:44:21+00:00
+2026-12-12T22:15:33+00:00,51,50849911,I Back Up 20 Docker Services to Dropbox Automatically,https://xahidex.com/blog/docker-homelab-backup-dropbox,speckx,12,6,2026-12-11T07:54:01+00:00
+2026-12-12T22:15:33+00:00,52,50838312,The Swamp of Brilliant Ideas,https://ssg.dev/the-swamp-of-brilliant-ideas/,surprisetalk,89,28,2026-12-10T14:00:07+00:00
+2026-12-12T22:15:33+00:00,53,50829295,Topology and Homotopy Groups of Spheres,https://tobilehman.com/math/homotopy/,mathgenius,36,8,2026-12-09T21:39:32+00:00
+2026-12-12T22:15:33+00:00,54,50852427,A Statement from Cryptography Researchers,https://cryptography-letter.ai,johnwards,538,164,2026-12-11T13:13:34+00:00
+2026-12-12T22:15:33+00:00,55,50868864,Verifying All Swiss Federal and Cantonal Law with Lean,https://mancap314.github.io/swiss-law-audit.html,at_krakens_behe,6,0,2026-12-12T19:47:18+00:00
+2026-12-12T22:15:33+00:00,56,50868782,Serial Diners Official Rules,https://probability.ca/diners/rules.html,NaOH,4,1,2026-12-12T19:38:39+00:00
+2026-12-12T22:15:33+00:00,57,50867722,Set Up Your Own DNS over HTTPS (DoH) Service,https://altchan.org/hh/65,Bender,8,2,2026-12-12T17:55:04+00:00
+2026-12-12T22:15:33+00:00,58,50868755,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal",https://github.com/antirez/cohere-asr.c,Curiositry,3,0,2026-12-12T19:35:45+00:00
+2026-12-12T22:15:33+00:00,59,50868748,Backfills Illustrated,https://www.anyadrozdova.dev/backfills,anya_d,4,0,2026-12-12T19:34:55+00:00
+2026-12-12T22:15:33+00:00,60,50868713,Remote code execution on Baofeng DM-32UV digital radio,https://github.com/MAVProxyUser/BaoFengMemoryCorruption,iamnothere,4,1,2026-12-12T19:32:17+00:00
+2026-12-12T22:15:33+00:00,61,50869955,"Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/,canucker2016,4,2,2026-12-12T21:38:17+00:00
+2026-12-12T22:15:33+00:00,62,50860741,What's new in TensorFlow 2.22,https://developers.googleblog.com/whats-new-in-tensorflow-222/,bear_with_me,173,46,2026-12-11T23:26:07+00:00
+2026-12-12T22:15:33+00:00,63,50811287,A brief story about file formats and shipping containers,https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers,amacneil,61,3,2026-12-08T17:23:30+00:00
+2026-12-12T22:15:33+00:00,64,50865776,Show HN: Offidia – Offline Notion alternative in a single HTML file,https://github.com/cr545l/offidia,cr545l,18,6,2026-12-12T14:21:34+00:00
+2026-12-12T22:15:33+00:00,65,50869372,Jensen Huang was unsure if he had security clearance. How is that possible?,https://www.bbc.com/news/articles/c3qj51gwwv2eo,Betelbuddy,10,4,2026-12-12T20:41:36+00:00
+2026-12-12T22:15:33+00:00,66,50869783,"For the love of the game, don't break the internet",https://proton.me/blog/eu-piracy-watch-list,janandonly,4,0,2026-12-12T21:23:54+00:00
+2026-12-12T22:15:33+00:00,67,50859459,A kind thing more people should do,https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/,lioeters,251,72,2026-12-11T21:23:24+00:00
+2026-12-12T22:15:33+00:00,68,50870072,Itasha – a car decorated with images of characters from anime,https://en.wikipedia.org/wiki/Itasha,baxtr,4,0,2026-12-12T21:50:59+00:00
+2026-12-12T22:15:33+00:00,69,50868312,Introducing Powercore | Tesla Megapack,https://www.youtube.com/watch?v=ttP8a-bwyMs,ksec,24,6,2026-12-12T18:53:49+00:00
+2026-12-12T22:15:33+00:00,70,50868221,A 1.1T-parameter Frontier model on a $499 laptop offline,https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/,ruckfool,4,0,2026-12-12T18:44:52+00:00
+2026-12-12T22:15:33+00:00,71,50848787,Is your son an open source AI hacker?,https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html,lxe,1142,200,2026-12-11T05:00:21+00:00
+2026-12-12T22:15:33+00:00,72,50868119,We can do better than realloc,https://belkadan.com/blog/2026/12/realloc/,ingve,4,0,2026-12-12T18:34:23+00:00
+2026-12-12T22:15:33+00:00,73,50838363,Show HN: I built a retro game console for my kids,https://simedw.com/2026/12/10/skiva-retro-console/,simedw,391,103,2026-12-10T14:04:33+00:00
+2026-12-12T22:15:33+00:00,75,50868095,Keal – formal verification of Rust in Lean 4,https://github.com/QED-it/keal,antoinerondelet,4,0,2026-12-12T18:31:32+00:00
+2026-12-12T22:15:33+00:00,76,50867401,Asahi Linux on an M1 MacBook Air,https://smist08.wordpress.com/2026/12/11/asahi-linux-on-an-m1-macbook-air/,ingve,6,0,2026-12-12T17:23:12+00:00
+2026-12-12T22:15:33+00:00,77,50868066,Twelve things missing from standard task-based models of automation and growth,https://www.newthingsunderthesun.com/pub/ir6ge005/release/2,rafaelc,3,0,2026-12-12T18:29:17+00:00
+2026-12-12T22:15:33+00:00,78,50856392,"Lean is cool, but have you heard of Dafny?",https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny,gavinray,253,65,2026-12-11T17:42:32+00:00
+2026-12-12T22:15:33+00:00,79,50868034,Fi.net is a P2P messenger of new gen,https://github.com/ficecompany/finet,desspech,25,18,2026-12-12T18:26:32+00:00
+2026-12-12T22:15:33+00:00,80,50859326,GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task,https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence,waximabbax,494,225,2026-12-11T21:12:51+00:00
+2026-12-12T22:15:33+00:00,81,50864368,LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage,https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/,versionninja,62,15,2026-12-12T10:20:18+00:00
+2026-12-12T22:15:33+00:00,82,50855968,Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning,https://arxiv.org/abs/2509.24372,mrkn1,222,42,2026-12-11T17:12:56+00:00
+2026-12-12T22:15:33+00:00,83,50864702,Majority of proposed data centres in Texas do not have customers,https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914,thm,133,81,2026-12-12T11:27:47+00:00
+2026-12-12T22:15:33+00:00,84,50868301,"AI-powered cyberattacks can be disrupted by Tetris, Breakout",https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/,thevilish,12,0,2026-12-12T18:52:38+00:00
+2026-12-12T22:15:33+00:00,85,50868623,Astra 6.3 users are finding unknown shipwrecks,https://twitter.com/georgepickett/status/2131802968613949635,aizk,11,0,2026-12-12T19:23:42+00:00
+2026-12-12T22:15:33+00:00,86,50860580,Cosmopolitan v5.0,https://github.com/jart/cosmopolitan/releases/tag/5.0.0,rowbin,398,104,2026-12-11T23:10:41+00:00
+2026-12-12T22:15:33+00:00,87,50859662,Detecting unreported random number generation in scientific papers,https://moreisdifferent.blog/p/detecting-random-number-generator,RachelF,486,150,2026-12-11T21:40:53+00:00
+2026-12-12T22:15:33+00:00,88,50850418,OpenFace – A permanent archive for open-source AI models,https://openface.co/,RachelF,980,183,2026-12-11T08:57:01+00:00
+2026-12-12T22:15:33+00:00,89,50854365,Drones that land on live power lines and recharge from the magnetic field,https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/,bookofjoe,182,110,2026-12-11T15:26:35+00:00
+2026-12-12T22:15:33+00:00,90,50867840,An offline computer fed through a webcam data diode,https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html,dverlaeckt80,4,0,2026-12-12T18:08:10+00:00
+2026-12-12T22:15:33+00:00,91,50869458,EVE Online Hacked,https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026,sdoering,6,0,2026-12-12T20:51:19+00:00
+2026-12-12T22:15:33+00:00,92,50859578,Portable Markdown – A PDF Alternative,https://portablemarkdown.com,tilt,556,254,2026-12-11T21:32:56+00:00
+2026-12-12T22:15:33+00:00,93,50869207,'Stop being obsessed' with the two AI Superpowers,https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president,jruohonen,6,0,2026-12-12T20:23:04+00:00
+2026-12-12T22:15:33+00:00,94,50829712,Theorems That Scale,https://theorem.dev/blog/theorems-that-scale/,eatitraw,68,27,2026-12-09T22:08:26+00:00
+2026-12-12T22:15:33+00:00,95,50869738,Anthropic to join Nasdaq 100 on December 21,https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/,geox,6,3,2026-12-12T21:19:39+00:00
+2026-12-12T22:15:33+00:00,96,50869733,"Neovim terminal, now powered by libghostty",https://twitter.com/mitchellh/status/2131860509561606196,tosh,3,1,2026-12-12T21:19:26+00:00
+2026-12-12T22:15:33+00:00,97,50869724,AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors,https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/,xnx,3,0,2026-12-12T21:18:38+00:00
+2026-12-12T22:15:33+00:00,98,50866952,"When Code Becomes Cheap, What Becomes Expensive?",https://blog.tomashobza.eu/posts/spec-anchored-development/,tomashobza,5,0,2026-12-12T16:36:12+00:00
+2026-12-12T22:15:33+00:00,99,50856761,"MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/,g-b-r,622,394,2026-12-11T18:09:45+00:00
+2026-12-12T22:15:33+00:00,100,50868625,Kodak revives microfilm manufacturing in fight against cyberattacks,https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks,iamnothere,46,9,2026-12-12T19:23:53+00:00
