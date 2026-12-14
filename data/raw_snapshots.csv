@@ -13975,3 +13975,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-13T13:30:55+00:00,98,50860580,Cosmopolitan v5.0,https://github.com/jart/cosmopolitan/releases/tag/5.0.0,rowbin,404,119,2026-12-11T23:10:41+00:00
 2026-12-13T13:30:55+00:00,99,50874373,Ask HN: How to measure what a token-saving tool saves?,,dfifth,13,0,2026-12-13T09:36:49+00:00
 2026-12-13T13:30:55+00:00,100,50869116,A.I. Wealth Is Transforming Philanthropy,https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy,RickJWagner,18,10,2026-12-12T20:14:42+00:00
+2026-12-14T05:42:01+00:00,1,50883914,Young viewers are losing interest in AI-made content,https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/,randycupertino,278,304,2026-12-14T01:37:28+00:00
+2026-12-14T05:42:01+00:00,2,50883369,CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key,https://nvd.nist.gov/vuln/detail/cve-2026-146431,cyphar,198,71,2026-12-14T00:31:21+00:00
+2026-12-14T05:42:01+00:00,3,50882876,I’m leaving Canonical and planning to support open source software in Namibia,https://vurt.org/articles/leaving-canonical/,lumpa,243,50,2026-12-13T23:31:19+00:00
+2026-12-14T05:42:01+00:00,4,50880229,Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release,https://gravitylinux.org/blog/m4-release/,ADevWithAnIdea,441,198,2026-12-13T19:39:58+00:00
+2026-12-14T05:42:01+00:00,5,50880426,Ask HN: What are you working on? (December 2026),,david927,220,712,2026-12-13T19:58:37+00:00
+2026-12-14T05:42:01+00:00,6,50788156,"Slatedb, Etcd in Rust",https://github.com/slatedb/slatedb,jinqueeny,15,1,2026-12-06T21:47:15+00:00
+2026-12-14T05:42:01+00:00,7,50798138,The Tiny Chip That Powers Montreal Subway Tickets (2024),https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html,at1as,43,5,2026-12-07T17:51:24+00:00
+2026-12-14T05:42:01+00:00,8,50883499,Photographic VR at 30 FPS on a 90 MHz Pentium in 1994,https://colo.to/vtv.html,Eric_Gullichsen,57,9,2026-12-14T00:45:48+00:00
+2026-12-14T05:42:01+00:00,9,50851402,Ancient DNA shows no sign of modern dog breeds until the Middle Ages,https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/,vintagedave,131,61,2026-12-11T11:08:44+00:00
+2026-12-14T05:42:01+00:00,10,50839932,The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth,https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth,leephillips,290,134,2026-12-10T15:54:36+00:00
+2026-12-14T05:42:01+00:00,11,50881180,Native macOS on OnePlus Pad 2 Pro,https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md,subtlemuffins,160,57,2026-12-13T21:00:41+00:00
+2026-12-14T05:42:01+00:00,12,50885546,TortoiseGit for Everyone,https://github.com/TurkeyMan/tortilla,manuevans,7,1,2026-12-14T05:10:43+00:00
+2026-12-14T05:42:01+00:00,13,50872748,A guide through civil court for people who show up alone,https://free.law/justice-initiatives/litigant-portal/,mooreds,141,32,2026-12-13T04:08:35+00:00
+2026-12-14T05:42:01+00:00,14,50876802,First steps on a new server,https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/,dalvrosa,458,214,2026-12-13T14:28:14+00:00
+2026-12-14T05:42:01+00:00,15,50883376,Be sure to clean up your SPF records when moving hosts,https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/,dherbst,40,15,2026-12-14T00:33:06+00:00
+2026-12-14T05:42:01+00:00,16,50884989,MIT professors envision a new university to address engineer shortage,https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57,Anechoic,12,6,2026-12-14T03:58:33+00:00
+2026-12-14T05:42:01+00:00,17,50876124,Ask HN: Best podcasts of 2026?,,adriancooney,274,349,2026-12-13T13:22:22+00:00
+2026-12-14T05:42:01+00:00,18,50854572,Show HN: A logic puzzle game where you guide lasers with mirrors and portals,https://lasergrid.app/?from=rd-hn2,tommygamedev,14,11,2026-12-11T15:41:03+00:00
+2026-12-14T05:42:01+00:00,19,50869724,AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors,https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/,xnx,515,177,2026-12-12T21:18:38+00:00
+2026-12-14T05:42:01+00:00,20,50876644,I turned my hometown into a 144 km² open world by talking to an old Echo Dot,https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/,kotrys_bartas,331,151,2026-12-13T14:14:38+00:00
+2026-12-14T05:42:01+00:00,21,50877748,Rust Needs to Decentralize,https://jyn.dev/rust-needs-to-decentralize/,emschwartz,216,122,2026-12-13T15:46:35+00:00
+2026-12-14T05:42:01+00:00,22,50868782,Serial Diners Official Rules,https://probability.ca/diners/rules.html,NaOH,53,11,2026-12-12T19:38:39+00:00
+2026-12-14T05:42:01+00:00,24,50872677,Opus and Sonnet keep breaking written rules in skills,https://ajaychavda.com/blog/turn-off-superpowers-frontier-models,romania1,156,107,2026-12-13T03:53:26+00:00
+2026-12-14T05:42:01+00:00,25,50883381,Blood: A memory-safe systems language,https://blood-lang.org/,ravenical,41,30,2026-12-14T00:34:02+00:00
+2026-12-14T05:42:01+00:00,26,50876782,Deterministic BitTorrent Infohashes for Open-Weight Models,https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md,thepirateface,279,42,2026-12-13T14:26:20+00:00
+2026-12-14T05:42:01+00:00,27,50883325,MIT CADR Lisp Machine Emulator in the Browser,https://stass.github.io/webcadr/,oumua_don17,37,3,2026-12-14T00:25:12+00:00
+2026-12-14T05:42:01+00:00,28,50879699,Consider the Lobster (2004) [pdf],https://www.columbia.edu/~col8/lobsterarticle.pdf,Rygian,143,41,2026-12-13T18:50:14+00:00
+2026-12-14T05:42:01+00:00,29,50879762,Google Fi adds Verizon as a second 5G network,https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/,pcvetkovski,223,164,2026-12-13T18:56:23+00:00
+2026-12-14T05:42:01+00:00,30,50879862,AI is writing the equivalent of the public internet every 15 days,https://www.sid.ai/research/llm-output-vs-human-text,theanonymousone,391,252,2026-12-13T19:06:06+00:00
+2026-12-14T05:42:01+00:00,31,50874752,Disappearing White Christmas,https://www.adriankrebs.ch/blog/white-christmas/,hubraumhugo,422,235,2026-12-13T10:33:27+00:00
+2026-12-14T05:42:01+00:00,32,50875205,Engineered fabric cools skin by up to 12°C in extreme heat,https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat,giuliomagnifico,282,126,2026-12-13T11:30:43+00:00
+2026-12-14T05:42:01+00:00,33,50873078,"Memory safe C and C++, checked at compile time",https://safe-c-project.github.io/,rurban,342,245,2026-12-13T05:21:47+00:00
+2026-12-14T05:42:01+00:00,34,50878383,A Language for Nobody,https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/,Tomte,78,30,2026-12-13T16:38:05+00:00
+2026-12-14T05:42:01+00:00,35,50812187,An FSK radio on a tiny open-source chip,https://zerotoasiccourse.com/fsk-radio/,hasheddan,67,11,2026-12-08T18:20:46+00:00
+2026-12-14T05:42:01+00:00,36,50850086,Reprogramming Kernels for Rubin,https://modal.com/blog/reprogramming-rubin,matt_d,10,2,2026-12-11T08:17:16+00:00
+2026-12-14T05:42:01+00:00,37,50880412,Global Azure Outage,https://azure.status.microsoft/en-us/status,bumblehean,226,49,2026-12-13T19:57:19+00:00
+2026-12-14T05:42:01+00:00,38,50861500,How Diplomats See the World,https://asteriskmag.com/issues/15/how-diplomats-see-the-world,jdjxicndkso,908,208,2026-12-12T01:09:04+00:00
+2026-12-14T05:42:01+00:00,39,50839509,Lap: A Lisp Assembly Program for x86-64,http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html,nemoniac,91,28,2026-12-10T15:28:41+00:00
+2026-12-14T05:42:01+00:00,40,50872798,Ask HN: What are you optimistic about?,,joddystreet,637,1211,2026-12-13T04:16:47+00:00
+2026-12-14T05:42:01+00:00,41,50884005,Show HN: SuggestAPI – The discovery layer for modern commerce,https://www.suggestapi.com/,cbo5,4,1,2026-12-14T01:50:09+00:00
+2026-12-14T05:42:01+00:00,42,50875702,Apple's password reset was offline with error 503,https://iforgot.apple.com/,sandebert,376,220,2026-12-13T12:37:27+00:00
+2026-12-14T05:42:01+00:00,43,50884641,Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out,https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html,MilnerRoute,11,6,2026-12-14T03:14:37+00:00
+2026-12-14T05:42:01+00:00,44,50880582,"Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/,oever,91,82,2026-12-13T20:14:45+00:00
+2026-12-14T05:42:01+00:00,45,50885610,Instagram Down,https://downdetector.in/en/status/instagram/,cornfieldlabs,5,2,2026-12-14T05:17:48+00:00
+2026-12-14T05:42:01+00:00,46,50809004,Show HN: A mashup between array-oriented lang and Korean Hangul,https://garo-lang.interjectedfuture.com/,iamwil,108,40,2026-12-08T14:44:02+00:00
+2026-12-14T05:42:01+00:00,47,50871407,Installing PWA just became way easier,https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/,sandromaglione,320,197,2026-12-13T00:21:40+00:00
+2026-12-14T05:42:01+00:00,48,50854081,Show HN: Factorio-Like with Unreliable Components,https://think-twice.me/public/rely/beta/,zug_zug,19,5,2026-12-11T15:08:53+00:00
+2026-12-14T05:42:01+00:00,49,50885549,Microsoft Azure affecting multiple cloud server systems,https://timesofindia.indiatimes.com/technology/tech-news/microsoft-cloud-services-disrupted-across-regions-company-confirms-outage-and-says-no-evidence-of-cyberattack-heres-what-happened-and-more/articleshow/136714303.cms,kuritzu,5,1,2026-12-14T05:11:05+00:00
+2026-12-14T05:42:01+00:00,50,50881179,OpenDNS Service Unavailable to Users in Belgium,https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519,mritzmann,23,11,2026-12-13T21:00:34+00:00
+2026-12-14T05:42:01+00:00,51,50872883,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md,flotwig,191,23,2026-12-13T04:34:55+00:00
+2026-12-14T05:42:01+00:00,52,50882200,What if P = NP? (2004),https://blog.computationalcomplexity.org/2004/05/what-if-p-np.html,jacobedawson,10,0,2026-12-13T22:24:43+00:00
+2026-12-14T05:42:01+00:00,53,50839955,3D Printed Octocontrabass Clarinet [video],https://www.youtube.com/watch?v=-MZY_Eo-awA,agarv,35,14,2026-12-10T15:55:53+00:00
+2026-12-14T05:42:01+00:00,54,50845823,The history–and pleasures–of traveling and reading,https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/,lermontov,40,8,2026-12-10T22:45:21+00:00
+2026-12-14T05:42:01+00:00,55,50871717,S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors,https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/,gmays,142,21,2026-12-13T01:03:29+00:00
+2026-12-14T05:42:01+00:00,56,50861722,Acorn Computers co-founder Chris Curry dies aged 80,https://www.bbc.co.uk/news/articles/cw62p1pevy79o,ninjascotsman,284,78,2026-12-12T01:44:48+00:00
+2026-12-14T05:42:01+00:00,57,50870982,Why JRR Tolkien never goes out of date,https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date,andsoitis,171,391,2026-12-12T23:24:58+00:00
+2026-12-14T05:42:01+00:00,58,50884948,"Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a,berkeleyjunk,7,1,2026-12-14T03:53:43+00:00
+2026-12-14T05:42:01+00:00,59,50870018,I found re-used images in Alzheimer's papers,https://science.caseyhandmer.com/alzheimers/,momentmaker,728,321,2026-12-12T21:44:48+00:00
+2026-12-14T05:42:01+00:00,60,50867581,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",https://www.openwall.com/lists/oss-security/2026/12/12/5,throwaway887228,396,128,2026-12-12T17:42:47+00:00
+2026-12-14T05:42:01+00:00,61,50873458,Oxford Handbooks,https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk,vismit2000,86,54,2026-12-13T06:54:47+00:00
+2026-12-14T05:42:01+00:00,62,50805616,The CertiRocq Verified Compiler,https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/,dverlaeckt80,77,3,2026-12-08T08:16:49+00:00
+2026-12-14T05:42:01+00:00,63,50814615,A patching playbook built from 500 merged fixes,https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/,mikemo88,76,4,2026-12-08T21:08:35+00:00
+2026-12-14T05:42:01+00:00,64,50883720,AI boom drives record rise in computer prices,https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06,hannakrause,19,9,2026-12-14T01:14:40+00:00
+2026-12-14T05:42:01+00:00,65,50883667,Generating UUIDs in SQLite,https://vic.demuzere.be/articles/generating-uuids-in-sqlite/,ykgoon,4,1,2026-12-14T01:06:56+00:00
+2026-12-14T05:42:01+00:00,66,50882952,Show HN: An etcd-compatible server in Rust backed by SlateDB,https://github.com/slatedb/slatedb-etcd,siddontang,6,0,2026-12-13T23:42:17+00:00
+2026-12-14T05:42:01+00:00,67,50810823,TldrTLS: TLS in Plain English,https://tldrtls.com/,vinhnx,35,6,2026-12-08T16:54:49+00:00
+2026-12-14T05:42:01+00:00,68,50870672,The extended Riemann hypothesis,https://math.mit.edu/~drew/erh/,pelican0,476,286,2026-12-12T22:48:46+00:00
+2026-12-14T05:42:01+00:00,69,50869295,Debian Linux on 2020 iPad Pro with A12Z SoC,https://github.com/Pauli1Go/a12z-linux,walterbell,153,46,2026-12-12T20:33:39+00:00
+2026-12-14T05:42:01+00:00,70,50874099,Tracing PostgreSQL Production Builds with eBPF and Dwarf,https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html,f00dball,61,0,2026-12-13T08:54:24+00:00
+2026-12-14T05:42:01+00:00,71,50879674,AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading,https://www.air.security/blog-posts/ai-hulud,Anon84,96,61,2026-12-13T18:47:49+00:00
+2026-12-14T05:42:01+00:00,72,50869171,Cat Petting Simulator,https://pet-the-cat.pages.dev/,cainxinth,516,151,2026-12-12T20:19:27+00:00
+2026-12-14T05:42:01+00:00,73,50884074,Companies got workers to use AI. Now they're wondering where the return is,https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb,odig,12,5,2026-12-14T02:02:03+00:00
+2026-12-14T05:42:01+00:00,74,50869674,Zinc: An OCaml Bytecode CPU on FPGA,https://www.tunbury.org/2026/12/02/zinc-fpga/,UncleOxidant,145,6,2026-12-12T21:13:04+00:00
+2026-12-14T05:42:01+00:00,75,50825662,Teaching distributed SQLite to agree on what time it is,https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/,otoolep,81,20,2026-12-09T17:32:46+00:00
+2026-12-14T05:42:01+00:00,76,50867875,The abc conjecture [pdf],https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf,asdfologist,620,582,2026-12-12T18:11:14+00:00
+2026-12-14T05:42:01+00:00,77,50878719,'The era of NDAs is over': Tech companies retrench under pressure,https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006,JumpCrisscross,108,54,2026-12-13T17:06:04+00:00
+2026-12-14T05:42:01+00:00,78,50872944,Inside Nokia's 60 KB General MIDI Soundbank,https://www.mattmontag.com/music/nokia-chippy-soundbank,montag,71,9,2026-12-13T04:45:55+00:00
+2026-12-14T05:42:01+00:00,79,50870327,BMDS – Bare Metal Do Stuff,https://github.com/jthwho/bmds,AlexeyBrin,121,31,2026-12-12T22:17:45+00:00
+2026-12-14T05:42:01+00:00,80,50880972,HashiCorp confirms customers affected by Terraform breach,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844,MadrasThorn,9,1,2026-12-13T20:45:58+00:00
+2026-12-14T05:42:01+00:00,81,50868134,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,https://github.com/tuct/alpstuga-esphome,tuct,125,48,2026-12-12T18:35:46+00:00
+2026-12-14T05:42:01+00:00,82,50865101,Show HN: No Slop UI,https://no-slop-ui.dev/,LeoStehlik,199,133,2026-12-12T12:34:40+00:00
+2026-12-14T05:42:01+00:00,83,50857431,GPT-6.3 Astra,https://openai.com/index/introducing-gpt-6-3-astra/,sfkgtbor,1745,998,2026-12-11T18:57:48+00:00
+2026-12-14T05:42:01+00:00,84,50852427,A Statement from Cryptography Researchers,https://cryptography-letter.ai,johnwards,566,169,2026-12-11T13:13:34+00:00
+2026-12-14T05:42:01+00:00,85,50873950,And now we are Rust,https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089,d12bb,46,13,2026-12-13T08:27:09+00:00
+2026-12-14T05:42:01+00:00,86,50882732,Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories,https://superglass.dev/,royosherove,4,0,2026-12-13T23:15:13+00:00
+2026-12-14T05:42:01+00:00,87,50796581,Building a 3″ 1S Toothpick FPV Drone,https://www.jakobmaier.at/posts/3-inch-toothpick-drone/,tosh,117,30,2026-12-07T15:44:50+00:00
+2026-12-14T05:42:01+00:00,88,50874373,Ask HN: How to measure what a token-saving tool saves?,,dfifth,20,4,2026-12-13T09:36:49+00:00
+2026-12-14T05:42:01+00:00,89,50865757,Ask HN: What are your favorite niche books?,,Rocka24,467,514,2026-12-12T14:19:14+00:00
+2026-12-14T05:42:01+00:00,90,50842627,A Brain Tumor Patient's Journey,https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/,sebg,102,24,2026-12-10T19:07:16+00:00
+2026-12-14T05:42:01+00:00,91,50863065,Search smuggling: AI rigs its research to prove its point,https://www.danshapiro.com/blog/2026/12/search-smuggling/,LatentFox,770,216,2026-12-12T06:09:21+00:00
+2026-12-14T05:42:01+00:00,92,50854703,Stop the STOP CSAM Act,https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/,matthewdgreen,1025,333,2026-12-11T15:49:40+00:00
+2026-12-14T05:42:01+00:00,93,50872481,SSH-only operating system for the Macintosh SE,https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/,JojoFatsani,66,15,2026-12-13T03:11:46+00:00
+2026-12-14T05:42:01+00:00,94,50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,https://github.com/McFredward/TableTop-Beamer,coconutrandom,405,85,2026-12-12T17:02:50+00:00
+2026-12-14T05:42:01+00:00,95,50846639,The GradScaler implosion: how filtered-out NaN gradients became NaN weights,https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans,ibobev,26,5,2026-12-11T00:06:49+00:00
+2026-12-14T05:42:01+00:00,96,50868221,A 1.1T-parameter Frontier model on a $499 laptop offline,https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/,ruckfool,84,25,2026-12-12T18:44:52+00:00
+2026-12-14T05:42:01+00:00,97,50882070,"14 years of HN ""Who is hiring?""",https://pedrodelfino.com/posts/hn-who-is-hiring-before-after-chatgpt/,pedrodelfino,7,0,2026-12-13T22:13:01+00:00
+2026-12-14T05:42:01+00:00,98,50871734,"Seagate has sold out all of next years HDD supply, raising prices to test demand",https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage,haunter,274,215,2026-12-13T01:05:38+00:00
+2026-12-14T05:42:01+00:00,99,50882351,Domain-Driven Design (DDD) Demystified,https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182,robluxus,17,0,2026-12-13T22:37:44+00:00
+2026-12-14T05:42:01+00:00,100,50848787,Is your son an open source AI hacker?,https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html,lxe,1161,203,2026-12-11T05:00:21+00:00
