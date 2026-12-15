@@ -1,0 +1,55 @@
+{
+  "title": "First live self-healing recovery",
+  "date": "2026-12-15",
+  "what_happened": "The hourly monitor found the public export 16.83 hours old (limit 6 h), dispatched pipeline.yml on main, and the catch-up run rebuilt and republished the export. A second manual monitor run then reported fresh.",
+  "monitor_run_detected": {
+    "run_id": 49618055951,
+    "url": "https://github.com/VasilenData/hn-pulse/actions/runs/49618055951",
+    "event": "workflow_dispatch",
+    "head_sha": "5e3e0ac",
+    "checked_at": "2026-12-15T18:42:04Z",
+    "publication_age_hours": 16.83,
+    "source_age_hours": 16.83,
+    "status": "overdue",
+    "last_pipeline_run_before": {
+      "id": 49441843177,
+      "conclusion": "success",
+      "created_at": "2026-12-15T01:51:35Z"
+    },
+    "recovery": {
+      "action": "dispatched",
+      "workflow": "pipeline.yml",
+      "ref": "main"
+    },
+    "conclusion": "success"
+  },
+  "pipeline_run_recovered": {
+    "run_id": 49618091363,
+    "url": "https://github.com/VasilenData/hn-pulse/actions/runs/49618091363",
+    "event": "workflow_dispatch",
+    "created_at": "2026-12-15T18:42:05Z",
+    "pytest": "114 passed",
+    "dbt_build": "PASS=33 WARN=0 ERROR=0 SKIP=0 NO-OP=2 TOTAL=35",
+    "rows_appended": 99,
+    "snapshot_commit": "e3c1743",
+    "conclusion": "success"
+  },
+  "monitor_run_confirmed": {
+    "run_id": 49618515069,
+    "url": "https://github.com/VasilenData/hn-pulse/actions/runs/49618515069",
+    "checked_at": "2026-12-15T18:44:17Z",
+    "publication_age_hours": 0.02,
+    "status": "fresh",
+    "conclusion": "success"
+  },
+  "live_export_after": {
+    "url": "https://vasilendata.github.io/hn-pulse/data.json",
+    "generated_at": "2026-12-15T18:42:51Z",
+    "newest_snapshot_at": "2026-12-15T18:42:45Z"
+  },
+  "detection_to_republish_seconds": 47,
+  "limits": [
+    "Both monitor runs were started by hand to prove the path; the hourly schedule is subject to the same GitHub scheduler gaps measured in scheduler-coverage-2026-12-15.json.",
+    "Recovery uses the workflow token with actions: write; it cannot recover if GitHub Actions itself is down."
+  ]
+}
