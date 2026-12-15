@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:42:51+00:00",
+ "generated_at": "2026-12-15T18:47:44+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -332,10 +332,10 @@
   },
   {
    "day": "2026-12-15",
-   "snapshots": 2,
+   "snapshots": 3,
    "distinct_stories": 157,
-   "avg_score": 197.3,
-   "avg_comments": 95.2
+   "avg_score": 205.5,
+   "avg_comments": 96.7
   }
  ],
  "mart_top_domains": [
@@ -343,13 +343,13 @@
    "domain": "github.com",
    "stories": 395,
    "avg_peak_score": 147.1,
-   "total_comments": 24056
+   "total_comments": 24073
   },
   {
    "domain": "twitter.com",
    "stories": 103,
    "avg_peak_score": 190.5,
-   "total_comments": 13036
+   "total_comments": 13043
   },
   {
    "domain": "theguardian.com",
@@ -361,7 +361,7 @@
    "domain": "nytimes.com",
    "stories": 52,
    "avg_peak_score": 170.2,
-   "total_comments": 4322
+   "total_comments": 4324
   },
   {
    "domain": "reuters.com",
@@ -408,8 +408,8 @@
   {
    "domain": "openai.com",
    "stories": 26,
-   "avg_peak_score": 374.7,
-   "total_comments": 6908
+   "avg_peak_score": 374.8,
+   "total_comments": 6910
   },
   {
    "domain": "wired.com",
@@ -504,22 +504,22 @@
   {
    "posted_hour_utc": 14,
    "stories": 310,
-   "avg_peak_score": 176.6
+   "avg_peak_score": 176.7
   },
   {
    "posted_hour_utc": 15,
    "stories": 362,
-   "avg_peak_score": 159.0
+   "avg_peak_score": 159.1
   },
   {
    "posted_hour_utc": 16,
    "stories": 307,
-   "avg_peak_score": 160.4
+   "avg_peak_score": 160.5
   },
   {
    "posted_hour_utc": 17,
    "stories": 335,
-   "avg_peak_score": 196.0
+   "avg_peak_score": 196.1
   },
   {
    "posted_hour_utc": 18,
@@ -558,160 +558,160 @@
    "story_id": 50906571,
    "title": "Researcher releases iOS zero-day after no response from Apple",
    "domain": "github.com",
-   "score": 805,
-   "comments": 371,
+   "score": 824,
+   "comments": 385,
    "author": "edent",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 2,
    "story_id": 50907779,
    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
    "domain": "github.com",
-   "score": 54,
+   "score": 57,
    "comments": 15,
    "author": "rfgplk",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 3,
    "story_id": 50906767,
    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
    "domain": "jo3-l.dev",
-   "score": 63,
-   "comments": 14,
+   "score": 65,
+   "comments": 15,
    "author": "jo3_l",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 4,
    "story_id": 50906074,
    "title": "Ask HN: How do I stop getting dumber",
    "domain": "news.ycombinator.com",
-   "score": 273,
-   "comments": 235,
+   "score": 278,
+   "comments": 240,
    "author": "akapadia4",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 5,
    "story_id": 50905666,
    "title": "Go Contributions in the LLM Era",
    "domain": "go.dev",
-   "score": 114,
-   "comments": 14,
+   "score": 121,
+   "comments": 18,
    "author": "technics256",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 6,
    "story_id": 50906148,
    "title": "ZRuby: A Ruby Implementation in Zig",
    "domain": "github.com",
-   "score": 82,
-   "comments": 9,
+   "score": 84,
+   "comments": 11,
    "author": "ksec",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 7,
-   "story_id": 50872035,
-   "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-   "domain": "nytimes.com",
-   "score": 75,
-   "comments": 58,
-   "author": "bookofjoe",
-   "snapshot_at": "2026-12-15T18:42:45"
-  },
-  {
-   "rank": 8,
    "story_id": 50903585,
    "title": "Principles of Loop Engineering",
    "domain": "jonathannen.com",
-   "score": 419,
-   "comments": 273,
+   "score": 422,
+   "comments": 277,
    "author": "goatley",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
+  },
+  {
+   "rank": 8,
+   "story_id": 50872035,
+   "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+   "domain": "nytimes.com",
+   "score": 78,
+   "comments": 60,
+   "author": "bookofjoe",
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 9,
    "story_id": 50905672,
    "title": "This Weight Does Not Spark Joy",
    "domain": "ianbarber.blog",
-   "score": 65,
+   "score": 66,
    "comments": 6,
    "author": "hasheddan",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 10,
    "story_id": 50906969,
    "title": "Sprites 2",
    "domain": "docs.fly.io",
-   "score": 35,
+   "score": 37,
    "comments": 18,
    "author": "tosh",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 11,
    "story_id": 50905922,
    "title": "Perplexity: The Browser in the Agent API",
    "domain": "perplexity.ai",
-   "score": 60,
+   "score": 63,
    "comments": 34,
    "author": "gmays",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 12,
+   "story_id": 50867706,
+   "title": "Show HN: QR Torture Lab \u2013 112 simulated QR code stress tests",
+   "domain": "threedollarqrcode.com",
+   "score": 26,
+   "comments": 3,
+   "author": "Ingineer008",
+   "snapshot_at": "2026-12-15T18:47:38"
+  },
+  {
+   "rank": 13,
+   "story_id": 50907564,
+   "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+   "domain": "blog.himanshuanand.com",
+   "score": 15,
+   "comments": 7,
+   "author": "unknownhad",
+   "snapshot_at": "2026-12-15T18:47:38"
+  },
+  {
+   "rank": 14,
    "story_id": 50870561,
    "title": "SoundSource 6.3 and New macOS Permissions",
    "domain": "weblog.rogueamoeba.com",
    "score": 17,
-   "comments": 5,
+   "comments": 6,
    "author": "leonaves",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
-   "rank": 13,
-   "story_id": 50867706,
-   "title": "Show HN: QR Torture Lab \u2013 112 simulated QR code stress tests",
-   "domain": "threedollarqrcode.com",
-   "score": 24,
-   "comments": 3,
-   "author": "Ingineer008",
-   "snapshot_at": "2026-12-15T18:42:45"
-  },
-  {
-   "rank": 14,
+   "rank": 15,
    "story_id": 50899404,
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "domain": "simonwillison.net",
    "score": 868,
-   "comments": 404,
+   "comments": 405,
    "author": "bigwheels",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "story_id": 50870037,
    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
    "domain": "apnews.com",
    "score": 132,
-   "comments": 45,
+   "comments": 46,
    "author": "1659447091",
-   "snapshot_at": "2026-12-15T18:42:45"
-  },
-  {
-   "rank": 16,
-   "story_id": 50907564,
-   "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-   "domain": "blog.himanshuanand.com",
-   "score": 12,
-   "comments": 7,
-   "author": "unknownhad",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 17,
@@ -721,7 +721,7 @@
    "score": 24,
    "comments": 2,
    "author": "donk8r",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 18,
@@ -731,27 +731,27 @@
    "score": 109,
    "comments": 64,
    "author": "pndy",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 19,
    "story_id": 50895017,
    "title": "Skydive",
    "domain": "openai.com",
-   "score": 1634,
-   "comments": 1406,
+   "score": 1636,
+   "comments": 1408,
    "author": "amima",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 20,
    "story_id": 50906936,
    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
    "domain": "help.openai.com",
-   "score": 74,
-   "comments": 48,
+   "score": 78,
+   "comments": 51,
    "author": "polyrand",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 21,
@@ -759,69 +759,69 @@
    "title": "Winamp clone in a 55kb HTML file",
    "domain": "github.com",
    "score": 12,
-   "comments": 5,
+   "comments": 6,
    "author": "webxos",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 22,
-   "story_id": 50907117,
-   "title": "Kyber \u2013 An OSS in-database reactivity engine for live queries in Postgres",
-   "domain": "kybersql.com",
-   "score": 18,
-   "comments": 3,
-   "author": "colinmcd",
-   "snapshot_at": "2026-12-15T18:42:45"
-  },
-  {
-   "rank": 23,
    "story_id": 50906352,
    "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
    "domain": "twitter.com",
-   "score": 102,
-   "comments": 65,
+   "score": 105,
+   "comments": 68,
    "author": "akyuu",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "story_id": 50866753,
    "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
    "domain": "admin.ch",
-   "score": 56,
-   "comments": 5,
+   "score": 58,
+   "comments": 6,
    "author": "andsoitis",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
+  },
+  {
+   "rank": 24,
+   "story_id": 50907117,
+   "title": "Kyber \u2013 An OSS in-database reactivity engine for live queries in Postgres",
+   "domain": "kybersql.com",
+   "score": 19,
+   "comments": 3,
+   "author": "colinmcd",
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 25,
    "story_id": 50907738,
    "title": "Stellantis to Pause Production at Nine North American Plants",
    "domain": "edmunds.com",
-   "score": 36,
-   "comments": 31,
+   "score": 39,
+   "comments": 33,
    "author": "luispa",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 26,
    "story_id": 50906896,
    "title": "Amazon\u2019s email campaign against NYC\u2019s Intro 518, the Delivery Protection Act",
    "domain": "ericdidierbolton.com",
-   "score": 123,
-   "comments": 59,
+   "score": 126,
+   "comments": 60,
    "author": "edbltn",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 27,
    "story_id": 50905945,
    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
    "domain": "raw.githubusercontent.com",
-   "score": 29,
+   "score": 31,
    "comments": 11,
    "author": "danielmillward",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 28,
@@ -831,7 +831,7 @@
    "score": 30,
    "comments": 4,
    "author": "ok_major_9889",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 29,
@@ -841,17 +841,17 @@
    "score": 248,
    "comments": 95,
    "author": "weddpros",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "snapshot_at": "2026-12-15T18:47:38"
   },
   {
    "rank": 30,
-   "story_id": 50908326,
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "domain": "news.ycombinator.com",
-   "score": 9,
-   "comments": 2,
-   "author": "ex-aws-dude",
-   "snapshot_at": "2026-12-15T18:42:45"
+   "story_id": 50895419,
+   "title": "Technical Review at Oxide",
+   "domain": "rfd.shared.oxide.computer",
+   "score": 482,
+   "comments": 163,
+   "author": "steveklabnik",
+   "snapshot_at": "2026-12-15T18:47:38"
   }
  ],
  "quality": {
@@ -868,10 +868,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 14273,
+   "stg_snapshots": 14372,
    "fct_stories": 4882
   },
-  "newest_snapshot_at": "2026-12-15T18:42:45+00:00",
+  "newest_snapshot_at": "2026-12-15T18:47:38+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
