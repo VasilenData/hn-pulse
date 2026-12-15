@@ -1,0 +1,80 @@
+{
+  "recorded_at_utc": "2026-12-15T19:30:00+00:00",
+  "window_utc": [
+    "2026-11-09T00:00:00Z",
+    "2026-12-15T00:00:00Z"
+  ],
+  "days": 36,
+  "sources": [
+    "https://api.github.com/repos/VasilenData/hn-pulse/actions/workflows/pipeline.yml/runs?event=schedule",
+    "https://api.github.com/repos/VasilenData/hn-pulse/actions/workflows/monitor.yml/runs?event=schedule"
+  ],
+  "pipeline": {
+    "cron": "17 */3 * * *",
+    "expected_slots": 288,
+    "scheduled_runs_created": 82,
+    "conclusions": {
+      "success": 81,
+      "failure": 1
+    },
+    "runs_per_day": {
+      "2026-11-09": 2,
+      "2026-11-10": 3,
+      "2026-11-11": 2,
+      "2026-11-12": 3,
+      "2026-11-13": 3,
+      "2026-11-14": 4,
+      "2026-11-15": 3,
+      "2026-11-16": 2,
+      "2026-11-17": 2,
+      "2026-11-18": 3,
+      "2026-11-19": 3,
+      "2026-11-20": 3,
+      "2026-11-21": 3,
+      "2026-11-22": 3,
+      "2026-11-23": 2,
+      "2026-11-24": 3,
+      "2026-11-25": 2,
+      "2026-11-26": 2,
+      "2026-11-27": 3,
+      "2026-11-28": 3,
+      "2026-11-29": 2,
+      "2026-11-30": 2,
+      "2026-12-01": 1,
+      "2026-12-02": 1,
+      "2026-12-03": 1,
+      "2026-12-04": 3,
+      "2026-12-05": 2,
+      "2026-12-06": 3,
+      "2026-12-07": 3,
+      "2026-12-08": 2,
+      "2026-12-09": 1,
+      "2026-12-10": 2,
+      "2026-12-11": 1,
+      "2026-12-12": 2,
+      "2026-12-13": 1,
+      "2026-12-14": 1
+    },
+    "gap_between_runs_hours": {
+      "median": 9.19,
+      "max": 25.96,
+      "gaps_over_6h": 76,
+      "gaps_over_24h": 1,
+      "gaps": 81
+    }
+  },
+  "monitor": {
+    "cron": "43 * * * *",
+    "expected_slots": 864,
+    "scheduled_runs_created": 96,
+    "conclusions": {
+      "failure": 34,
+      "success": 62
+    },
+    "failure_reasons": {
+      "overdue": 34
+    },
+    "note": "Every failed monitor run in the window reported status overdue (read from each run's job log); none was a pipeline fault."
+  },
+  "note": "Counts are scheduled-event runs only (manual and push runs excluded). A missing run means GitHub did not create one for that slot."
+}
