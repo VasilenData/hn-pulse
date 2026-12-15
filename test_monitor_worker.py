@@ -259,3 +259,12 @@ def test_http_drill_receives_one_alert_and_recovery_without_changing_export(tmp_
     assert [r["event"]["kind"] for r in result["received"]] == ["alert", "recovery"]
     assert result["live_or_committed_export_modified"] is False
     assert result["persistent_state_reopened_each_step"] is True
+
+
+def test_breach_continues_the_open_incident_without_a_second_alert(tmp_path):
+    con = worker.connect(tmp_path / "state.sqlite")
+    first = worker.record(con, report("overdue"))
+    assert first["kind"] == "alert"
+    assert worker.record(con, report("breach", 1)) is None
+    assert worker.record(con, report("fresh", 2))["incident_id"] == first["incident_id"]
+    con.close()
