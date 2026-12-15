@@ -120,7 +120,7 @@ def connect(path):
 
 def record(con, report, scope="live"):
     """Record state transition and notification intent in the same transaction."""
-    if report["status"] not in ("fresh", "overdue", "unavailable"):
+    if report["status"] not in ("fresh", "overdue", "breach", "unavailable"):
         raise ValueError("unsupported observation status")
     checked_at = report["checked_at"]
     if datetime.fromisoformat(checked_at).tzinfo is None:
