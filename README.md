@@ -13,6 +13,7 @@
 - **A 6.38-hour stale export was independently detected and publication restored.** A later invocation reopened persistent state and delivered the queued alert before recovery ([review](docs/operations-review-2026-11-12.md)).
 - **A controlled email drill verified one alert and one recovery** in the owner-controlled inbox ([drill](docs/email-drill-2026-11-12.json)).
 - **GitHub's scheduler created 82 of 288 three-hourly runs (28%) from 9 Nov to 14 Dec.** Median gap between runs: 9.2 h. All 34 red monitor runs in that window were stale-export alerts; 81 of the 82 runs that started succeeded. The monitor now dispatches a catch-up run when the export is over 6 h old and fails only on a pipeline failure or data over 24 h old ([coverage](docs/operations/scheduler-coverage-2026-12-15.json), [monitor](monitor.py)).
+- **First live recovery, 15 Dec 2026: a 16.8-hour-old export was republished 47 seconds after the monitor caught it.** The monitor dispatched the pipeline, which passed 114 tests and 33 dbt checks; the next monitor run reported fresh ([evidence](docs/operations/self-healing-first-recovery-2026-12-15.json)).
 
 ```mermaid
 flowchart LR
