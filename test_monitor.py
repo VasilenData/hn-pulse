@@ -54,3 +54,107 @@ def test_fixed_export_ages_monotonically_into_overdue():
     statuses = [r["status"] for r in observations]
     first_overdue = statuses.index("overdue")
     assert set(statuses[first_overdue:]) == {"overdue"}
+
+
+class FakeResponse:
+    def __init__(self, status_code=200, payload=None):
+        self.status_code = status_code
+        self._payload = payload or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(f"HTTP {self.status_code}")
+
+    def json(self):
+        return self._payload
+
+
+class FakeGitHub:
+    def __init__(self, runs=(), dispatch_status=204, list_status=200):
+        self.runs = list(runs)
+        self.dispatch_status = dispatch_status
+        self.list_status = list_status
+        self.dispatched = []
+
+    def get(self, url, **kwargs):
+        assert url.endswith("/actions/workflows/pipeline.yml/runs")
+        return FakeResponse(self.list_status, {"workflow_runs": self.runs})
+
+    def post(self, url, json=None, **kwargs):
+        assert url.endswith("/actions/workflows/pipeline.yml/dispatches")
+        self.dispatched.append(json)
+        return FakeResponse(self.dispatch_status)
+
+
+def overdue_report(hours=8):
+    return monitor.assess(payload(generated=(NOW - timedelta(hours=hours)).isoformat(),
+                                  newest=(NOW - timedelta(hours=hours)).isoformat()), now=NOW)
+
+
+def run(status="completed", conclusion="success", run_id=1):
+    return {"id": run_id, "status": status, "conclusion": conclusion, "created_at": "2026-11-08T03:17:00Z"}
+
+
+def test_export_older_than_a_day_is_a_breach():
+    assert overdue_report(hours=25)["status"] == "breach"
+    assert overdue_report(hours=23)["status"] == "overdue"
+
+
+def test_overdue_export_dispatches_one_catch_up_run_and_passes():
+    github = FakeGitHub(runs=[run()])
+    report = monitor.recover(overdue_report(), "owner/hn-pulse", "token", http=github)
+    assert github.dispatched == [{"ref": "main"}]
+    assert report["recovery"]["action"] == "dispatched"
+    assert monitor.exit_code(report) == 0
+    assert monitor.annotation(report).startswith("::warning")
+
+
+def test_run_already_in_flight_is_not_dispatched_twice():
+    github = FakeGitHub(runs=[run(status="in_progress", conclusion=None, run_id=7), run(run_id=6)])
+    report = monitor.recover(overdue_report(), "owner/hn-pulse", "token", http=github)
+    assert github.dispatched == []
+    assert report["recovery"] == {"action": "already_running", "run_id": 7}
+    assert monitor.exit_code(report) == 0
+
+
+def test_failed_last_pipeline_run_is_a_pipeline_fault_not_a_late_start():
+    github = FakeGitHub(runs=[run(conclusion="failure")])
+    report = monitor.recover(overdue_report(), "owner/hn-pulse", "token", http=github)
+    assert report["recovery"]["action"] == "dispatched"
+    assert monitor.exit_code(report) == 1
+
+
+@pytest.mark.parametrize("github", [FakeGitHub(runs=[run()], dispatch_status=403),
+                                    FakeGitHub(list_status=500)])
+def test_dispatch_or_listing_failure_fails_the_job(github):
+    report = monitor.recover(overdue_report(), "owner/hn-pulse", "token", http=github)
+    assert report["recovery"]["action"] == "dispatch_failed"
+    assert monitor.exit_code(report) == 1
+
+
+def test_breach_still_requests_a_catch_up_but_fails():
+    github = FakeGitHub(runs=[run()])
+    report = monitor.recover(overdue_report(hours=30), "owner/hn-pulse", "token", http=github)
+    assert github.dispatched == [{"ref": "main"}]
+    assert monitor.exit_code(report) == 1
+    assert monitor.annotation(report).startswith("::error")
+
+
+def test_fresh_export_makes_no_api_calls():
+    github = FakeGitHub(runs=[run()])
+    report = monitor.recover(monitor.assess(payload(), now=NOW), "owner/hn-pulse", "token", http=github)
+    assert "recovery" not in report and github.dispatched == []
+    assert monitor.exit_code(report) == 0 and monitor.annotation(report) is None
+
+
+def test_without_a_token_overdue_still_fails():
+    report = monitor.recover(overdue_report(), "owner/hn-pulse", None, http=FakeGitHub())
+    assert report["recovery"]["action"] == "skipped"
+    assert monitor.exit_code(report) == 1
+
+
+def test_unavailable_export_is_never_recovered_or_passed():
+    report = monitor.recover({"status": "unavailable", "checked_at": NOW.isoformat()},
+                             "owner/hn-pulse", "token", http=FakeGitHub())
+    assert "recovery" not in report
+    assert monitor.exit_code(report) == 1
