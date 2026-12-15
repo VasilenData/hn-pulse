@@ -12,6 +12,7 @@
 - **50 of 52 completed pipeline runs succeeded** ([review](docs/operations-review-2026-11-08.md)).
 - **A 6.38-hour stale export was independently detected and publication restored.** A later invocation reopened persistent state and delivered the queued alert before recovery ([review](docs/operations-review-2026-11-12.md)).
 - **A controlled email drill verified one alert and one recovery** in the owner-controlled inbox ([drill](docs/email-drill-2026-11-12.json)).
+- **GitHub's scheduler created 82 of 288 three-hourly runs (28%) from 9 Nov to 14 Dec.** Median gap between runs: 9.2 h. All 34 red monitor runs in that window were stale-export alerts; 81 of the 82 runs that started succeeded. The monitor now dispatches a catch-up run when the export is over 6 h old and fails only on a pipeline failure or data over 24 h old ([coverage](docs/operations/scheduler-coverage-2026-12-15.json), [monitor](monitor.py)).
 
 ```mermaid
 flowchart LR
@@ -39,14 +40,14 @@ python run_pipeline.py
 ## Decisions
 
 1. **Keep raw snapshots append-only.** Every run adds history that can rebuild the models; the dataset grows with successful runs.
-2. **Allow one extra schedule interval before a stale warning.** The dashboard flags data after 6 hours against a 3-hour schedule, tolerating delayed Actions starts at the cost of a later warning.
+2. **Recover a missed run instead of paging for it.** The dashboard still flags data after 6 hours. Because GitHub drops most scheduled slots, an overdue export makes the monitor dispatch one catch-up pipeline run (never two at once) and pass with a warning; only a failed pipeline run or data over 24 hours old fails the job. The rejected option, loosening the 6-hour target, would hide the finding.
 3. **Persist monitor incidents in SQLite.** The outbox keeps failed delivery pending and supports recovery after restarts. Generic SMTP is at-least-once; Resend's deduplication window is 24 hours, so delivery is not claimed to be exactly once.
 
 ## Limits
 
 - Small public-data product, not a large-scale throughput benchmark or employer production system.
 - GitHub Actions can start late and has no project-specific uptime guarantee. A passing build does not guarantee the next run; dated reviews are observations, not uptime or detection-time guarantees.
-- Dashboard freshness uses the reader's device clock, not external alerting. The GitHub monitor shares its scheduler and cannot report a delayed or missing run. Network failures are `unavailable`, not proof of stale data; results are not an SLA claim.
+- Dashboard freshness uses the reader's device clock, not external alerting. The GitHub monitor shares its scheduler: it can trigger a catch-up only when GitHub runs the monitor itself (96 of 864 hourly slots in the measured window). Network failures are `unavailable`, not proof of stale data; results are not an SLA claim.
 - Pull-request checks use committed snapshots with read-only permissions; they do not call the live API or publish. Airflow is local, not the live scheduler. A cloud-warehouse port needs validation of types, models, permissions, and costs.
 - The email drill and offline outbox reproduction are controlled exercises, not live incidents; neither changed the live export.
 
