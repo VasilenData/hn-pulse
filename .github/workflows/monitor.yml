@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: write   # only to dispatch one catch-up run of pipeline.yml
 
 jobs:
   observe:
@@ -18,8 +19,10 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install 'requests>=2.32,<3'
-      - name: Check the live Pages export (does not run extraction)
-        run: python monitor.py --output monitor-status.json
+      - name: Check the live Pages export and recover a missed scheduled run
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python monitor.py --output monitor-status.json --recover
       - name: Preserve observation even when overdue or unavailable
         if: always()
         uses: actions/upload-artifact@v4
