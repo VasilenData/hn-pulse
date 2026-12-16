@@ -26,7 +26,7 @@ flowchart TD
     B --> C["Append-only CSV snapshots"]
     C --> I["Freshness gate"]
     I --> J["dbt models and contracts in DuckDB"]
-    J --> D{"27 dbt tests pass?"}
+    J --> D{"30 dbt tests pass?"}
     D -->|Yes| E["JSON export and quality report"]
     E --> F["GitHub Pages dashboard"]
     K["Railway cron: independent scheduler"] --> L["Public export contract and freshness"]
@@ -67,7 +67,7 @@ The health section reports the last exported dbt results, not the status of a cu
 ## Why this design
 - **Append-only raw layer.** Every run adds a timestamped snapshot, so history is never overwritten and any model can be rebuilt from scratch.
 - **dbt layers.** `stg_snapshots` (typing, domain parsing, de-duplication) -> `fct_stories` (one row per story with peak score and time on the front page) -> four marts that feed the dashboard.
-- **Tests gate publishing.** `dbt build` runs 27 data tests, including custom ones (`rank_in_window`, `non_negative`, `unique_combination`, snapshot completeness); if any fail, the dashboard data is not updated.
+- **Tests gate publishing.** `dbt build` runs 27 data tests, including custom ones (`rank_in_window`, `non_negative`, `accepted_range`, `unique_combination`, snapshot completeness); if any fail, the dashboard data is not updated.
 - **Local and hosted orchestration.** The local Airflow DAG (`dags/hn_pulse_dag.py`) runs `extract >> freshness_gate >> dbt_build >> export`, with retries and no overlapping runs. GitHub Actions operates the live schedule and runs the same data-processing steps before committing the successful export for Pages.
 - **Regression tests** cover parsing and incomplete API responses, stale/future/missing timestamps, atomic export failures, and a malformed browser refresh followed by recovery. Tests use local fixtures and do not call the Hacker News API.
 
