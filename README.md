@@ -21,7 +21,7 @@ flowchart LR
     C[GitHub Actions schedule] --> B
     B --> D[Append-only CSV snapshots]
     D --> E[Freshness gate and dbt in DuckDB]
-    E --> F{27 dbt tests pass?}
+    E --> F{30 dbt tests pass?}
     F -->|Yes| G[JSON export]
     G --> H[GitHub Pages dashboard]
     I[Railway cron] --> J[SQLite incidents and outbox]
