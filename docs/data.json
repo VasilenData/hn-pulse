@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:45:52+00:00",
+ "generated_at": "2026-12-16T19:07:03+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -339,24 +339,24 @@
   },
   {
    "day": "2026-12-16",
-   "snapshots": 3,
-   "distinct_stories": 118,
-   "avg_score": 257.0,
-   "avg_comments": 128.5
+   "snapshots": 4,
+   "distinct_stories": 156,
+   "avg_score": 256.1,
+   "avg_comments": 129.7
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 398,
-   "avg_peak_score": 151.5,
-   "total_comments": 25070
+   "stories": 401,
+   "avg_peak_score": 152.0,
+   "total_comments": 25355
   },
   {
    "domain": "twitter.com",
    "stories": 108,
-   "avg_peak_score": 183.4,
-   "total_comments": 13169
+   "avg_peak_score": 184.1,
+   "total_comments": 13219
   },
   {
    "domain": "theguardian.com",
@@ -366,33 +366,33 @@
   },
   {
    "domain": "nytimes.com",
-   "stories": 52,
-   "avg_peak_score": 172.3,
-   "total_comments": 4392
+   "stories": 53,
+   "avg_peak_score": 169.4,
+   "total_comments": 4401
   },
   {
    "domain": "reuters.com",
-   "stories": 51,
-   "avg_peak_score": 116.9,
-   "total_comments": 5651
+   "stories": 52,
+   "avg_peak_score": 121.6,
+   "total_comments": 5778
   },
   {
    "domain": "arxiv.org",
-   "stories": 47,
-   "avg_peak_score": 93.1,
-   "total_comments": 1521
+   "stories": 48,
+   "avg_peak_score": 94.6,
+   "total_comments": 1579
   },
   {
    "domain": "arstechnica.com",
    "stories": 41,
-   "avg_peak_score": 102.5,
-   "total_comments": 2706
+   "avg_peak_score": 104.1,
+   "total_comments": 2769
   },
   {
    "domain": "youtube.com",
    "stories": 39,
-   "avg_peak_score": 94.4,
-   "total_comments": 2163
+   "avg_peak_score": 100.0,
+   "total_comments": 2267
   },
   {
    "domain": "wsj.com",
@@ -402,9 +402,9 @@
   },
   {
    "domain": "bbc.com",
-   "stories": 30,
-   "avg_peak_score": 75.4,
-   "total_comments": 2182
+   "stories": 31,
+   "avg_peak_score": 73.8,
+   "total_comments": 2185
   },
   {
    "domain": "theregister.com",
@@ -414,9 +414,9 @@
   },
   {
    "domain": "openai.com",
-   "stories": 26,
-   "avg_peak_score": 376.4,
-   "total_comments": 6959
+   "stories": 27,
+   "avg_peak_score": 366.0,
+   "total_comments": 7021
   },
   {
    "domain": "wired.com",
@@ -426,42 +426,42 @@
   },
   {
    "domain": "ft.com",
-   "stories": 23,
-   "avg_peak_score": 86.5,
-   "total_comments": 1565
+   "stories": 24,
+   "avg_peak_score": 98.6,
+   "total_comments": 1925
   },
   {
-   "domain": "reddit.com",
-   "stories": 22,
-   "avg_peak_score": 242.0,
-   "total_comments": 2653
+   "domain": "anthropic.com",
+   "stories": 23,
+   "avg_peak_score": 215.9,
+   "total_comments": 4010
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
    "stories": 183,
-   "avg_peak_score": 123.4
+   "avg_peak_score": 126.5
   },
   {
    "posted_hour_utc": 1,
    "stories": 157,
-   "avg_peak_score": 129.9
+   "avg_peak_score": 130.2
   },
   {
    "posted_hour_utc": 2,
    "stories": 138,
-   "avg_peak_score": 129.9
+   "avg_peak_score": 130.0
   },
   {
    "posted_hour_utc": 3,
    "stories": 156,
-   "avg_peak_score": 121.4
+   "avg_peak_score": 123.5
   },
   {
    "posted_hour_utc": 4,
    "stories": 134,
-   "avg_peak_score": 113.1
+   "avg_peak_score": 115.5
   },
   {
    "posted_hour_utc": 5,
@@ -471,12 +471,12 @@
   {
    "posted_hour_utc": 6,
    "stories": 80,
-   "avg_peak_score": 155.6
+   "avg_peak_score": 155.7
   },
   {
    "posted_hour_utc": 7,
    "stories": 81,
-   "avg_peak_score": 171.6
+   "avg_peak_score": 173.5
   },
   {
    "posted_hour_utc": 8,
@@ -486,379 +486,379 @@
   {
    "posted_hour_utc": 9,
    "stories": 110,
-   "avg_peak_score": 139.9
+   "avg_peak_score": 142.5
   },
   {
    "posted_hour_utc": 10,
-   "stories": 118,
-   "avg_peak_score": 213.7
+   "stories": 121,
+   "avg_peak_score": 213.3
   },
   {
    "posted_hour_utc": 11,
    "stories": 140,
-   "avg_peak_score": 208.1
+   "avg_peak_score": 208.2
   },
   {
    "posted_hour_utc": 12,
-   "stories": 168,
-   "avg_peak_score": 264.0
+   "stories": 170,
+   "avg_peak_score": 264.6
   },
   {
    "posted_hour_utc": 13,
-   "stories": 220,
-   "avg_peak_score": 173.7
+   "stories": 221,
+   "avg_peak_score": 173.3
   },
   {
    "posted_hour_utc": 14,
-   "stories": 311,
-   "avg_peak_score": 177.9
+   "stories": 318,
+   "avg_peak_score": 175.9
   },
   {
    "posted_hour_utc": 15,
-   "stories": 365,
-   "avg_peak_score": 160.8
+   "stories": 367,
+   "avg_peak_score": 161.8
   },
   {
    "posted_hour_utc": 16,
-   "stories": 308,
-   "avg_peak_score": 166.2
+   "stories": 318,
+   "avg_peak_score": 165.1
   },
   {
    "posted_hour_utc": 17,
-   "stories": 336,
-   "avg_peak_score": 196.3
+   "stories": 345,
+   "avg_peak_score": 192.5
   },
   {
    "posted_hour_utc": 18,
-   "stories": 338,
-   "avg_peak_score": 181.9
+   "stories": 341,
+   "avg_peak_score": 180.7
   },
   {
    "posted_hour_utc": 19,
    "stories": 316,
-   "avg_peak_score": 162.3
+   "avg_peak_score": 163.1
   },
   {
    "posted_hour_utc": 20,
    "stories": 309,
-   "avg_peak_score": 126.8
+   "avg_peak_score": 126.9
   },
   {
    "posted_hour_utc": 21,
    "stories": 302,
-   "avg_peak_score": 166.5
+   "avg_peak_score": 167.2
   },
   {
    "posted_hour_utc": 22,
    "stories": 250,
-   "avg_peak_score": 122.2
+   "avg_peak_score": 122.8
   },
   {
    "posted_hour_utc": 23,
    "stories": 209,
-   "avg_peak_score": 139.2
+   "avg_peak_score": 139.5
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50917761,
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "domain": "radaibench.org",
-   "score": 95,
-   "comments": 45,
-   "author": "mbekhit",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921547,
+   "title": "Gemini Titanium",
+   "domain": "blog.google",
+   "score": 440,
+   "comments": 207,
+   "author": "acossta",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 2,
-   "story_id": 50917360,
-   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-   "domain": "cloud-lab-lovis.vercel.app",
-   "score": 58,
-   "comments": 10,
-   "author": "Ericuka",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921788,
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "domain": "allstate.com",
+   "score": 251,
+   "comments": 167,
+   "author": "deroe",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 3,
-   "story_id": 50912948,
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "domain": "youtube.com",
-   "score": 746,
-   "comments": 200,
-   "author": "zdw",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50920167,
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "domain": "apple.com",
+   "score": 282,
+   "comments": 111,
+   "author": "frizlab",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 4,
-   "story_id": 50906571,
-   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "story_id": 50920909,
+   "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
    "domain": "github.com",
-   "score": 2256,
-   "comments": 1117,
-   "author": "edent",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "score": 249,
+   "comments": 73,
+   "author": "alfanick",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 5,
-   "story_id": 50914441,
-   "title": "AI attack tools are making margin calls on tech debt",
-   "domain": "krebsonsecurity.com",
-   "score": 253,
-   "comments": 175,
-   "author": "notfried",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921804,
+   "title": "AI undermines decades of research on effective problem solving",
+   "domain": "fast.ai",
+   "score": 127,
+   "comments": 57,
+   "author": "eigenBasis",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 6,
-   "story_id": 50917420,
-   "title": "Pwned Rewind: Your Data Breach History in Review",
-   "domain": "troyhunt.com",
-   "score": 15,
-   "comments": 1,
-   "author": "meysamazad",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50923141,
+   "title": "Toronto approves one-year data centre moratorium",
+   "domain": "dcnnmagazine.com",
+   "score": 29,
+   "comments": 16,
+   "author": "hubraumhugo",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 7,
-   "story_id": 50909348,
-   "title": "OpenPilot 1.0",
-   "domain": "blog.comma.ai",
-   "score": 915,
-   "comments": 318,
-   "author": "aghuang",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50923785,
+   "title": "You won't find me on LinkedIn anymore",
+   "domain": "shokunin.studio",
+   "score": 34,
+   "comments": 16,
+   "author": "speckx",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 8,
-   "story_id": 50873515,
-   "title": "Myths of Maths: The Golden Ratio",
-   "domain": "plus.maths.org",
-   "score": 49,
-   "comments": 12,
-   "author": "vismit2000",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50919789,
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "domain": "arxiv.org",
+   "score": 167,
+   "comments": 58,
+   "author": "mfrw",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 9,
-   "story_id": 50911482,
-   "title": "Gemini Decision 2",
-   "domain": "blog.google",
-   "score": 452,
-   "comments": 135,
-   "author": "ravenical",
-   "snapshot_at": "2026-12-16T11:45:46"
-  },
-  {
-   "rank": 10,
-   "story_id": 50916849,
-   "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-   "domain": "upi.com",
-   "score": 84,
-   "comments": 39,
-   "author": "nephihaha",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921426,
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "domain": "reuters.com",
+   "score": 361,
+   "comments": 127,
+   "author": "malshe",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 11,
-   "story_id": 50910525,
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "domain": "health100.com",
-   "score": 374,
-   "comments": 107,
-   "author": "sklargh",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50922922,
+   "title": "LoomNano: Three tiny transformers you can train from scratch",
+   "domain": "github.com",
+   "score": 19,
+   "comments": 1,
+   "author": "kfrancesco1",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 12,
-   "story_id": 50914594,
-   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-   "domain": "github.com",
-   "score": 128,
-   "comments": 41,
-   "author": "vedanshbhartia",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50918356,
+   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+   "domain": "blog.ui.com",
+   "score": 229,
+   "comments": 90,
+   "author": "reimertz",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 13,
-   "story_id": 50915069,
-   "title": "I figured out how to handle cell phones in my classroom",
-   "domain": "jaywamsted.substack.com",
-   "score": 387,
-   "comments": 304,
-   "author": "SLHamlet",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50923220,
+   "title": "Hebrew Wikipedia's Erasure of Palestinians",
+   "domain": "tandfonline.com",
+   "score": 183,
+   "comments": 11,
+   "author": "slowin",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 14,
-   "story_id": 50880194,
-   "title": "New Number Theory Results",
-   "domain": "johncarlosbaez.wordpress.com",
-   "score": 53,
-   "comments": 16,
-   "author": "mathgenius",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50923155,
+   "title": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+   "domain": "hackaday.io",
+   "score": 14,
+   "comments": 8,
+   "author": "zdw",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 15,
-   "story_id": 50869955,
-   "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-   "domain": "usatoday.com",
-   "score": 81,
-   "comments": 17,
-   "author": "canucker2016",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50917360,
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "domain": "cloud-lab-lovis.vercel.app",
+   "score": 386,
+   "comments": 77,
+   "author": "Ericuka",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 16,
-   "story_id": 50912733,
-   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-   "domain": "aeaweb.org",
-   "score": 135,
-   "comments": 89,
-   "author": "brandonb",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50912948,
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "domain": "youtube.com",
+   "score": 965,
+   "comments": 304,
+   "author": "zdw",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 17,
-   "story_id": 50913048,
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "domain": "openintelligence.foundation",
-   "score": 867,
-   "comments": 293,
-   "author": "blueSky1989",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921838,
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "domain": "techspot.com",
+   "score": 111,
+   "comments": 118,
+   "author": "speckx",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 18,
-   "story_id": 50913660,
-   "title": "Way faster lossless compression with LLMs",
-   "domain": "blog.voyageai.com",
-   "score": 145,
-   "comments": 73,
-   "author": "fzliu",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50922254,
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "domain": "requesty.ai",
+   "score": 99,
+   "comments": 33,
+   "author": "danvdb",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 19,
-   "story_id": 50860679,
-   "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
-   "domain": "arstechnica.com",
-   "score": 9,
-   "comments": 5,
-   "author": "jnord",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50919046,
+   "title": "Dynamic Weird Machine Programming",
+   "domain": "openai.com",
+   "score": 85,
+   "comments": 47,
+   "author": "notfried",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 20,
-   "story_id": 50900295,
-   "title": "The 'magical' Shell history: Atuin",
-   "domain": "swissmakers.ch",
-   "score": 64,
-   "comments": 39,
-   "author": "ankitg12",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50890734,
+   "title": "Wiki-numbers: Every number in English Wikipedia",
+   "domain": "wiki-numbers.grahn.dev",
+   "score": 49,
+   "comments": 8,
+   "author": "helsinkiandrew",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 21,
-   "story_id": 50868316,
-   "title": "A one-instruction set computer (OISC)",
-   "domain": "en.wikipedia.org",
-   "score": 31,
-   "comments": 1,
-   "author": "andrewstuart",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50914441,
+   "title": "AI attack tools are making margin calls on tech debt",
+   "domain": "krebsonsecurity.com",
+   "score": 448,
+   "comments": 266,
+   "author": "notfried",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 22,
-   "story_id": 50914919,
-   "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
-   "domain": "github.com",
-   "score": 21,
-   "comments": 6,
-   "author": "yazinsai",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50892248,
+   "title": "Napier's bones: The logarithmic genius who revolutionised calculations",
+   "domain": "nms.ac.uk",
+   "score": 12,
+   "comments": 0,
+   "author": "bryanrasmussen",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 23,
-   "story_id": 50914988,
-   "title": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
-   "domain": "sparkyniner.github.io",
-   "score": 67,
-   "comments": 15,
-   "author": "1sairajbalaji",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50890854,
+   "title": "The visual culture of eating spaghetti",
+   "domain": "europeana.eu",
+   "score": 19,
+   "comments": 3,
+   "author": "robtherobber",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 24,
-   "story_id": 50911359,
-   "title": "AI was cheap until we couldn't work without it",
-   "domain": "thepricer.org",
-   "score": 273,
-   "comments": 308,
-   "author": "syntheticheart",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50921576,
+   "title": "Some final thoughts for the students in my grad programming languages class",
+   "domain": "decomposition.al",
+   "score": 13,
+   "comments": 2,
+   "author": "eatonphil",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 25,
-   "story_id": 50905666,
-   "title": "Go Contributions in the LLM Era",
-   "domain": "go.dev",
-   "score": 452,
-   "comments": 163,
-   "author": "technics256",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50887950,
+   "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+   "domain": "blocksandfiles.com",
+   "score": 36,
+   "comments": 17,
+   "author": "rbanffy",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 26,
-   "story_id": 50917218,
-   "title": "Fiat EV for \u20ac9990",
-   "domain": "autonext.co",
-   "score": 79,
-   "comments": 123,
-   "author": "tosh",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50922488,
+   "title": "Why is there such glee for AI subsuming humanity?",
+   "domain": "news.ycombinator.com",
+   "score": 83,
+   "comments": 99,
+   "author": "bubblegumcrisis",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 27,
-   "story_id": 50916885,
-   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-   "domain": "twitter.com",
-   "score": 41,
-   "comments": 9,
-   "author": "chvid",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50923471,
+   "title": "Anthropic Economic Index Undercurrents",
+   "domain": "anthropic.com",
+   "score": 3,
+   "comments": 1,
+   "author": "gmays",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 28,
-   "story_id": 50906767,
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "domain": "jo3-l.dev",
-   "score": 229,
-   "comments": 119,
-   "author": "jo3_l",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50873515,
+   "title": "Myths of Maths: The Golden Ratio",
+   "domain": "plus.maths.org",
+   "score": 192,
+   "comments": 62,
+   "author": "vismit2000",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 29,
-   "story_id": 50906148,
-   "title": "ZRuby: A Ruby Implementation in Zig",
-   "domain": "github.com",
-   "score": 277,
-   "comments": 44,
-   "author": "ksec",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50917420,
+   "title": "Pwned Rewind: Your Data Breach History in Review",
+   "domain": "troyhunt.com",
+   "score": 102,
+   "comments": 25,
+   "author": "meysamazad",
+   "snapshot_at": "2026-12-16T19:06:50"
   },
   {
    "rank": 30,
-   "story_id": 50916764,
-   "title": "Show HN: WikiTV \u2013 Watch any Wikipedia article as a live-generated TV show",
-   "domain": "television.wiki",
-   "score": 8,
-   "comments": 5,
-   "author": "albtaiuti",
-   "snapshot_at": "2026-12-16T11:45:46"
+   "story_id": 50911482,
+   "title": "Gemini Decision 2",
+   "domain": "blog.google",
+   "score": 592,
+   "comments": 174,
+   "author": "ravenical",
+   "snapshot_at": "2026-12-16T19:06:50"
+  },
+  {
+   "rank": 31,
+   "story_id": 50914594,
+   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+   "domain": "github.com",
+   "score": 249,
+   "comments": 105,
+   "author": "vedanshbhartia",
+   "snapshot_at": "2026-12-16T19:06:50"
   }
  ],
  "quality": {
@@ -875,10 +875,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 14771,
-   "fct_stories": 4956
+   "stg_snapshots": 14870,
+   "fct_stories": 4993
   },
-  "newest_snapshot_at": "2026-12-16T11:45:46+00:00",
+  "newest_snapshot_at": "2026-12-16T19:06:50+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
