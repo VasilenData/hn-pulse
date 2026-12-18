@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:51:16+00:00",
+ "generated_at": "2026-12-18T19:46:57+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -353,24 +353,24 @@
   },
   {
    "day": "2026-12-18",
-   "snapshots": 2,
-   "distinct_stories": 117,
-   "avg_score": 377.1,
-   "avg_comments": 151.1
+   "snapshots": 3,
+   "distinct_stories": 153,
+   "avg_score": 383.8,
+   "avg_comments": 155.2
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 414,
-   "avg_peak_score": 151.8,
-   "total_comments": 25977
+   "stories": 417,
+   "avg_peak_score": 152.9,
+   "total_comments": 26429
   },
   {
    "domain": "twitter.com",
-   "stories": 111,
-   "avg_peak_score": 180.4,
-   "total_comments": 13247
+   "stories": 113,
+   "avg_peak_score": 177.3,
+   "total_comments": 13250
   },
   {
    "domain": "reuters.com",
@@ -393,8 +393,8 @@
   {
    "domain": "arxiv.org",
    "stories": 52,
-   "avg_peak_score": 93.2,
-   "total_comments": 1700
+   "avg_peak_score": 94.3,
+   "total_comments": 1726
   },
   {
    "domain": "arstechnica.com",
@@ -404,9 +404,15 @@
   },
   {
    "domain": "youtube.com",
-   "stories": 40,
-   "avg_peak_score": 102.5,
+   "stories": 41,
+   "avg_peak_score": 100.2,
    "total_comments": 2360
+  },
+  {
+   "domain": "wsj.com",
+   "stories": 33,
+   "avg_peak_score": 96.1,
+   "total_comments": 3022
   },
   {
    "domain": "bbc.com",
@@ -415,22 +421,16 @@
    "total_comments": 2211
   },
   {
-   "domain": "wsj.com",
-   "stories": 32,
-   "avg_peak_score": 97.6,
-   "total_comments": 2980
+   "domain": "openai.com",
+   "stories": 28,
+   "avg_peak_score": 364.0,
+   "total_comments": 7147
   },
   {
    "domain": "theregister.com",
    "stories": 28,
    "avg_peak_score": 101.9,
    "total_comments": 1458
-  },
-  {
-   "domain": "openai.com",
-   "stories": 27,
-   "avg_peak_score": 366.8,
-   "total_comments": 7036
   },
   {
    "domain": "ft.com",
@@ -445,17 +445,17 @@
    "total_comments": 3574
   },
   {
-   "domain": "anthropic.com",
+   "domain": "blog.google",
    "stories": 24,
-   "avg_peak_score": 234.3,
-   "total_comments": 4426
+   "avg_peak_score": 407.7,
+   "total_comments": 5472
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
    "stories": 190,
-   "avg_peak_score": 130.8
+   "avg_peak_score": 131.2
   },
   {
    "posted_hour_utc": 1,
@@ -465,414 +465,414 @@
   {
    "posted_hour_utc": 2,
    "stories": 141,
-   "avg_peak_score": 129.1
+   "avg_peak_score": 129.6
   },
   {
    "posted_hour_utc": 3,
    "stories": 159,
-   "avg_peak_score": 123.0
+   "avg_peak_score": 124.0
   },
   {
    "posted_hour_utc": 4,
    "stories": 142,
-   "avg_peak_score": 123.4
+   "avg_peak_score": 126.6
   },
   {
    "posted_hour_utc": 5,
    "stories": 133,
-   "avg_peak_score": 115.3
+   "avg_peak_score": 118.0
   },
   {
    "posted_hour_utc": 6,
    "stories": 82,
-   "avg_peak_score": 156.6
+   "avg_peak_score": 158.0
   },
   {
    "posted_hour_utc": 7,
    "stories": 90,
-   "avg_peak_score": 160.6
+   "avg_peak_score": 160.8
   },
   {
    "posted_hour_utc": 8,
    "stories": 107,
-   "avg_peak_score": 158.6
+   "avg_peak_score": 161.0
   },
   {
    "posted_hour_utc": 9,
    "stories": 116,
-   "avg_peak_score": 143.3
+   "avg_peak_score": 143.7
   },
   {
    "posted_hour_utc": 10,
-   "stories": 123,
-   "avg_peak_score": 212.7
+   "stories": 124,
+   "avg_peak_score": 211.3
   },
   {
    "posted_hour_utc": 11,
    "stories": 148,
-   "avg_peak_score": 200.1
+   "avg_peak_score": 202.0
   },
   {
    "posted_hour_utc": 12,
-   "stories": 174,
-   "avg_peak_score": 261.9
+   "stories": 176,
+   "avg_peak_score": 266.3
   },
   {
    "posted_hour_utc": 13,
-   "stories": 225,
-   "avg_peak_score": 172.0
+   "stories": 227,
+   "avg_peak_score": 175.2
   },
   {
    "posted_hour_utc": 14,
-   "stories": 332,
-   "avg_peak_score": 180.5
+   "stories": 338,
+   "avg_peak_score": 179.3
   },
   {
    "posted_hour_utc": 15,
-   "stories": 376,
-   "avg_peak_score": 165.2
+   "stories": 378,
+   "avg_peak_score": 164.6
   },
   {
    "posted_hour_utc": 16,
-   "stories": 329,
-   "avg_peak_score": 167.9
+   "stories": 337,
+   "avg_peak_score": 167.6
   },
   {
    "posted_hour_utc": 17,
-   "stories": 357,
-   "avg_peak_score": 193.0
+   "stories": 363,
+   "avg_peak_score": 190.4
   },
   {
    "posted_hour_utc": 18,
-   "stories": 351,
-   "avg_peak_score": 201.5
+   "stories": 358,
+   "avg_peak_score": 200.3
   },
   {
    "posted_hour_utc": 19,
-   "stories": 335,
-   "avg_peak_score": 165.3
+   "stories": 336,
+   "avg_peak_score": 165.2
   },
   {
    "posted_hour_utc": 20,
    "stories": 321,
-   "avg_peak_score": 127.4
+   "avg_peak_score": 127.9
   },
   {
    "posted_hour_utc": 21,
-   "stories": 309,
-   "avg_peak_score": 166.0
+   "stories": 310,
+   "avg_peak_score": 165.8
   },
   {
    "posted_hour_utc": 22,
    "stories": 260,
-   "avg_peak_score": 123.3
+   "avg_peak_score": 123.6
   },
   {
    "posted_hour_utc": 23,
    "stories": 216,
-   "avg_peak_score": 157.9
+   "avg_peak_score": 158.0
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50950000,
-   "title": "IP address retention by ISPs approved in Germany",
-   "domain": "bundestag.de",
-   "score": 151,
-   "comments": 96,
-   "author": "ratio53",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50955002,
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "domain": "project-elyx.github.io",
+   "score": 360,
+   "comments": 129,
+   "author": "rendx",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 2,
-   "story_id": 50950460,
-   "title": "Show HN: Everything Is Shit Now",
-   "domain": "enshittification.peng.ly",
-   "score": 31,
-   "comments": 5,
-   "author": "pengly",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50955630,
+   "title": "M 7.1 \u2013 East of Hokkaido, Japan",
+   "domain": "earthquake.usgs.gov",
+   "score": 70,
+   "comments": 16,
+   "author": "mikhael",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 3,
-   "story_id": 50948647,
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "domain": "hamel.dev",
-   "score": 158,
-   "comments": 58,
-   "author": "matt_d",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50953208,
+   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+   "domain": "openai.com",
+   "score": 287,
+   "comments": 111,
+   "author": "ilkkao",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 4,
-   "story_id": 50947153,
-   "title": "The Hacker News community in your city",
-   "domain": "meet.hn",
-   "score": 523,
-   "comments": 186,
-   "author": "so-cal-schemer",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50956133,
+   "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+   "domain": "vrt.be",
+   "score": 25,
+   "comments": 1,
+   "author": "nackerhewz",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 5,
-   "story_id": 50947421,
-   "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "domain": "github.com",
-   "score": 342,
-   "comments": 91,
-   "author": "goodburb",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50951711,
+   "title": "Contabo got pwned. How bad is it? They'd like to know too",
+   "domain": "chalmovsky.com",
+   "score": 263,
+   "comments": 59,
+   "author": "chalmovsky",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 6,
-   "story_id": 50940325,
-   "title": "Mistral 5 Nano and Flash",
-   "domain": "mistral.ai",
-   "score": 1457,
-   "comments": 359,
-   "author": "terramex",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50953587,
+   "title": "Gemini Helium",
+   "domain": "blog.google",
+   "score": 390,
+   "comments": 332,
+   "author": "_hmj",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 7,
-   "story_id": 50936183,
-   "title": "Bill C-22's passage is a generational mistake",
-   "domain": "openmedia.org",
-   "score": 1539,
-   "comments": 425,
-   "author": "laurex",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50953345,
+   "title": "Anthropic's Rattle Language",
+   "domain": "github.com",
+   "score": 361,
+   "comments": 255,
+   "author": "guybedo",
+   "snapshot_at": "2026-12-18T19:46:50"
+  },
+  {
+   "rank": 8,
+   "story_id": 50954980,
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "domain": "github.com",
+   "score": 26,
+   "comments": 0,
+   "author": "rendx",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 9,
-   "story_id": 50947359,
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-   "domain": "github.com",
-   "score": 158,
-   "comments": 76,
-   "author": "bigwhite",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50952346,
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "domain": "developers.googleblog.com",
+   "score": 91,
+   "comments": 25,
+   "author": "xnx",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 10,
-   "story_id": 50931799,
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "domain": "support.google.com",
-   "score": 356,
-   "comments": 147,
-   "author": "nreece",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50955223,
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "domain": "therecord.media",
+   "score": 88,
+   "comments": 14,
+   "author": "dp-hackernews",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 11,
-   "story_id": 50936753,
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "domain": "opencode.ai",
-   "score": 961,
-   "comments": 556,
-   "author": "wondersky",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50951802,
+   "title": "The Future of Libjpeg-Turbo",
+   "domain": "github.com",
+   "score": 150,
+   "comments": 70,
+   "author": "Y-bar",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 12,
-   "story_id": 50942394,
-   "title": "Keycloak authentication bypass/account takeover vulnerability",
-   "domain": "nvd.nist.gov",
-   "score": 400,
-   "comments": 127,
-   "author": "mahmoudimus",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50947153,
+   "title": "The Hacker News community in your city",
+   "domain": "meet.hn",
+   "score": 762,
+   "comments": 261,
+   "author": "so-cal-schemer",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 13,
-   "story_id": 50946331,
-   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-   "domain": "arxiv.org",
-   "score": 132,
-   "comments": 28,
-   "author": "matt_d",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50947421,
+   "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "domain": "github.com",
+   "score": 595,
+   "comments": 156,
+   "author": "goodburb",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 14,
-   "story_id": 50946561,
-   "title": "My first hardware project in Shenzhen",
-   "domain": "livingmechanisms.com",
-   "score": 127,
-   "comments": 59,
-   "author": "meixg",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50948647,
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "domain": "hamel.dev",
+   "score": 399,
+   "comments": 155,
+   "author": "matt_d",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 15,
-   "story_id": 50930817,
-   "title": "Unshredding the Epstein Files",
-   "domain": "thijs.net",
-   "score": 747,
-   "comments": 270,
-   "author": "dvrp",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50951237,
+   "title": "Long Live Anna's Archive",
+   "domain": "murugappan.com",
+   "score": 973,
+   "comments": 262,
+   "author": "illo",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 16,
-   "story_id": 50942178,
-   "title": "Magnolia, a free post-quantum CA operated in Europe",
-   "domain": "blog.magnolia-ca.eu",
-   "score": 405,
-   "comments": 52,
-   "author": "toomuchtodo",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50950472,
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "domain": "news.ycombinator.com",
+   "score": 242,
+   "comments": 122,
+   "author": "sirobg",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 17,
-   "story_id": 50939439,
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "domain": "terra.security",
-   "score": 502,
-   "comments": 245,
-   "author": "mkmk",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50951473,
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "domain": "community.wolfram.com",
+   "score": 67,
+   "comments": 17,
+   "author": "antononcube",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 18,
-   "story_id": 50946994,
-   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-   "domain": "gr.inc",
-   "score": 80,
-   "comments": 30,
-   "author": "Philpax",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50950000,
+   "title": "IP address retention by ISPs approved in Germany",
+   "domain": "bundestag.de",
+   "score": 404,
+   "comments": 321,
+   "author": "ratio53",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 19,
-   "story_id": 50948678,
-   "title": "Show HN: Fredrin.com \u2013 The Multiplayer Software Factory",
-   "domain": "fredrin.com",
-   "score": 28,
-   "comments": 19,
-   "author": "jaequery",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50942995,
+   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "domain": "lithub.com",
+   "score": 61,
+   "comments": 13,
+   "author": "NaOH",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 20,
-   "story_id": 50944080,
-   "title": "Pangram Bounty Claimed",
-   "domain": "pangram.com",
-   "score": 249,
-   "comments": 192,
-   "author": "Philpax",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50955160,
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "domain": "apnews.com",
+   "score": 37,
+   "comments": 10,
+   "author": "us-merul",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 21,
-   "story_id": 50938868,
-   "title": "Claude Conjectures",
-   "domain": "anthropic.com",
-   "score": 616,
-   "comments": 366,
-   "author": "acossta",
-   "snapshot_at": "2026-12-18T12:51:10"
-  },
-  {
-   "rank": 22,
-   "story_id": 50925154,
-   "title": "Own Your Phone",
-   "domain": "ownyourphone.org",
-   "score": 1865,
-   "comments": 529,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50931799,
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "domain": "support.google.com",
+   "score": 467,
+   "comments": 185,
+   "author": "nreece",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 23,
-   "story_id": 50934614,
-   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-   "domain": "bbc.co.uk",
-   "score": 404,
-   "comments": 467,
-   "author": "hcaz",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50947359,
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "domain": "github.com",
+   "score": 247,
+   "comments": 113,
+   "author": "bigwhite",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 24,
-   "story_id": 50924121,
-   "title": "Internet Friends",
-   "domain": "xkcd.com",
-   "score": 3014,
-   "comments": 622,
-   "author": "bergie",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50946561,
+   "title": "My first hardware project in Shenzhen",
+   "domain": "livingmechanisms.com",
+   "score": 278,
+   "comments": 118,
+   "author": "meixg",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 25,
-   "story_id": 50945279,
-   "title": "Mathocalypse Tracker",
-   "domain": "defensesindepth.bio",
-   "score": 178,
-   "comments": 136,
-   "author": "frozenseven",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50955266,
+   "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+   "domain": "techdirt.com",
+   "score": 25,
+   "comments": 3,
+   "author": "cdrnsf",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 26,
-   "story_id": 50945268,
-   "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
-   "domain": "pi.website",
-   "score": 129,
-   "comments": 48,
-   "author": "juxtaposicion",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50936608,
+   "title": "Surprise find of pristine galaxy promises insights into first star formation",
+   "domain": "mpia.de",
+   "score": 40,
+   "comments": 4,
+   "author": "preethamrangu",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 27,
-   "story_id": 50936177,
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "domain": "news.ycombinator.com",
-   "score": 727,
-   "comments": 293,
-   "author": "natezwe",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50942394,
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "domain": "nvd.nist.gov",
+   "score": 454,
+   "comments": 144,
+   "author": "mahmoudimus",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 28,
-   "story_id": 50946046,
-   "title": "GCC, Clang and Rust string sorting is quadratically slow",
-   "domain": "github.com",
-   "score": 87,
-   "comments": 38,
-   "author": "madars",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50953837,
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "domain": "rohan.padhye.org",
+   "score": 13,
+   "comments": 9,
+   "author": "jruohonen",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 29,
-   "story_id": 50935913,
-   "title": "BX3D Engine for NES",
-   "domain": "bxfoundry.com",
-   "score": 209,
-   "comments": 34,
-   "author": "npongratz",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50953462,
+   "title": "Gemini Helium",
+   "domain": "docs.cloud.google.com",
+   "score": 71,
+   "comments": 12,
+   "author": "elsewhen",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 30,
-   "story_id": 50926093,
-   "title": "Evolving a Coding Font for Astigmatism",
-   "domain": "healeycodes.com",
-   "score": 261,
-   "comments": 70,
-   "author": "evakhoury",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50954030,
+   "title": "Ask HN: What is the point of LICENCE in AI age?",
+   "domain": "news.ycombinator.com",
+   "score": 79,
+   "comments": 106,
+   "author": "p-o",
+   "snapshot_at": "2026-12-18T19:46:50"
   },
   {
    "rank": 31,
-   "story_id": 50928360,
-   "title": "Google Search now forcing login after 30 results",
-   "domain": "seroundtable.com",
-   "score": 521,
-   "comments": 294,
-   "author": "ihuman",
-   "snapshot_at": "2026-12-18T12:51:10"
+   "story_id": 50942178,
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "domain": "blog.magnolia-ca.eu",
+   "score": 498,
+   "comments": 73,
+   "author": "toomuchtodo",
+   "snapshot_at": "2026-12-18T19:46:50"
   }
  ],
  "quality": {
@@ -889,10 +889,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 15563,
-   "fct_stories": 5176
+   "stg_snapshots": 15662,
+   "fct_stories": 5212
   },
-  "newest_snapshot_at": "2026-12-18T12:51:10+00:00",
+  "newest_snapshot_at": "2026-12-18T19:46:50+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
