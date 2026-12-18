@@ -15364,3 +15364,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-17T22:08:42+00:00,98,50925121,Upcoming Critical PHP Security Release,https://www.php.net/archive/2026.php,xd,369,233,2026-12-16T19:56:01+00:00
 2026-12-17T22:08:42+00:00,99,50885457,Rilke in Spain and the Spirit World,https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/,Letterui,48,1,2026-12-14T04:59:19+00:00
 2026-12-17T22:08:42+00:00,100,50942485,Brain Wave by Poul Anderson,https://en.wikipedia.org/wiki/Brain_Wave,maxall4,3,0,2026-12-17T20:50:45+00:00
+2026-12-18T05:28:15+00:00,1,50940325,Mistral 5 Nano and Flash,https://mistral.ai/news/mistral-5/,terramex,1142,314,2026-12-17T18:33:57+00:00
+2026-12-18T05:28:15+00:00,2,50936183,Bill C-22's passage is a generational mistake,https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake,laurex,1385,387,2026-12-17T14:24:52+00:00
+2026-12-18T05:28:15+00:00,3,50947153,The Hacker News community in your city,https://meet.hn,so-cal-schemer,14,1,2026-12-18T04:55:30+00:00
+2026-12-18T05:28:15+00:00,4,50931799,"Gmail ""Send as"" for third-party accounts is staying",https://support.google.com/mail/answer/17101213?hl=en,nreece,173,81,2026-12-17T06:42:36+00:00
+2026-12-18T05:28:15+00:00,5,50942394,Keycloak authentication bypass/account takeover vulnerability,https://nvd.nist.gov/vuln/detail/cve-2026-127227,mahmoudimus,320,96,2026-12-17T20:44:55+00:00
+2026-12-18T05:28:15+00:00,6,50936753,Goodbye Electron: Native desktop and web on Rune,https://opencode.ai/changelog/v2.6.0,wondersky,872,504,2026-12-17T15:01:06+00:00
+2026-12-18T05:28:15+00:00,7,50924121,Internet Friends,https://xkcd.com/3338/,bergie,2324,460,2026-12-16T18:53:47+00:00
+2026-12-18T05:28:15+00:00,8,50945279,Mathocalypse Tracker,https://defensesindepth.bio/mathocalypse-tracker/,frozenseven,105,84,2026-12-18T00:33:39+00:00
+2026-12-18T05:28:15+00:00,9,50946331,Formally Verifying Signal's Security at the Machine-Code Level,https://arxiv.org/abs/2612.26424,matt_d,33,7,2026-12-18T02:53:49+00:00
+2026-12-18T05:28:15+00:00,10,50939439,"1Password autofill leaked name, email and partial card numbers",https://www.terra.security/blog/1leak-1password-autofill-leak,mkmk,394,190,2026-12-17T17:43:42+00:00
+2026-12-18T05:28:15+00:00,11,50942178,"Magnolia, a free post-quantum CA operated in Europe",https://blog.magnolia-ca.eu/hello/,toomuchtodo,224,33,2026-12-17T20:30:57+00:00
+2026-12-18T05:28:15+00:00,12,50938868,Claude Conjectures,https://www.anthropic.com/conjectures,acossta,544,317,2026-12-17T17:05:34+00:00
+2026-12-18T05:28:15+00:00,13,50930817,Unshredding the Epstein Files,https://thijs.net/posts/epstein-files-unshredded,dvrp,536,207,2026-12-17T04:44:07+00:00
+2026-12-18T05:28:15+00:00,14,50945268,Π1: Expanding the Horizon of Physical Autonomy,https://www.pi.website/blog/pi1,juxtaposicion,78,19,2026-12-18T00:32:18+00:00
+2026-12-18T05:28:15+00:00,15,50934614,UK House of Lords to be scrapped in Burnham's 10-year plan,https://www.bbc.co.uk/news/live/c6n4e8gd77yrt,hcaz,318,336,2026-12-17T12:12:01+00:00
+2026-12-18T05:28:15+00:00,16,50935913,BX3D Engine for NES,https://www.bxfoundry.com/bx3d/,npongratz,156,22,2026-12-17T14:05:39+00:00
+2026-12-18T05:28:15+00:00,17,50928360,Google Search now forcing login after 30 results,https://www.seroundtable.com/google-search-login-30-results-42783.html,ihuman,433,239,2026-12-17T00:17:40+00:00
+2026-12-18T05:28:15+00:00,18,50946046,"GCC, Clang and Rust string sorting is quadratically slow",https://github.com/tczajka/slow-sort,madars,20,7,2026-12-18T02:14:33+00:00
+2026-12-18T05:28:15+00:00,19,50936177,Ask HN: Google disabled my company's billing mail out of the blue,,natezwe,666,259,2026-12-17T14:24:41+00:00
+2026-12-18T05:28:15+00:00,20,50925154,Own Your Phone,https://www.ownyourphone.org/,todsacerdoti,1779,510,2026-12-16T19:58:25+00:00
+2026-12-18T05:28:15+00:00,21,50931374,Reflections on xkcd's “Internet Friends”,https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/,standingpad,494,344,2026-12-17T05:55:27+00:00
+2026-12-18T05:28:15+00:00,22,50926093,Evolving a Coding Font for Astigmatism,https://healeycodes.com/evolving-a-coding-font-for-astigmatism,evakhoury,208,57,2026-12-16T21:03:11+00:00
+2026-12-18T05:28:15+00:00,24,50944081,"Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",https://github.com/FedNazar/KittenRed,FedNazar,64,17,2026-12-17T22:46:15+00:00
+2026-12-18T05:28:15+00:00,25,50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,https://www.gr.inc/releases/relic,Philpax,6,2,2026-12-18T04:32:10+00:00
+2026-12-18T05:28:15+00:00,26,50940786,Mojo v1.3.0,https://mojolang.org/releases/v1.3.0/,melodyogonna,125,44,2026-12-17T19:02:31+00:00
+2026-12-18T05:28:15+00:00,27,50927911,Superconductivity in high-pressure hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,develatio,122,96,2026-12-16T23:36:45+00:00
+2026-12-18T05:28:15+00:00,28,50941287,Show HN: Whiteboard (YC W26) – code review for the 10k-line PR,https://whiteboard.build/,sidharthkmenon,46,18,2026-12-17T19:35:30+00:00
+2026-12-18T05:28:15+00:00,29,50936130,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp,petecooper,232,98,2026-12-17T14:22:02+00:00
+2026-12-18T05:28:15+00:00,30,50938897,Go 1.28 Release Candidate is released,https://go.dev/doc/go1.28,typical182,186,72,2026-12-17T17:08:18+00:00
+2026-12-18T05:28:15+00:00,31,50937027,USB Lidar,https://github.com/RemiFM/USB-LiDAR-VL53L9,kristianpaul,208,50,2026-12-17T15:17:25+00:00
+2026-12-18T05:28:15+00:00,32,50926759,"Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",https://hexagonmath.org/2612.03048v1,tptacek,119,34,2026-12-16T21:53:18+00:00
+2026-12-18T05:28:15+00:00,33,50943885,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",https://lukstei.com/dsh-plugins/,weidlingc,55,7,2026-12-17T22:30:17+00:00
+2026-12-18T05:28:15+00:00,34,50924202,The end of Anna's Archive,https://annas-archive.gl/,jarboot,3878,1082,2026-12-16T18:58:40+00:00
+2026-12-18T05:28:15+00:00,35,50946743,Show HN: FusionAuth Experimental Agent Sandbox,https://free-tier-control-plane-production.up.railway.app/,mooreds,4,0,2026-12-18T03:51:11+00:00
+2026-12-18T05:28:15+00:00,36,50943225,macOS securityd hands the System keychain master key to any process,https://seriot.ch/security/macos_securityd_system.html,capncleaver,38,6,2026-12-17T21:44:11+00:00
+2026-12-18T05:28:15+00:00,37,50946711,Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement,https://arxiv.org/abs/2611.29513,kristianpaul,4,0,2026-12-18T03:46:18+00:00
+2026-12-18T05:28:15+00:00,38,50932152,Bumbition – An alternative route to success in life,https://www.noahpinion.blog/p/bumbition,ls65536,125,76,2026-12-17T07:21:02+00:00
+2026-12-18T05:28:15+00:00,39,50936289,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,https://openii.gs/,justanother,53,15,2026-12-17T14:31:16+00:00
+2026-12-18T05:28:15+00:00,40,50938459,WebKit Features for Safari 27.3,https://webkit.org/blog/18661/webkit-features-for-safari-27-3/,ksec,91,63,2026-12-17T16:40:27+00:00
+2026-12-18T05:28:15+00:00,41,50942882,Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration,https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050,mmooss,49,42,2026-12-17T21:19:51+00:00
+2026-12-18T05:28:15+00:00,42,50944080,Pangram Bounty Claimed,https://www.pangram.com/blog/false-positive-bounty-update-2026,Philpax,186,140,2026-12-17T22:46:08+00:00
+2026-12-18T05:28:15+00:00,43,50939678,Ask HN: How should I securely shred documents now?,,memset,37,107,2026-12-17T17:58:11+00:00
+2026-12-18T05:28:15+00:00,44,50935626,"If AI takes all the jobs, what will people do all day?",https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day,tosh,120,334,2026-12-17T13:40:46+00:00
+2026-12-18T05:28:15+00:00,45,50925327,Why is YouTube buffering on my 2 Gbps fiber?,https://cabrinha.engineering/writing/why-is-youtube-buffering/,hebelehubele,96,34,2026-12-16T20:09:00+00:00
+2026-12-18T05:28:15+00:00,46,50938821,The Shrinking Half-Life of an Inference Advantage,https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage,gmays,55,6,2026-12-17T17:02:18+00:00
+2026-12-18T05:28:15+00:00,47,50890124,Pixel art for an incompetent artist,https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/,lawn,245,126,2026-12-14T14:03:28+00:00
+2026-12-18T05:28:15+00:00,48,50944071,"Show HN: Dotplane, SQL editor with built-in data analysis",https://dotplane.ai/app,recp,10,3,2026-12-17T22:45:21+00:00
+2026-12-18T05:28:15+00:00,49,50935726,Christianity as an alignment technology,https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology,cousinbryce,116,220,2026-12-17T13:50:11+00:00
+2026-12-18T05:28:15+00:00,50,50944031,Run Gemma 4 faster on desktop with new LiteRT accelerators,https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/,peter_d_sherman,12,1,2026-12-17T22:41:27+00:00
+2026-12-18T05:28:15+00:00,51,50900902,FreeBSD 15.2,https://www.freebsd.org/releases/15.2R/relnotes/,kev009,260,73,2026-12-15T04:20:48+00:00
+2026-12-18T05:28:15+00:00,52,50938539,Google suspended our whole GCP project on a suspected Gemini terms violation,https://canarics.com/blog/google-suspended-our-gcp-project,attels33,421,188,2026-12-17T16:45:43+00:00
+2026-12-18T05:28:15+00:00,53,50945211,"0prompt – Automated red-teaming, prompt injection, for LLM endpoints",https://github.com/12123124/0prompt,aihackerz,7,1,2026-12-18T00:26:19+00:00
+2026-12-18T05:28:15+00:00,54,50933107,"Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",,busssard,725,334,2026-12-17T09:18:12+00:00
+2026-12-18T05:28:15+00:00,55,50935374,"Former VirtualBox developers looking at creating a fork so it won't ""perish""",https://www.phoronix.com/news/VirtualBox-Fork-Likely,rbanffy,59,9,2026-12-17T13:20:29+00:00
+2026-12-18T05:28:15+00:00,56,50945080,Astra 6.3 became a quindecillionaire on Vending-Bench 2,https://andonlabs.com/blog/astra-breaks-vending-bench-2,axbac,34,8,2026-12-18T00:10:41+00:00
+2026-12-18T05:28:15+00:00,57,50936869,Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench,https://www.impulselabs.ai/,ecballer17,28,3,2026-12-17T15:08:05+00:00
+2026-12-18T05:28:15+00:00,58,50926931,Windscribe Is Leaving Canada,https://windscribe.com/blog/windscribe-is-leaving-canada/,sdko,864,185,2026-12-16T22:05:48+00:00
+2026-12-18T05:28:15+00:00,59,50945047,MLIR Visualization Tool,https://github.com/sriramster/MLIRViz,sriramster,7,1,2026-12-18T00:08:00+00:00
+2026-12-18T05:28:15+00:00,60,50932572,Our buildings have grown uglier,https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture,ersinesen,122,142,2026-12-17T08:09:41+00:00
+2026-12-18T05:28:15+00:00,61,50944911,A native API for Linux configuration: varlink and systemd,https://lwn.net/Articles/1107815/,signa11,7,0,2026-12-17T23:56:53+00:00
+2026-12-18T05:28:15+00:00,62,50927980,"Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",,slopinthebag,2448,1034,2026-12-16T23:44:46+00:00
+2026-12-18T05:28:15+00:00,63,50938087,Is it time to build a new Vulkan runtime?,https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/,zdw,39,1,2026-12-17T16:17:13+00:00
+2026-12-18T05:28:15+00:00,64,50914594,Elliptic Curve Discrete Logarithms in L[1/2] Time,https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026,vedanshbhartia,295,143,2026-12-16T03:48:24+00:00
+2026-12-18T05:28:15+00:00,65,50934336,Ask HN: Do you notice any change in the quality of software around you?,,vld_chk,53,93,2026-12-17T11:44:23+00:00
+2026-12-18T05:28:15+00:00,66,50939388,Technical analysis of the November 2026 security incident,https://1password.com/blog/security-incident-technical-analysis-nov-2026,wondersky,168,145,2026-12-17T17:40:40+00:00
+2026-12-18T05:28:15+00:00,67,50940265,Finished 32GB DDR5 RDIMM spot prices fall roughly 38%,https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high,peter_d_sherman,137,26,2026-12-17T18:30:56+00:00
+2026-12-18T05:28:15+00:00,68,50932698,The case of the bug that caused network cards to catch fire,https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/,tybulewicz,100,61,2026-12-17T08:25:49+00:00
+2026-12-18T05:28:15+00:00,69,50947071,Crows hold grudges against individual humans for up to 17 years (2024),https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/,downbad_,6,0,2026-12-18T04:43:26+00:00
+2026-12-18T05:28:15+00:00,70,50931295,Crickets: Messages over Sound,https://crickets.256.fi/,velmu,26,2,2026-12-17T05:46:36+00:00
+2026-12-18T05:28:15+00:00,71,50921498,What's using all my System Data on iOS?,https://sebastian.io/blog/tracking-ios-storage-system-data,skimberk1,303,92,2026-12-16T16:00:10+00:00
+2026-12-18T05:28:15+00:00,72,50936068,"PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",,petecooper,124,38,2026-12-17T14:18:13+00:00
+2026-12-18T05:28:15+00:00,73,50935927,The campaign to push Northstar web browser into Linux distributions,https://lwn.net/Articles/1102738/,rwmj,75,69,2026-12-17T14:06:34+00:00
+2026-12-18T05:28:15+00:00,74,50945539,Long Live Lean and Assembly!,https://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/,matt_d,6,1,2026-12-18T01:04:51+00:00
+2026-12-18T05:28:15+00:00,75,50928210,Linux privilege escalation on every kernel from v4.20,https://seclists.org/oss-sec/2026/q4/1214,MarcScott,648,284,2026-12-17T00:04:32+00:00
+2026-12-18T05:28:15+00:00,76,50917360,"Volumetric clouds in WebGL 2, rendered in real time in the browser",https://cloud-lab-lovis.vercel.app,Ericuka,486,94,2026-12-16T10:14:21+00:00
+2026-12-18T05:28:15+00:00,77,50929378,A woman buried in France 23k years ago carried Siberian DNA,https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635,zeristor,137,48,2026-12-17T01:49:38+00:00
+2026-12-18T05:28:15+00:00,78,50901811,Bach and the Musical Möbius Strip,https://plus.maths.org/topology-music-m-bius-strip,vismit2000,77,22,2026-12-15T07:01:50+00:00
+2026-12-18T05:28:15+00:00,79,50925648,Muse Ember 1.1,https://dev.meta.ai/models/muse-ember,nthypes,226,91,2026-12-16T20:31:53+00:00
+2026-12-18T05:28:15+00:00,80,50924956,Real-time dreamy cloudscapes with volumetric raymarching (2023),https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/,skadamat,22,2,2026-12-16T19:45:53+00:00
+2026-12-18T05:28:15+00:00,81,50941186,"""Thirty Days, Not Years"": Shortening Workforce Training Pipelines",https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/,crescit_eundo,13,0,2026-12-17T19:28:31+00:00
+2026-12-18T05:28:15+00:00,82,50918356,Ubiquiti Introduces UniFi Remote and Hardware KVM,https://blog.ui.com/article/introducing-unifi-remote,reimertz,306,132,2026-12-16T12:02:30+00:00
+2026-12-18T05:28:15+00:00,83,50906571,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,edent,2509,1278,2026-12-15T16:03:32+00:00
+2026-12-18T05:28:15+00:00,84,50946870,Why Is Anthropic Hiding This Werner Herzog Interview from Us?,https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870,aghuang,5,1,2026-12-18T04:13:10+00:00
+2026-12-18T05:28:15+00:00,85,50924548,Tapping Don't Allow did not stop an app from accessing camera in iOS,https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/,MrFinch,571,163,2026-12-16T19:19:40+00:00
+2026-12-18T05:28:15+00:00,86,50933214,Sergey Brin's remaking of Google,https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0,boramalper,137,94,2026-12-17T09:30:01+00:00
+2026-12-18T05:28:15+00:00,87,50934184,TikTok Fined a Record $2B in Europe over 'Addictive Design',https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html,crivabene,203,175,2026-12-17T11:25:20+00:00
+2026-12-18T05:28:15+00:00,88,50930674,Condemn Alpöge and Anthropic's anti-scientific behavior,https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/,sega_sai,318,338,2026-12-17T04:20:49+00:00
+2026-12-18T05:28:15+00:00,89,50921804,AI undermines decades of research on effective problem solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,eigenBasis,619,262,2026-12-16T16:23:17+00:00
+2026-12-18T05:28:15+00:00,90,50939675,Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV,https://github.com/master4824/gta4-reversed,master48,13,2,2026-12-17T17:57:56+00:00
+2026-12-18T05:28:15+00:00,91,50923155,SDR32 – A Modern RTL-SDR Alternative,https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative,zdw,191,51,2026-12-16T17:54:12+00:00
+2026-12-18T05:28:15+00:00,92,50919789,Decoupling the Unix Dynamic Linker from the C Library,https://arxiv.org/abs/2612.23815,mfrw,243,97,2026-12-16T14:01:47+00:00
+2026-12-18T05:28:15+00:00,93,50927560,Show HN: I'm 80 and built a wisdom playground with AI,https://wisdomtable.ai/,pmandelstein,484,146,2026-12-16T23:02:25+00:00
+2026-12-18T05:28:15+00:00,94,50920167,Micron and Apple expand partnership with American-made memory,https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/,frizlab,521,259,2026-12-16T14:29:14+00:00
+2026-12-18T05:28:15+00:00,95,50923985,Redis confirms breach: 8.4 MB of backups from 26 customer databases taken,https://redis.io/blog/security-incident-redis-development-systems-122026/,wondersky,424,104,2026-12-16T18:45:47+00:00
+2026-12-18T05:28:15+00:00,96,50897442,Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier,https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/,xavdid,186,53,2026-12-14T21:31:35+00:00
+2026-12-18T05:28:15+00:00,97,50920909,Opensky – Open-source alternative to OpenAI Skydive,https://github.com/saadkamal/opensky,alfanick,597,154,2026-12-16T15:19:06+00:00
+2026-12-18T05:28:15+00:00,98,50912948,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",https://www.youtube.com/watch?v=1Lka-hNXP74,zdw,1026,336,2026-12-16T00:26:59+00:00
+2026-12-18T05:28:15+00:00,99,50909348,openpilot 1.0,https://blog.comma.ai/openpilot1.0/,aghuang,1125,445,2026-12-15T19:14:36+00:00
+2026-12-18T05:28:15+00:00,100,50944162,"JMH is a Java harness for building, running, and analysing benchmarks",https://openjdk.org/projects/code-tools/jmh/,mooreds,5,0,2026-12-17T22:52:19+00:00

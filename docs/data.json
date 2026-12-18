@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:08:50+00:00",
+ "generated_at": "2026-12-18T05:28:24+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -350,14 +350,21 @@
    "distinct_stories": 199,
    "avg_score": 315.1,
    "avg_comments": 127.6
+  },
+  {
+   "day": "2026-12-18",
+   "snapshots": 1,
+   "distinct_stories": 99,
+   "avg_score": 362.7,
+   "avg_comments": 145.9
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 408,
-   "avg_peak_score": 152.1,
-   "total_comments": 25697
+   "stories": 412,
+   "avg_peak_score": 151.1,
+   "total_comments": 25755
   },
   {
    "domain": "twitter.com",
@@ -374,8 +381,8 @@
   {
    "domain": "nytimes.com",
    "stories": 55,
-   "avg_peak_score": 166.8,
-   "total_comments": 4572
+   "avg_peak_score": 167.1,
+   "total_comments": 4577
   },
   {
    "domain": "theguardian.com",
@@ -385,9 +392,9 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 49,
-   "avg_peak_score": 94.6,
-   "total_comments": 1618
+   "stories": 51,
+   "avg_peak_score": 91.7,
+   "total_comments": 1626
   },
   {
    "domain": "arstechnica.com",
@@ -398,8 +405,8 @@
   {
    "domain": "youtube.com",
    "stories": 40,
-   "avg_peak_score": 102.3,
-   "total_comments": 2358
+   "avg_peak_score": 102.5,
+   "total_comments": 2360
   },
   {
    "domain": "wsj.com",
@@ -428,8 +435,8 @@
   {
    "domain": "ft.com",
    "stories": 26,
-   "avg_peak_score": 96.7,
-   "total_comments": 2018
+   "avg_peak_score": 97.8,
+   "total_comments": 2055
   },
   {
    "domain": "wired.com",
@@ -440,60 +447,60 @@
   {
    "domain": "anthropic.com",
    "stories": 24,
-   "avg_peak_score": 224.8,
-   "total_comments": 4287
+   "avg_peak_score": 231.3,
+   "total_comments": 4377
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 185,
-   "avg_peak_score": 130.5
+   "stories": 190,
+   "avg_peak_score": 129.6
   },
   {
    "posted_hour_utc": 1,
-   "stories": 159,
-   "avg_peak_score": 131.4
+   "stories": 160,
+   "avg_peak_score": 130.6
   },
   {
    "posted_hour_utc": 2,
-   "stories": 139,
-   "avg_peak_score": 129.4
+   "stories": 141,
+   "avg_peak_score": 127.9
   },
   {
    "posted_hour_utc": 3,
-   "stories": 156,
-   "avg_peak_score": 124.3
+   "stories": 158,
+   "avg_peak_score": 122.8
   },
   {
    "posted_hour_utc": 4,
-   "stories": 138,
-   "avg_peak_score": 118.6
+   "stories": 142,
+   "avg_peak_score": 117.7
   },
   {
    "posted_hour_utc": 5,
    "stories": 130,
-   "avg_peak_score": 112.4
+   "avg_peak_score": 113.7
   },
   {
    "posted_hour_utc": 6,
-   "stories": 81,
-   "avg_peak_score": 154.2
+   "stories": 82,
+   "avg_peak_score": 154.4
   },
   {
    "posted_hour_utc": 7,
    "stories": 86,
-   "avg_peak_score": 166.2
+   "avg_peak_score": 166.6
   },
   {
    "posted_hour_utc": 8,
    "stories": 105,
-   "avg_peak_score": 159.5
+   "avg_peak_score": 159.7
   },
   {
    "posted_hour_utc": 9,
    "stories": 114,
-   "avg_peak_score": 144.6
+   "avg_peak_score": 145.5
   },
   {
    "posted_hour_utc": 10,
@@ -503,67 +510,67 @@
   {
    "posted_hour_utc": 11,
    "stories": 144,
-   "avg_peak_score": 204.2
+   "avg_peak_score": 204.4
   },
   {
    "posted_hour_utc": 12,
    "stories": 173,
-   "avg_peak_score": 261.8
+   "avg_peak_score": 262.8
   },
   {
    "posted_hour_utc": 13,
    "stories": 225,
-   "avg_peak_score": 171.3
+   "avg_peak_score": 171.7
   },
   {
    "posted_hour_utc": 14,
    "stories": 332,
-   "avg_peak_score": 177.6
+   "avg_peak_score": 179.5
   },
   {
    "posted_hour_utc": 15,
    "stories": 376,
-   "avg_peak_score": 164.3
+   "avg_peak_score": 164.9
   },
   {
    "posted_hour_utc": 16,
    "stories": 329,
-   "avg_peak_score": 167.5
+   "avg_peak_score": 167.8
   },
   {
    "posted_hour_utc": 17,
    "stories": 357,
-   "avg_peak_score": 191.1
+   "avg_peak_score": 192.4
   },
   {
    "posted_hour_utc": 18,
    "stories": 351,
-   "avg_peak_score": 193.9
+   "avg_peak_score": 198.5
   },
   {
    "posted_hour_utc": 19,
    "stories": 335,
-   "avg_peak_score": 164.4
+   "avg_peak_score": 165.0
   },
   {
    "posted_hour_utc": 20,
    "stories": 321,
-   "avg_peak_score": 125.2
+   "avg_peak_score": 126.5
   },
   {
    "posted_hour_utc": 21,
-   "stories": 308,
-   "avg_peak_score": 165.5
+   "stories": 309,
+   "avg_peak_score": 165.6
   },
   {
    "posted_hour_utc": 22,
-   "stories": 254,
-   "avg_peak_score": 124.4
+   "stories": 260,
+   "avg_peak_score": 122.9
   },
   {
    "posted_hour_utc": 23,
-   "stories": 215,
-   "avg_peak_score": 157.9
+   "stories": 216,
+   "avg_peak_score": 157.7
   }
  ],
  "mart_front_page_now": [
@@ -572,300 +579,300 @@
    "story_id": 50940325,
    "title": "Mistral 5 Nano and Flash",
    "domain": "mistral.ai",
-   "score": 642,
-   "comments": 189,
+   "score": 1142,
+   "comments": 314,
    "author": "terramex",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 2,
-   "story_id": 50942394,
-   "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-   "domain": "nvd.nist.gov",
-   "score": 123,
-   "comments": 24,
-   "author": "mahmoudimus",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 3,
    "story_id": 50936183,
    "title": "Bill C-22's passage is a generational mistake",
    "domain": "openmedia.org",
-   "score": 1094,
-   "comments": 295,
+   "score": 1385,
+   "comments": 387,
    "author": "laurex",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 3,
+   "story_id": 50947153,
+   "title": "The Hacker News community in your city",
+   "domain": "meet.hn",
+   "score": 14,
+   "comments": 1,
+   "author": "so-cal-schemer",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 4,
-   "story_id": 50928360,
-   "title": "Google Search now forcing login after 30 results",
-   "domain": "seroundtable.com",
-   "score": 208,
-   "comments": 129,
-   "author": "ihuman",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "story_id": 50931799,
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "domain": "support.google.com",
+   "score": 173,
+   "comments": 81,
+   "author": "nreece",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 5,
-   "story_id": 50936753,
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "domain": "opencode.ai",
-   "score": 720,
-   "comments": 405,
-   "author": "wondersky",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "story_id": 50942394,
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "domain": "nvd.nist.gov",
+   "score": 320,
+   "comments": 96,
+   "author": "mahmoudimus",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 6,
-   "story_id": 50943084,
-   "title": "AI companies said the quiet part out loud",
-   "domain": "coryalthoff.com",
-   "score": 41,
-   "comments": 33,
-   "author": "coryalthoff",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "story_id": 50936753,
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "domain": "opencode.ai",
+   "score": 872,
+   "comments": 504,
+   "author": "wondersky",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 7,
-   "story_id": 50938868,
-   "title": "Claude Conjectures",
-   "domain": "anthropic.com",
-   "score": 389,
-   "comments": 227,
-   "author": "acossta",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 9,
-   "story_id": 50939439,
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "domain": "terra.security",
-   "score": 199,
-   "comments": 104,
-   "author": "mkmk",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 10,
-   "story_id": 50927911,
-   "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-   "domain": "mpic.de",
-   "score": 66,
-   "comments": 71,
-   "author": "develatio",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 11,
-   "story_id": 50940786,
-   "title": "Mojo v1.3.0",
-   "domain": "mojolang.org",
-   "score": 66,
-   "comments": 23,
-   "author": "melodyogonna",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 12,
    "story_id": 50924121,
    "title": "Internet Friends",
    "domain": "xkcd.com",
-   "score": 1298,
-   "comments": 273,
+   "score": 2324,
+   "comments": 460,
    "author": "bergie",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
-   "rank": 13,
-   "story_id": 50935913,
-   "title": "BX3D Engine for NES",
-   "domain": "bxfoundry.com",
-   "score": 57,
+   "rank": 8,
+   "story_id": 50945279,
+   "title": "Mathocalypse Tracker",
+   "domain": "defensesindepth.bio",
+   "score": 105,
+   "comments": 84,
+   "author": "frozenseven",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 9,
+   "story_id": 50946331,
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "domain": "arxiv.org",
+   "score": 33,
    "comments": 7,
-   "author": "npongratz",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "author": "matt_d",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
-   "rank": 14,
-   "story_id": 50936177,
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "domain": "news.ycombinator.com",
-   "score": 563,
-   "comments": 218,
-   "author": "natezwe",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "rank": 10,
+   "story_id": 50939439,
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "domain": "terra.security",
+   "score": 394,
+   "comments": 190,
+   "author": "mkmk",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
-   "rank": 15,
-   "story_id": 50933214,
-   "title": "Sergey Brin's remaking of Google",
-   "domain": "ft.com",
-   "score": 106,
-   "comments": 57,
-   "author": "boramalper",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 16,
-   "story_id": 50938897,
-   "title": "Go 1.28 Release Candidate is released",
-   "domain": "go.dev",
-   "score": 134,
-   "comments": 58,
-   "author": "typical182",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 17,
-   "story_id": 50930817,
-   "title": "Unshredding the Epstein Files",
-   "domain": "thijs.net",
-   "score": 250,
-   "comments": 66,
-   "author": "dvrp",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 18,
-   "story_id": 50926093,
-   "title": "Evolving a Coding Font for Astigmatism",
-   "domain": "healeycodes.com",
-   "score": 136,
-   "comments": 44,
-   "author": "evakhoury",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 19,
-   "story_id": 50934614,
-   "title": "UK House of Lords to be replaced with elected Senate",
-   "domain": "bbc.co.uk",
-   "score": 149,
-   "comments": 144,
-   "author": "hcaz",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 20,
-   "story_id": 50936130,
-   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
-   "domain": "github.com",
-   "score": 205,
-   "comments": 77,
-   "author": "petecooper",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 21,
-   "story_id": 50936289,
-   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-   "domain": "openii.gs",
-   "score": 28,
-   "comments": 5,
-   "author": "justanother",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 22,
-   "story_id": 50941287,
-   "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
-   "domain": "whiteboard.build",
-   "score": 13,
-   "comments": 2,
-   "author": "sidharthkmenon",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 23,
-   "story_id": 50937027,
-   "title": "USB Lidar",
-   "domain": "github.com",
-   "score": 159,
-   "comments": 47,
-   "author": "kristianpaul",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 24,
-   "story_id": 50926759,
-   "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-   "domain": "hexagonmath.org",
-   "score": 55,
-   "comments": 14,
-   "author": "tptacek",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 25,
+   "rank": 11,
    "story_id": 50942178,
    "title": "Magnolia, a free post-quantum CA operated in Europe",
    "domain": "blog.magnolia-ca.eu",
-   "score": 37,
-   "comments": 3,
+   "score": 224,
+   "comments": 33,
    "author": "toomuchtodo",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
-   "rank": 26,
-   "story_id": 50933107,
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "rank": 12,
+   "story_id": 50938868,
+   "title": "Claude Conjectures",
+   "domain": "anthropic.com",
+   "score": 544,
+   "comments": 317,
+   "author": "acossta",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 13,
+   "story_id": 50930817,
+   "title": "Unshredding the Epstein Files",
+   "domain": "thijs.net",
+   "score": 536,
+   "comments": 207,
+   "author": "dvrp",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 14,
+   "story_id": 50945268,
+   "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+   "domain": "pi.website",
+   "score": 78,
+   "comments": 19,
+   "author": "juxtaposicion",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 15,
+   "story_id": 50934614,
+   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+   "domain": "bbc.co.uk",
+   "score": 318,
+   "comments": 336,
+   "author": "hcaz",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 16,
+   "story_id": 50935913,
+   "title": "BX3D Engine for NES",
+   "domain": "bxfoundry.com",
+   "score": 156,
+   "comments": 22,
+   "author": "npongratz",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 17,
+   "story_id": 50928360,
+   "title": "Google Search now forcing login after 30 results",
+   "domain": "seroundtable.com",
+   "score": 433,
+   "comments": 239,
+   "author": "ihuman",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 18,
+   "story_id": 50946046,
+   "title": "GCC, Clang and Rust string sorting is quadratically slow",
+   "domain": "github.com",
+   "score": 20,
+   "comments": 7,
+   "author": "madars",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 19,
+   "story_id": 50936177,
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
    "domain": "news.ycombinator.com",
-   "score": 658,
-   "comments": 309,
-   "author": "busssard",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "score": 666,
+   "comments": 259,
+   "author": "natezwe",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
-   "rank": 27,
-   "story_id": 50890124,
-   "title": "Pixel art for an incompetent artist",
-   "domain": "jonashietala.se",
-   "score": 177,
-   "comments": 106,
-   "author": "lawn",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 28,
-   "story_id": 50932152,
-   "title": "Bumbition \u2013 An alternative route to success in life",
-   "domain": "noahpinion.blog",
-   "score": 93,
-   "comments": 59,
-   "author": "ls65536",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 29,
-   "story_id": 50931374,
-   "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
-   "domain": "standingpad.org",
-   "score": 338,
-   "comments": 249,
-   "author": "standingpad",
-   "snapshot_at": "2026-12-17T22:08:42"
-  },
-  {
-   "rank": 30,
+   "rank": 20,
    "story_id": 50925154,
    "title": "Own Your Phone",
    "domain": "ownyourphone.org",
-   "score": 1704,
-   "comments": 491,
+   "score": 1779,
+   "comments": 510,
    "author": "todsacerdoti",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 21,
+   "story_id": 50931374,
+   "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
+   "domain": "standingpad.org",
+   "score": 494,
+   "comments": 344,
+   "author": "standingpad",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 22,
+   "story_id": 50926093,
+   "title": "Evolving a Coding Font for Astigmatism",
+   "domain": "healeycodes.com",
+   "score": 208,
+   "comments": 57,
+   "author": "evakhoury",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 24,
+   "story_id": 50944081,
+   "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
+   "domain": "github.com",
+   "score": 64,
+   "comments": 17,
+   "author": "FedNazar",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 25,
+   "story_id": 50946994,
+   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "domain": "gr.inc",
+   "score": 6,
+   "comments": 2,
+   "author": "Philpax",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 26,
+   "story_id": 50940786,
+   "title": "Mojo v1.3.0",
+   "domain": "mojolang.org",
+   "score": 125,
+   "comments": 44,
+   "author": "melodyogonna",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 27,
+   "story_id": 50927911,
+   "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+   "domain": "mpic.de",
+   "score": 122,
+   "comments": 96,
+   "author": "develatio",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 28,
+   "story_id": 50941287,
+   "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+   "domain": "whiteboard.build",
+   "score": 46,
+   "comments": 18,
+   "author": "sidharthkmenon",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 29,
+   "story_id": 50936130,
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+   "domain": "github.com",
+   "score": 232,
+   "comments": 98,
+   "author": "petecooper",
+   "snapshot_at": "2026-12-18T05:28:15"
+  },
+  {
+   "rank": 30,
+   "story_id": 50938897,
+   "title": "Go 1.28 Release Candidate is released",
+   "domain": "go.dev",
+   "score": 186,
+   "comments": 72,
+   "author": "typical182",
+   "snapshot_at": "2026-12-18T05:28:15"
   },
   {
    "rank": 31,
-   "story_id": 50938459,
-   "title": "WebKit Features for Safari 27.3",
-   "domain": "webkit.org",
-   "score": 77,
-   "comments": 55,
-   "author": "ksec",
-   "snapshot_at": "2026-12-17T22:08:42"
+   "story_id": 50937027,
+   "title": "USB Lidar",
+   "domain": "github.com",
+   "score": 208,
+   "comments": 50,
+   "author": "kristianpaul",
+   "snapshot_at": "2026-12-18T05:28:15"
   }
  ],
  "quality": {
@@ -882,10 +889,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 15365,
-   "fct_stories": 5135
+   "stg_snapshots": 15464,
+   "fct_stories": 5158
   },
-  "newest_snapshot_at": "2026-12-17T22:08:42+00:00",
+  "newest_snapshot_at": "2026-12-18T05:28:15+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
