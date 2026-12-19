@@ -15859,3 +15859,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-19T06:55:38+00:00,98,50931374,Reflections on xkcd's “Internet Friends”,https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/,standingpad,569,394,2026-12-17T05:55:27+00:00
 2026-12-19T06:55:38+00:00,99,50954339,Formally Verified TypeScript,https://www.tla-ts.com/blog,bpierre,18,4,2026-12-18T17:16:57+00:00
 2026-12-19T06:55:38+00:00,100,50948678,Show HN: Fredrin.com – The Multiplayer Software Factory,https://www.fredrin.com,jaequery,46,35,2026-12-18T08:48:20+00:00
+2026-12-19T09:16:44+00:00,1,50955002,Anna's Archive Torrent Swarm Triage,https://project-elyx.github.io/ATor/,rendx,1120,307,2026-12-18T18:06:01+00:00
+2026-12-19T09:16:44+00:00,2,50957517,Muse Glimmer 1.5,https://dev.meta.ai/models/muse-glimmer,giancarlostoro,519,163,2026-12-18T21:24:54+00:00
+2026-12-19T09:16:44+00:00,3,50960211,Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook,https://weirdware.io/aurora/cyberpunk-performance.html,cwaffles,213,117,2026-12-19T01:31:44+00:00
+2026-12-19T09:16:44+00:00,4,50953587,Gemini Helium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/,_hmj,683,561,2026-12-18T16:33:12+00:00
+2026-12-19T09:16:44+00:00,5,50960937,Ask HN: How can one help improve open models?,,qwertyforce,216,66,2026-12-19T03:07:18+00:00
+2026-12-19T09:16:44+00:00,6,50957790,GTA VI Now Playable at 30 FPS on Linux,https://portwatch-vi.xyz/,notfried,384,362,2026-12-18T21:47:17+00:00
+2026-12-19T09:16:44+00:00,7,50957204,Redis confirms GitHub breach: Hijacked accounts hit signing key,https://knoxcall.com/blog/article/redis-github-breach-package-signing-key,MadrasThorn,265,101,2026-12-18T20:56:56+00:00
+2026-12-19T09:16:44+00:00,8,50961743,“Reject all” didn’t stop tracking on popular websites where the click worked,https://opendingo.com/research/2026-11-popular-websites,ravipatib,246,119,2026-12-19T05:17:10+00:00
+2026-12-19T09:16:44+00:00,9,50957123,New versions of CockroachDB are going to be closed source,https://www.cockroachlabs.com/blog/source-code-protection/,aghuang,346,207,2026-12-18T20:50:26+00:00
+2026-12-19T09:16:44+00:00,10,50924597,Making Firecracker Deterministic,https://trigger.dev/blog/deterministic-firecracker-vms,infiniteregrets,23,1,2026-12-16T19:22:23+00:00
+2026-12-19T09:16:44+00:00,11,50956530,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B),https://github.com/V3sr/chonk.cpp,V3sr,295,92,2026-12-18T19:57:18+00:00
+2026-12-19T09:16:44+00:00,12,50953345,Anthropic's Rattle Language,https://github.com/anthropics/rattle,guybedo,650,381,2026-12-18T16:15:01+00:00
+2026-12-19T09:16:44+00:00,13,50960304,Expanding our safeguards on AI research,https://www.anthropic.com/news/expanding-safeguards-ai-research,surprisetalk,507,525,2026-12-19T01:45:19+00:00
+2026-12-19T09:16:44+00:00,14,50961089,Gitlab.com now supports post-quantum SSH keys,https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/,kuahyeow,70,6,2026-12-19T03:32:27+00:00
+2026-12-19T09:16:44+00:00,15,50914222,1970s Houseplants,https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html,techteach00,69,21,2026-12-16T02:56:19+00:00
+2026-12-19T09:16:44+00:00,16,50958822,Three bugs in Anthropic's verified Rattle parser,https://modulovalue.com/blog/bugs-in-a-verified-parser/,modulovalue,459,112,2026-12-18T23:17:24+00:00
+2026-12-19T09:16:44+00:00,17,50956647,Bongo Cat,https://bongo.cat/,colejohnson66,278,46,2026-12-18T20:06:49+00:00
+2026-12-19T09:16:44+00:00,18,50924182,The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck,https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/,NaOH,26,21,2026-12-16T18:57:19+00:00
+2026-12-19T09:16:44+00:00,19,50954980,Swarmholler: Search Anna's Archive and other book and paper catalogs offline,https://github.com/emberian/swarmholler,rendx,289,21,2026-12-18T18:04:36+00:00
+2026-12-19T09:16:44+00:00,20,50962553,Show HN: ML News – Hacker News for machine learning related content,https://mlnews.fyi/,FailMore,5,0,2026-12-19T07:25:36+00:00
+2026-12-19T09:16:44+00:00,21,50953208,GPT‑Live‑1.2 with full-duplex video,https://openai.com/index/introducing-gpt-live-1-2/,ilkkao,438,199,2026-12-18T16:04:39+00:00
+2026-12-19T09:16:44+00:00,22,50919853,The Missing IBM Slides,https://mylesmarino.com/posts/ibm,tjwds,4,0,2026-12-16T14:06:04+00:00
+2026-12-19T09:16:44+00:00,23,50915620,Ultrasonic Investigations in Shopping Centres (2024),https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html,_Microft,66,15,2026-12-16T06:12:51+00:00
+2026-12-19T09:16:44+00:00,24,50962124,Discord: Enabling Project Phoenix,http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/,aadishv,14,11,2026-12-19T06:16:28+00:00
+2026-12-19T09:16:44+00:00,25,50952346,Run Gemma 4 faster on desktop with new LiteRT accelerators,https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/,xnx,207,41,2026-12-18T14:57:47+00:00
+2026-12-19T09:16:44+00:00,26,50958326,Next-token prediction in 0.76 milliseconds on a single CPU core,https://arxiv.org/abs/2612.28930,Betelbuddy,83,7,2026-12-18T22:32:29+00:00
+2026-12-19T09:16:44+00:00,27,50913514,Paper Simulation for Robotics,https://github.com/leanmcp/papersolver,dheerajmp,20,4,2026-12-16T01:26:33+00:00
+2026-12-19T09:16:44+00:00,28,50951802,The Future of Libjpeg-Turbo,https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959,Y-bar,289,127,2026-12-18T14:18:32+00:00
+2026-12-19T09:16:44+00:00,29,50910889,Computing an inverse modulo a power of two,https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/,g0xA52A2A,53,14,2026-12-15T21:20:18+00:00
+2026-12-19T09:16:44+00:00,30,50953837,Academic Conferences Are Overloaded. Peer Review Is Broken,https://rohan.padhye.org/posts/peer-review-is-broken.html,jruohonen,134,101,2026-12-18T16:48:29+00:00
+2026-12-19T09:16:44+00:00,31,50960160,Muse Video 2,https://dev.meta.ai/models/muse-video,handfuloflight,105,77,2026-12-19T01:23:13+00:00
+2026-12-19T09:16:44+00:00,32,50957839,Immich v4.0,https://immich.app/blog/v4.0.0-release,crtasm,293,118,2026-12-18T21:51:46+00:00
+2026-12-19T09:16:44+00:00,33,50921806,DAWG – Generating transformer layers from scratch (interactive paper),https://galatheus-labs.github.io/dawg/paper/tutorial.html,eismcc,42,6,2026-12-16T16:23:24+00:00
+2026-12-19T09:16:44+00:00,34,50955223,British tax agency was hacked and never told 8.5M people their data was stolen,https://therecord.media/british-tax-agency-hacked-and-never-told-victims,dp-hackernews,459,82,2026-12-18T18:20:59+00:00
+2026-12-19T09:16:44+00:00,35,50919657,Solution for Noita's eye messages puzzle,https://github.com/Amon0x/noita-eyes,danso,52,8,2026-12-16T13:52:53+00:00
+2026-12-19T09:16:44+00:00,36,50925154,Own Your Phone,https://www.ownyourphone.org/,todsacerdoti,1973,545,2026-12-16T19:58:25+00:00
+2026-12-19T09:16:44+00:00,37,50951237,Long Live Anna's Archive,https://murugappan.com/long-live-annas-archive/,illo,1211,320,2026-12-18T13:33:32+00:00
+2026-12-19T09:16:44+00:00,38,50950472,Ask HN: Should HN have its own /meet page?,,sirobg,347,144,2026-12-18T12:25:18+00:00
+2026-12-19T09:16:44+00:00,39,50946561,My first hardware project in Shenzhen,https://livingmechanisms.com/blog/piaf-in-shenzhen/,meixg,348,139,2026-12-18T03:26:32+00:00
+2026-12-19T09:16:44+00:00,40,50958793,LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels,https://arxiv.org/abs/2612.14168,matt_d,27,3,2026-12-18T23:14:46+00:00
+2026-12-19T09:16:44+00:00,41,50957129,PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver,https://subjective.work/blog/piskuit/en.html,hyproxia,54,9,2026-12-18T20:51:03+00:00
+2026-12-19T09:16:44+00:00,42,50903730,I Love APL and Tacit Programming [video],https://www.youtube.com/watch?v=qE5JRyqj7Ck,surprisetalk,54,20,2026-12-15T12:00:26+00:00
+2026-12-19T09:16:44+00:00,43,50940325,Mistral 5 Nano and Flash,https://mistral.ai/news/mistral-5/,terramex,1654,392,2026-12-17T18:33:57+00:00
+2026-12-19T09:16:44+00:00,44,50924121,Internet Friends,https://xkcd.com/3338/,bergie,3270,683,2026-12-16T18:53:47+00:00
+2026-12-19T09:16:44+00:00,45,50942995,Trees Before Trees: A Natural History of Billions of Years of Plant Evolution,https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/,NaOH,92,16,2026-12-17T21:25:56+00:00
+2026-12-19T09:16:44+00:00,46,50947153,The Hacker News community in your city,https://meet.hn,so-cal-schemer,840,287,2026-12-18T04:55:30+00:00
+2026-12-19T09:16:44+00:00,48,50936183,Bill C-22's passage is a generational mistake,https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake,laurex,1628,469,2026-12-17T14:24:52+00:00
+2026-12-19T09:16:44+00:00,49,50953555,Ask HN: Intentional Typos on HN?,,dw1014,81,165,2026-12-18T16:31:04+00:00
+2026-12-19T09:16:44+00:00,50,50954298,An attack with explosive drones in Colombia on Tuesday left more than 50 injured,https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/,ortusdux,84,124,2026-12-18T17:14:45+00:00
+2026-12-19T09:16:44+00:00,51,50947421,"NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",https://github.com/jonathanmuller/NoModem,goodburb,683,180,2026-12-18T05:40:48+00:00
+2026-12-19T09:16:44+00:00,52,50950000,IP address retention by ISPs approved in Germany,https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328,ratio53,469,366,2026-12-18T11:30:32+00:00
+2026-12-19T09:16:44+00:00,53,50954030,Ask HN: What is the point of LICENCE in the AI age?,,p-o,173,237,2026-12-18T16:59:32+00:00
+2026-12-19T09:16:44+00:00,54,50951711,Contabo got pwned. How bad is it? They'd like to know too,https://chalmovsky.com/posts/contabo,chalmovsky,314,81,2026-12-18T14:10:45+00:00
+2026-12-19T09:16:44+00:00,55,50962090,"The internet didn't get worse, you just got old",https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/,Brajeshwar,40,27,2026-12-19T06:11:26+00:00
+2026-12-19T09:16:44+00:00,56,50948647,"Lies, damned lies, and AI benchmarks",https://hamel.dev/blog/posts/benchmarks/,matt_d,526,186,2026-12-18T08:44:07+00:00
+2026-12-19T09:16:44+00:00,57,50951473,Using Apple's foundation models in Wolfram Language sessions,https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659,antononcube,88,24,2026-12-18T13:52:56+00:00
+2026-12-19T09:16:44+00:00,58,50957731,AIs Shouldn't Be Landlords,https://sydneywingender.com/posts/ais-shouldn-t-be-landlords/,swingender,23,9,2026-12-18T21:42:04+00:00
+2026-12-19T09:16:44+00:00,59,50931992,"Once a year, millions of marine worms rise from American Samoa's reefs",https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4,1659447091,43,8,2026-12-17T07:04:24+00:00
+2026-12-19T09:16:44+00:00,60,50924202,The end of Anna's Archive,https://annas-archive.gl/,jarboot,3986,1095,2026-12-16T18:58:40+00:00
+2026-12-19T09:16:44+00:00,61,50944080,Pangram Bounty Claimed,https://www.pangram.com/blog/false-positive-bounty-update-2026,Philpax,315,253,2026-12-17T22:46:08+00:00
+2026-12-19T09:16:44+00:00,62,50946331,Formally Verifying Signal's Security at the Machine-Code Level,https://arxiv.org/abs/2612.26424,matt_d,203,64,2026-12-18T02:53:49+00:00
+2026-12-19T09:16:44+00:00,63,50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,https://www.gr.inc/releases/relic,Philpax,144,62,2026-12-18T04:32:10+00:00
+2026-12-19T09:16:44+00:00,64,50955630,"M 7.1 – East of Hokkaido, Japan",https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive,mikhael,159,33,2026-12-18T18:48:12+00:00
+2026-12-19T09:16:44+00:00,65,50958385,Linux Mint: apt filter to prevent installing GNOME by accident,https://github.com/linuxmint/mintsystem/pull/154,nxobject,21,1,2026-12-18T22:35:47+00:00
+2026-12-19T09:16:44+00:00,66,50961284,"PBS station learned ""important lessons"" after losing access to 50TB of data",https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/,CharlesW,20,3,2026-12-19T04:08:59+00:00
+2026-12-19T09:16:44+00:00,67,50936753,Goodbye Electron: Native desktop and web on Rune,https://opencode.ai/changelog/v2.6.0,wondersky,1027,614,2026-12-17T15:01:06+00:00
+2026-12-19T09:16:44+00:00,68,50930817,Unshredding the Epstein Files,https://thijs.net/posts/epstein-files-unshredded,dvrp,930,365,2026-12-17T04:44:07+00:00
+2026-12-19T09:16:44+00:00,69,50920672,Faster Monte Carlo with Rust's Algebraic Floats,https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/,manucorporat,24,4,2026-12-16T15:02:11+00:00
+2026-12-19T09:16:44+00:00,70,50936608,Surprise find of pristine galaxy promises insights into first star formation,https://www.mpia.de/news/science/2026-12-pristine-galaxy,preethamrangu,49,4,2026-12-17T14:52:32+00:00
+2026-12-19T09:16:44+00:00,71,50935913,BX3D Engine for NES,https://www.bxfoundry.com/bx3d/,npongratz,230,43,2026-12-17T14:05:39+00:00
+2026-12-19T09:16:44+00:00,72,50928360,Google Search now forcing login after 30 results,https://www.seroundtable.com/google-search-login-30-results-42783.html,ihuman,571,305,2026-12-17T00:17:40+00:00
+2026-12-19T09:16:44+00:00,73,50936130,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection,https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp,petecooper,256,115,2026-12-17T14:22:02+00:00
+2026-12-19T09:16:44+00:00,74,50931799,"Gmail ""Send as"" for third-party accounts is staying",https://support.google.com/mail/answer/17101213?hl=en,nreece,503,199,2026-12-17T06:42:36+00:00
+2026-12-19T09:16:44+00:00,75,50945268,Π1: Expanding the Horizon of Physical Autonomy,https://www.pi.website/blog/pi1,juxtaposicion,160,74,2026-12-18T00:32:18+00:00
+2026-12-19T09:16:44+00:00,76,50937027,USB Lidar,https://github.com/RemiFM/USB-LiDAR-VL53L9,kristianpaul,237,57,2026-12-17T15:17:25+00:00
+2026-12-19T09:16:44+00:00,77,50942394,Keycloak authentication bypass/account takeover vulnerability,https://nvd.nist.gov/vuln/detail/cve-2026-127227,mahmoudimus,471,149,2026-12-17T20:44:55+00:00
+2026-12-19T09:16:44+00:00,78,50940786,Mojo v1.3.0,https://mojolang.org/releases/v1.3.0/,melodyogonna,162,67,2026-12-17T19:02:31+00:00
+2026-12-19T09:16:44+00:00,79,50955160,Major US retailers pull AI chatbot toys after troubling consumer tests,https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc,us-merul,114,62,2026-12-18T18:16:57+00:00
+2026-12-19T09:16:44+00:00,80,50938897,Go 1.28 Release Candidate is released,https://go.dev/doc/go1.28,typical182,223,93,2026-12-17T17:08:18+00:00
+2026-12-19T09:16:44+00:00,81,50946046,"GCC, Clang and Rust string sorting is quadratically slow",https://github.com/tczajka/slow-sort,madars,115,62,2026-12-18T02:14:33+00:00
+2026-12-19T09:16:44+00:00,82,50947359,Open-source ~30 MB Go alternative to OpenAI Skydive,https://github.com/web-casa/divemakeup,bigwhite,289,122,2026-12-18T05:30:04+00:00
+2026-12-19T09:16:44+00:00,83,50961357,Anthropic Expands Blocks on LLM Research,https://twitter.com/Sam_McCandlish/status/2134118897267728668,nullbio,19,3,2026-12-19T04:20:40+00:00
+2026-12-19T09:16:44+00:00,84,50942178,"Magnolia, a free post-quantum CA operated in Europe",https://blog.magnolia-ca.eu/hello/,toomuchtodo,539,76,2026-12-17T20:30:57+00:00
+2026-12-19T09:16:44+00:00,85,50959040,GitHub – marcoarment/flame: Forecast's modifications to the LAME MP3 encoder,https://github.com/marcoarment/flame,tambourine_man,11,0,2026-12-18T23:35:37+00:00
+2026-12-19T09:16:44+00:00,86,50958165,Digital Watercolors Postcards,https://postcards.olup.me/windward-point,olup,11,0,2026-12-18T22:19:41+00:00
+2026-12-19T09:16:44+00:00,87,50927911,Superconductivity in high-pressure hydrides confirmed near the ice point,https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides,develatio,151,108,2026-12-16T23:36:45+00:00
+2026-12-19T09:16:44+00:00,88,50945279,Mathocalypse Tracker,https://defensesindepth.bio/mathocalypse-tracker/,frozenseven,204,159,2026-12-18T00:33:39+00:00
+2026-12-19T09:16:44+00:00,89,50955200,How we moved 80% of our AI workload to a 4B model,https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices,ArnavAgrawal03,19,1,2026-12-18T18:19:38+00:00
+2026-12-19T09:16:44+00:00,90,50939439,"1Password autofill leaked name, email and partial card numbers",https://www.terra.security/blog/1leak-1password-autofill-leak,mkmk,571,284,2026-12-17T17:43:42+00:00
+2026-12-19T09:16:44+00:00,91,50914594,Elliptic Curve Discrete Logarithms in L[1/2] Time,https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026,vedanshbhartia,304,144,2026-12-16T03:48:24+00:00
+2026-12-19T09:16:44+00:00,92,50957554,Luigi Mangione sentenced to 35 years in prison,https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/,aghuang,258,555,2026-12-18T21:27:37+00:00
+2026-12-19T09:16:44+00:00,93,50939388,Technical analysis of the November 2026 security incident,https://1password.com/blog/security-incident-technical-analysis-nov-2026,wondersky,180,151,2026-12-17T17:40:40+00:00
+2026-12-19T09:16:44+00:00,94,50948271,What Should Students of Machine Learning Still Learn?,https://arxiv.org/abs/2612.28743,50kIters,60,61,2026-12-18T07:55:04+00:00
+2026-12-19T09:16:44+00:00,95,50943225,macOS securityd hands the System keychain master key to any process,https://seriot.ch/security/macos_securityd_system.html,capncleaver,114,24,2026-12-17T21:44:11+00:00
+2026-12-19T09:16:44+00:00,96,50957183,Apple convinces US judge to cut $110.7M patent verdict to $2,https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/,minimaxir,51,11,2026-12-18T20:54:51+00:00
+2026-12-19T09:16:44+00:00,97,50954154,How We Built Intelligent UI in ChatGPT,https://openai.com/index/how-we-built-intelligent-ui/,elk9410,19,1,2026-12-18T17:06:17+00:00
+2026-12-19T09:16:44+00:00,98,50931374,Reflections on xkcd's “Internet Friends”,https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/,standingpad,570,395,2026-12-17T05:55:27+00:00
+2026-12-19T09:16:44+00:00,99,50948678,Show HN: Fredrin.com – The Multiplayer Software Factory,https://www.fredrin.com,jaequery,48,35,2026-12-18T08:48:20+00:00
+2026-12-19T09:16:44+00:00,100,50954339,Formally Verified TypeScript,https://www.tla-ts.com/blog,bpierre,20,4,2026-12-18T17:16:57+00:00
