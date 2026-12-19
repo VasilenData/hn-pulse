@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:32:13+00:00",
+ "generated_at": "2026-12-19T06:55:44+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -360,30 +360,30 @@
   },
   {
    "day": "2026-12-19",
-   "snapshots": 1,
-   "distinct_stories": 99,
-   "avg_score": 345.8,
-   "avg_comments": 136.3
+   "snapshots": 2,
+   "distinct_stories": 124,
+   "avg_score": 348.2,
+   "avg_comments": 135.6
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 420,
-   "avg_peak_score": 153.6,
-   "total_comments": 26689
+   "stories": 423,
+   "avg_peak_score": 153.5,
+   "total_comments": 26758
   },
   {
    "domain": "twitter.com",
-   "stories": 114,
-   "avg_peak_score": 175.9,
-   "total_comments": 13255
+   "stories": 116,
+   "avg_peak_score": 173.1,
+   "total_comments": 13259
   },
   {
    "domain": "reuters.com",
    "stories": 58,
-   "avg_peak_score": 118.1,
-   "total_comments": 6254
+   "avg_peak_score": 119.2,
+   "total_comments": 6457
   },
   {
    "domain": "nytimes.com",
@@ -400,19 +400,19 @@
   {
    "domain": "arxiv.org",
    "stories": 54,
-   "avg_peak_score": 91.5,
-   "total_comments": 1733
+   "avg_peak_score": 93.0,
+   "total_comments": 1741
   },
   {
    "domain": "youtube.com",
    "stories": 43,
-   "avg_peak_score": 96.8,
-   "total_comments": 2372
+   "avg_peak_score": 97.2,
+   "total_comments": 2384
   },
   {
    "domain": "arstechnica.com",
-   "stories": 41,
-   "avg_peak_score": 104.1,
+   "stories": 42,
+   "avg_peak_score": 102.0,
    "total_comments": 2769
   },
   {
@@ -430,8 +430,8 @@
   {
    "domain": "openai.com",
    "stories": 29,
-   "avg_peak_score": 355.2,
-   "total_comments": 7203
+   "avg_peak_score": 356.9,
+   "total_comments": 7232
   },
   {
    "domain": "theregister.com",
@@ -440,69 +440,69 @@
    "total_comments": 1458
   },
   {
+   "domain": "wired.com",
+   "stories": 26,
+   "avg_peak_score": 192.5,
+   "total_comments": 3576
+  },
+  {
    "domain": "ft.com",
    "stories": 26,
    "avg_peak_score": 97.8,
    "total_comments": 2055
   },
   {
-   "domain": "wired.com",
+   "domain": "anthropic.com",
    "stories": 25,
-   "avg_peak_score": 200.0,
-   "total_comments": 3574
-  },
-  {
-   "domain": "blog.google",
-   "stories": 24,
-   "avg_peak_score": 416.0,
-   "total_comments": 5616
+   "avg_peak_score": 242.5,
+   "total_comments": 4835
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
    "stories": 191,
-   "avg_peak_score": 130.7
+   "avg_peak_score": 130.8
   },
   {
    "posted_hour_utc": 1,
-   "stories": 160,
-   "avg_peak_score": 130.6
+   "stories": 165,
+   "avg_peak_score": 130.8
   },
   {
    "posted_hour_utc": 2,
-   "stories": 141,
-   "avg_peak_score": 129.7
+   "stories": 143,
+   "avg_peak_score": 128.4
   },
   {
    "posted_hour_utc": 3,
-   "stories": 159,
-   "avg_peak_score": 124.2
+   "stories": 161,
+   "avg_peak_score": 123.8
   },
   {
    "posted_hour_utc": 4,
-   "stories": 142,
-   "avg_peak_score": 127.2
+   "stories": 145,
+   "avg_peak_score": 125.0
   },
   {
    "posted_hour_utc": 5,
-   "stories": 133,
-   "avg_peak_score": 118.7
+   "stories": 135,
+   "avg_peak_score": 117.4
   },
   {
    "posted_hour_utc": 6,
-   "stories": 82,
-   "avg_peak_score": 158.3
+   "stories": 85,
+   "avg_peak_score": 153.6
   },
   {
    "posted_hour_utc": 7,
    "stories": 91,
-   "avg_peak_score": 159.2
+   "avg_peak_score": 159.5
   },
   {
    "posted_hour_utc": 8,
    "stories": 107,
-   "avg_peak_score": 161.6
+   "avg_peak_score": 162.1
   },
   {
    "posted_hour_utc": 9,
@@ -517,22 +517,22 @@
   {
    "posted_hour_utc": 11,
    "stories": 148,
-   "avg_peak_score": 202.3
+   "avg_peak_score": 202.4
   },
   {
    "posted_hour_utc": 12,
    "stories": 177,
-   "avg_peak_score": 265.6
+   "avg_peak_score": 265.8
   },
   {
    "posted_hour_utc": 13,
    "stories": 228,
-   "avg_peak_score": 175.2
+   "avg_peak_score": 175.7
   },
   {
    "posted_hour_utc": 14,
    "stories": 338,
-   "avg_peak_score": 179.9
+   "avg_peak_score": 180.2
   },
   {
    "posted_hour_utc": 15,
@@ -541,8 +541,8 @@
   },
   {
    "posted_hour_utc": 16,
-   "stories": 340,
-   "avg_peak_score": 168.1
+   "stories": 341,
+   "avg_peak_score": 168.6
   },
   {
    "posted_hour_utc": 17,
@@ -551,335 +551,335 @@
   },
   {
    "posted_hour_utc": 18,
-   "stories": 360,
-   "avg_peak_score": 202.4
+   "stories": 361,
+   "avg_peak_score": 203.1
   },
   {
    "posted_hour_utc": 19,
-   "stories": 337,
-   "avg_peak_score": 165.4
+   "stories": 338,
+   "avg_peak_score": 165.2
   },
   {
    "posted_hour_utc": 20,
    "stories": 327,
-   "avg_peak_score": 127.2
+   "avg_peak_score": 128.4
   },
   {
    "posted_hour_utc": 21,
-   "stories": 318,
-   "avg_peak_score": 164.2
+   "stories": 319,
+   "avg_peak_score": 165.7
   },
   {
    "posted_hour_utc": 22,
-   "stories": 265,
-   "avg_peak_score": 121.5
+   "stories": 267,
+   "avg_peak_score": 121.0
   },
   {
    "posted_hour_utc": 23,
-   "stories": 218,
-   "avg_peak_score": 157.2
+   "stories": 219,
+   "avg_peak_score": 157.9
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50958822,
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "domain": "modulovalue.com",
-   "score": 120,
-   "comments": 14,
-   "author": "modulovalue",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50960304,
+   "title": "Expanding our safeguards on AI research",
+   "domain": "anthropic.com",
+   "score": 393,
+   "comments": 373,
+   "author": "surprisetalk",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 2,
    "story_id": 50955002,
    "title": "Anna's Archive Torrent Swarm Triage",
    "domain": "project-elyx.github.io",
-   "score": 831,
-   "comments": 265,
+   "score": 1035,
+   "comments": 300,
    "author": "rendx",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 3,
-   "story_id": 50957517,
-   "title": "Muse Glimmer 1.5",
-   "domain": "dev.meta.ai",
-   "score": 249,
+   "story_id": 50960211,
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "domain": "weirdware.io",
+   "score": 161,
    "comments": 88,
-   "author": "giancarlostoro",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "author": "cwaffles",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 4,
-   "story_id": 50957204,
-   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-   "domain": "knoxcall.com",
-   "score": 148,
-   "comments": 53,
-   "author": "MadrasThorn",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50957517,
+   "title": "Muse Glimmer 1.5",
+   "domain": "dev.meta.ai",
+   "score": 459,
+   "comments": 144,
+   "author": "giancarlostoro",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 5,
-   "story_id": 50956530,
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "domain": "github.com",
-   "score": 181,
-   "comments": 67,
-   "author": "V3sr",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50961743,
+   "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+   "domain": "opendingo.com",
+   "score": 27,
+   "comments": 5,
+   "author": "ravipatib",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 6,
-   "story_id": 50957123,
-   "title": "New versions of CockroachDB are going to be closed source",
-   "domain": "cockroachlabs.com",
-   "score": 182,
-   "comments": 119,
-   "author": "aghuang",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50960937,
+   "title": "Ask HN: How can one help improve open models?",
+   "domain": "news.ycombinator.com",
+   "score": 148,
+   "comments": 41,
+   "author": "qwertyforce",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 7,
-   "story_id": 50957790,
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "domain": "portwatch-vi.xyz",
-   "score": 161,
-   "comments": 123,
-   "author": "notfried",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50957204,
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "domain": "knoxcall.com",
+   "score": 238,
+   "comments": 91,
+   "author": "MadrasThorn",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 8,
-   "story_id": 50954980,
-   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-   "domain": "github.com",
-   "score": 187,
-   "comments": 12,
-   "author": "rendx",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50914222,
+   "title": "1970s Houseplants",
+   "domain": "goretro.com",
+   "score": 54,
+   "comments": 15,
+   "author": "techteach00",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 9,
-   "story_id": 50958793,
-   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-   "domain": "arxiv.org",
-   "score": 12,
-   "comments": 2,
-   "author": "matt_d",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50957123,
+   "title": "New versions of CockroachDB are going to be closed source",
+   "domain": "cockroachlabs.com",
+   "score": 308,
+   "comments": 193,
+   "author": "aghuang",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 10,
-   "story_id": 50953208,
-   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-   "domain": "openai.com",
-   "score": 387,
-   "comments": 167,
-   "author": "ilkkao",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50956530,
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "domain": "github.com",
+   "score": 271,
+   "comments": 85,
+   "author": "V3sr",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 11,
-   "story_id": 50956647,
-   "title": "Bongo Cat",
-   "domain": "bongo.cat",
-   "score": 104,
-   "comments": 10,
-   "author": "colejohnson66",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50958822,
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "domain": "modulovalue.com",
+   "score": 416,
+   "comments": 96,
+   "author": "modulovalue",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 12,
-   "story_id": 50953587,
-   "title": "Gemini Helium",
-   "domain": "blog.google",
-   "score": 590,
-   "comments": 476,
-   "author": "_hmj",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50956647,
+   "title": "Bongo Cat",
+   "domain": "bongo.cat",
+   "score": 240,
+   "comments": 39,
+   "author": "colejohnson66",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 13,
-   "story_id": 50958326,
-   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-   "domain": "arxiv.org",
-   "score": 17,
-   "comments": 0,
-   "author": "Betelbuddy",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50954980,
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "domain": "github.com",
+   "score": 267,
+   "comments": 18,
+   "author": "rendx",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 14,
-   "story_id": 50957839,
-   "title": "Immich v4.0",
-   "domain": "immich.app",
-   "score": 116,
-   "comments": 37,
-   "author": "crtasm",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50924182,
+   "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+   "domain": "insideevs.com",
+   "score": 11,
+   "comments": 3,
+   "author": "NaOH",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 15,
-   "story_id": 50953345,
-   "title": "Anthropic's Rattle Language",
+   "story_id": 50913514,
+   "title": "Paper Simulation for Robotics",
    "domain": "github.com",
-   "score": 555,
-   "comments": 349,
-   "author": "guybedo",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "score": 16,
+   "comments": 1,
+   "author": "dheerajmp",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 16,
-   "story_id": 50952346,
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "domain": "developers.googleblog.com",
-   "score": 165,
-   "comments": 37,
-   "author": "xnx",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50915620,
+   "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+   "domain": "windytan.com",
+   "score": 54,
+   "comments": 12,
+   "author": "_Microft",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 17,
-   "story_id": 50951802,
-   "title": "The Future of Libjpeg-Turbo",
-   "domain": "github.com",
-   "score": 242,
-   "comments": 114,
-   "author": "Y-bar",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50961089,
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "domain": "about.gitlab.com",
+   "score": 18,
+   "comments": 1,
+   "author": "kuahyeow",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 18,
-   "story_id": 50957129,
-   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-   "domain": "subjective.work",
-   "score": 26,
-   "comments": 1,
-   "author": "hyproxia",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50909299,
+   "title": "Make More Grayspaces",
+   "domain": "lesswrong.com",
+   "score": 4,
+   "comments": 0,
+   "author": "leodavi",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 19,
-   "story_id": 50955223,
-   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "domain": "therecord.media",
-   "score": 339,
-   "comments": 67,
-   "author": "dp-hackernews",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50953208,
+   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+   "domain": "openai.com",
+   "score": 427,
+   "comments": 195,
+   "author": "ilkkao",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 20,
-   "story_id": 50948647,
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "domain": "hamel.dev",
-   "score": 467,
-   "comments": 171,
-   "author": "matt_d",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50953345,
+   "title": "Anthropic's Rattle Language",
+   "domain": "github.com",
+   "score": 631,
+   "comments": 372,
+   "author": "guybedo",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 21,
-   "story_id": 50919657,
-   "title": "Solution for Noita's eye messages puzzle",
-   "domain": "github.com",
-   "score": 14,
-   "comments": 4,
-   "author": "danso",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50958326,
+   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+   "domain": "arxiv.org",
+   "score": 75,
+   "comments": 2,
+   "author": "Betelbuddy",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 22,
-   "story_id": 50953837,
-   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-   "domain": "rohan.padhye.org",
-   "score": 81,
-   "comments": 58,
-   "author": "jruohonen",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50952346,
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "domain": "developers.googleblog.com",
+   "score": 202,
+   "comments": 40,
+   "author": "xnx",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 23,
-   "story_id": 50931992,
-   "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
-   "domain": "apnews.com",
-   "score": 11,
-   "comments": 3,
-   "author": "1659447091",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50953587,
+   "title": "Gemini Helium",
+   "domain": "blog.google",
+   "score": 661,
+   "comments": 546,
+   "author": "_hmj",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 24,
-   "story_id": 50903730,
-   "title": "I Love APL and Tacit Programming [video]",
-   "domain": "youtube.com",
-   "score": 36,
-   "comments": 7,
-   "author": "surprisetalk",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50951802,
+   "title": "The Future of Libjpeg-Turbo",
+   "domain": "github.com",
+   "score": 281,
+   "comments": 119,
+   "author": "Y-bar",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 25,
-   "story_id": 50953555,
-   "title": "Ask HN: Intentional Typos on HN?",
-   "domain": "news.ycombinator.com",
-   "score": 54,
-   "comments": 106,
-   "author": "dw1014",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50910889,
+   "title": "Computing an inverse modulo a power of two",
+   "domain": "jeremykun.com",
+   "score": 47,
+   "comments": 12,
+   "author": "g0xA52A2A",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 26,
-   "story_id": 50951237,
-   "title": "Long Live Anna's Archive",
-   "domain": "murugappan.com",
-   "score": 1115,
-   "comments": 303,
-   "author": "illo",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50921806,
+   "title": "DAWG \u2013 Generating transformer layers from scratch (interactive paper)",
+   "domain": "galatheus-labs.github.io",
+   "score": 37,
+   "comments": 6,
+   "author": "eismcc",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 27,
-   "story_id": 50954030,
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "domain": "news.ycombinator.com",
-   "score": 132,
-   "comments": 196,
-   "author": "p-o",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50960160,
+   "title": "Muse Video 2",
+   "domain": "dev.meta.ai",
+   "score": 92,
+   "comments": 70,
+   "author": "handfuloflight",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 28,
-   "story_id": 50950472,
-   "title": "Ask HN: Should HN have its own /meet page?",
-   "domain": "news.ycombinator.com",
-   "score": 315,
-   "comments": 137,
-   "author": "sirobg",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50957790,
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "domain": "portwatch-vi.xyz",
+   "score": 338,
+   "comments": 323,
+   "author": "notfried",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 29,
-   "story_id": 50955630,
-   "title": "M 7.1 \u2013 East of Hokkaido, Japan",
-   "domain": "earthquake.usgs.gov",
-   "score": 148,
-   "comments": 31,
-   "author": "mikhael",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50960603,
+   "title": "Pomona College, once a great academic institution, is now run by zombies",
+   "domain": "statmodeling.stat.columbia.edu",
+   "score": 10,
+   "comments": 0,
+   "author": "barry-cotter",
+   "snapshot_at": "2026-12-19T06:55:38"
   },
   {
    "rank": 30,
-   "story_id": 50942995,
-   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-   "domain": "lithub.com",
-   "score": 82,
-   "comments": 14,
-   "author": "NaOH",
-   "snapshot_at": "2026-12-19T00:32:07"
+   "story_id": 50919657,
+   "title": "Solution for Noita's eye messages puzzle",
+   "domain": "github.com",
+   "score": 50,
+   "comments": 7,
+   "author": "danso",
+   "snapshot_at": "2026-12-19T06:55:38"
   }
  ],
  "quality": {
@@ -896,10 +896,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 15761,
-   "fct_stories": 5246
+   "stg_snapshots": 15860,
+   "fct_stories": 5270
   },
-  "newest_snapshot_at": "2026-12-19T00:32:07+00:00",
+  "newest_snapshot_at": "2026-12-19T06:55:38+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
