@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:41:48+00:00",
+ "generated_at": "2026-12-22T10:18:43+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -381,24 +381,30 @@
   },
   {
    "day": "2026-12-22",
-   "snapshots": 1,
-   "distinct_stories": 100,
-   "avg_score": 225.5,
-   "avg_comments": 121.6
+   "snapshots": 2,
+   "distinct_stories": 130,
+   "avg_score": 238.5,
+   "avg_comments": 117.8
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 443,
-   "avg_peak_score": 159.9,
-   "total_comments": 28492
+   "stories": 445,
+   "avg_peak_score": 159.7,
+   "total_comments": 28549
   },
   {
    "domain": "twitter.com",
-   "stories": 130,
-   "avg_peak_score": 195.8,
-   "total_comments": 15178
+   "stories": 131,
+   "avg_peak_score": 198.0,
+   "total_comments": 15280
+  },
+  {
+   "domain": "theguardian.com",
+   "stories": 62,
+   "avg_peak_score": 107.8,
+   "total_comments": 4511
   },
   {
    "domain": "reuters.com",
@@ -407,16 +413,10 @@
    "total_comments": 6523
   },
   {
-   "domain": "theguardian.com",
-   "stories": 61,
-   "avg_peak_score": 108.8,
-   "total_comments": 4499
-  },
-  {
    "domain": "nytimes.com",
-   "stories": 60,
-   "avg_peak_score": 155.3,
-   "total_comments": 4621
+   "stories": 59,
+   "avg_peak_score": 150.7,
+   "total_comments": 4224
   },
   {
    "domain": "arxiv.org",
@@ -426,8 +426,8 @@
   },
   {
    "domain": "youtube.com",
-   "stories": 50,
-   "avg_peak_score": 94.6,
+   "stories": 51,
+   "avg_peak_score": 93.1,
    "total_comments": 2541
   },
   {
@@ -439,8 +439,8 @@
   {
    "domain": "openai.com",
    "stories": 34,
-   "avg_peak_score": 350.5,
-   "total_comments": 8493
+   "avg_peak_score": 353.8,
+   "total_comments": 8529
   },
   {
    "domain": "bbc.com",
@@ -469,8 +469,8 @@
   {
    "domain": "anthropic.com",
    "stories": 27,
-   "avg_peak_score": 278.2,
-   "total_comments": 6448
+   "avg_peak_score": 284.8,
+   "total_comments": 6563
   },
   {
    "domain": "wired.com",
@@ -482,53 +482,53 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 209,
-   "avg_peak_score": 133.8
+   "stories": 210,
+   "avg_peak_score": 135.7
   },
   {
    "posted_hour_utc": 1,
    "stories": 173,
-   "avg_peak_score": 134.5
+   "avg_peak_score": 134.9
   },
   {
    "posted_hour_utc": 2,
-   "stories": 155,
-   "avg_peak_score": 129.4
+   "stories": 158,
+   "avg_peak_score": 137.9
   },
   {
    "posted_hour_utc": 3,
-   "stories": 173,
-   "avg_peak_score": 125.2
+   "stories": 176,
+   "avg_peak_score": 125.0
   },
   {
    "posted_hour_utc": 4,
-   "stories": 146,
-   "avg_peak_score": 124.5
+   "stories": 148,
+   "avg_peak_score": 123.2
   },
   {
    "posted_hour_utc": 5,
-   "stories": 138,
-   "avg_peak_score": 119.6
+   "stories": 140,
+   "avg_peak_score": 118.4
   },
   {
    "posted_hour_utc": 6,
-   "stories": 90,
-   "avg_peak_score": 147.7
+   "stories": 91,
+   "avg_peak_score": 152.8
   },
   {
    "posted_hour_utc": 7,
-   "stories": 97,
-   "avg_peak_score": 159.4
+   "stories": 104,
+   "avg_peak_score": 156.5
   },
   {
    "posted_hour_utc": 8,
-   "stories": 111,
-   "avg_peak_score": 168.1
+   "stories": 115,
+   "avg_peak_score": 164.0
   },
   {
    "posted_hour_utc": 9,
-   "stories": 123,
-   "avg_peak_score": 156.0
+   "stories": 124,
+   "avg_peak_score": 155.7
   },
   {
    "posted_hour_utc": 10,
@@ -542,365 +542,365 @@
   },
   {
    "posted_hour_utc": 12,
-   "stories": 192,
-   "avg_peak_score": 262.3
+   "stories": 193,
+   "avg_peak_score": 261.6
   },
   {
    "posted_hour_utc": 13,
    "stories": 243,
-   "avg_peak_score": 176.7
+   "avg_peak_score": 177.3
   },
   {
    "posted_hour_utc": 14,
    "stories": 360,
-   "avg_peak_score": 190.6
+   "avg_peak_score": 190.8
   },
   {
    "posted_hour_utc": 15,
    "stories": 390,
-   "avg_peak_score": 165.8
+   "avg_peak_score": 166.0
   },
   {
    "posted_hour_utc": 16,
    "stories": 354,
-   "avg_peak_score": 174.3
+   "avg_peak_score": 174.4
   },
   {
    "posted_hour_utc": 17,
    "stories": 390,
-   "avg_peak_score": 184.7
+   "avg_peak_score": 185.3
   },
   {
    "posted_hour_utc": 18,
-   "stories": 387,
+   "stories": 388,
    "avg_peak_score": 204.3
   },
   {
    "posted_hour_utc": 19,
    "stories": 354,
-   "avg_peak_score": 169.4
+   "avg_peak_score": 170.8
   },
   {
    "posted_hour_utc": 20,
    "stories": 345,
-   "avg_peak_score": 128.0
+   "avg_peak_score": 128.5
   },
   {
    "posted_hour_utc": 21,
    "stories": 334,
-   "avg_peak_score": 163.1
+   "avg_peak_score": 163.2
   },
   {
    "posted_hour_utc": 22,
-   "stories": 283,
-   "avg_peak_score": 120.6
+   "stories": 284,
+   "avg_peak_score": 120.8
   },
   {
    "posted_hour_utc": 23,
-   "stories": 238,
-   "avg_peak_score": 162.5
+   "stories": 239,
+   "avg_peak_score": 169.0
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 50999227,
-   "title": "Opus 5.6 can't write a tokenizer",
-   "domain": "claude.ai",
-   "score": 895,
-   "comments": 305,
-   "author": "ubutler",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 51002442,
+   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+   "domain": "comentr.com",
+   "score": 603,
+   "comments": 150,
+   "author": "hoodied",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 2,
-   "story_id": 51000756,
-   "title": "Kimi K3.2 Flash",
-   "domain": "kimi.ai",
-   "score": 80,
-   "comments": 18,
-   "author": "tocariimaa",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50999227,
+   "title": "\"I can't give you that tokenizer\"",
+   "domain": "claude.ai",
+   "score": 2085,
+   "comments": 601,
+   "author": "ubutler",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 3,
-   "story_id": 50995718,
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "domain": "anthropic.com",
-   "score": 1004,
-   "comments": 1165,
-   "author": "_hmj",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 4,
-   "story_id": 50997088,
-   "title": "Don't cancel your subscriptions, open-source your traces",
-   "domain": "jonat.li",
-   "score": 679,
-   "comments": 146,
-   "author": "davidyli",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 5,
-   "story_id": 50999634,
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "domain": "simonwillison.net",
-   "score": 114,
-   "comments": 25,
-   "author": "acossta",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 6,
-   "story_id": 50996047,
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "domain": "commontraces.org",
-   "score": 480,
-   "comments": 53,
-   "author": "MonLiH",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 7,
-   "story_id": 50999318,
-   "title": "Apple Container (2025)",
-   "domain": "github.com",
-   "score": 126,
-   "comments": 19,
-   "author": "based2",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 8,
-   "story_id": 50993391,
-   "title": "Pi Roam",
-   "domain": "pi.dev",
-   "score": 715,
-   "comments": 209,
-   "author": "warthog",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 9,
-   "story_id": 50994007,
-   "title": "Google Antigravity on Android and iOS",
-   "domain": "antigravity.google",
-   "score": 387,
-   "comments": 137,
-   "author": "xnx",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 10,
    "story_id": 51000839,
    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
    "domain": "mutable.cc",
-   "score": 7,
-   "comments": 0,
+   "score": 685,
+   "comments": 284,
    "author": "0xbadcafebee",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 4,
+   "story_id": 51002896,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "domain": "news.ycombinator.com",
+   "score": 336,
+   "comments": 165,
+   "author": "fnoef",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 5,
+   "story_id": 51000756,
+   "title": "Kimi K3.2 Flash",
+   "domain": "kimi.ai",
+   "score": 608,
+   "comments": 117,
+   "author": "tocariimaa",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 6,
+   "story_id": 51002983,
+   "title": "I'm canceling my Anthropic Max subscription",
+   "domain": "news.ycombinator.com",
+   "score": 317,
+   "comments": 45,
+   "author": "Can_K",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 7,
+   "story_id": 51004044,
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "domain": "news.ycombinator.com",
+   "score": 73,
+   "comments": 27,
+   "author": "pif",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 8,
+   "story_id": 50995718,
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "domain": "anthropic.com",
+   "score": 1182,
+   "comments": 1280,
+   "author": "_hmj",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 9,
+   "story_id": 50999634,
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "domain": "simonwillison.net",
+   "score": 461,
+   "comments": 72,
+   "author": "acossta",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 10,
+   "story_id": 51002999,
+   "title": "ASML Statement on Match Act",
+   "domain": "investor.asml.com",
+   "score": 99,
+   "comments": 77,
+   "author": "felipevb",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 11,
-   "story_id": 50997263,
-   "title": "macOS Golden Gate 27.3.1 Released",
-   "domain": "support.apple.com",
-   "score": 116,
-   "comments": 67,
-   "author": "screenact-app",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50996047,
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "domain": "commontraces.org",
+   "score": 750,
+   "comments": 249,
+   "author": "MonLiH",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 12,
-   "story_id": 50990681,
-   "title": "OpenAI Voyager",
-   "domain": "openai.com",
-   "score": 555,
-   "comments": 398,
-   "author": "thm",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 51000903,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "domain": "news.ycombinator.com",
+   "score": 446,
+   "comments": 67,
+   "author": "epsteingpt",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 13,
-   "story_id": 50999499,
-   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-   "domain": "twitter.com",
-   "score": 130,
-   "comments": 25,
-   "author": "yearoftherabbit",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50989360,
+   "title": "I'm in Love with the Logo",
+   "domain": "hitogata.neocities.org",
+   "score": 26,
+   "comments": 3,
+   "author": "surprisetalk",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 14,
-   "story_id": 50995231,
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "domain": "frontiermodelforum.org",
-   "score": 128,
-   "comments": 81,
-   "author": "antimora",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50987780,
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "domain": "sparcero.com",
+   "score": 172,
+   "comments": 29,
+   "author": "janmo",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 15,
-   "story_id": 50992330,
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "domain": "research.jfrog.com",
-   "score": 280,
-   "comments": 87,
-   "author": "acossta",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 51002321,
+   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+   "domain": "colorado.edu",
+   "score": 64,
+   "comments": 18,
+   "author": "thelastgallon",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 16,
-   "story_id": 50998800,
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "domain": "iacr.org",
-   "score": 45,
-   "comments": 11,
-   "author": "aburan28",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50993391,
+   "title": "Pi Roam",
+   "domain": "pi.dev",
+   "score": 832,
+   "comments": 230,
+   "author": "warthog",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 17,
-   "story_id": 51000025,
-   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-   "domain": "mesmer.tools",
-   "score": 17,
+   "story_id": 51001011,
+   "title": "A map of almost 40k places in the US that have been renamed",
+   "domain": "beautifulpublicdata.com",
+   "score": 22,
    "comments": 9,
-   "author": "mesmertech",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "author": "jonathanmkeegan",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 18,
-   "story_id": 50976743,
-   "title": "How it works: time-based garbage collection triggering",
-   "domain": "developer.android.com",
-   "score": 9,
-   "comments": 0,
-   "author": "johnjeongukhur",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50994007,
+   "title": "Google Antigravity on Android and iOS",
+   "domain": "antigravity.google",
+   "score": 486,
+   "comments": 161,
+   "author": "xnx",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 19,
-   "story_id": 50997015,
-   "title": "GNM \u2013 Google's new open-source 3D digital human head engine",
-   "domain": "google.github.io",
-   "score": 71,
-   "comments": 13,
-   "author": "unitpriceindex",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50983190,
+   "title": "From Modern Alchemy to a New Renaissance \u2013 MCC (1986) [pdf]",
+   "domain": "bucket.colo.to",
+   "score": 6,
+   "comments": 1,
+   "author": "Eric_Gullichsen",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 20,
-   "story_id": 50919057,
-   "title": "A cheating scandal at the world stone skimming championship",
-   "domain": "espn.com",
-   "score": 41,
-   "comments": 9,
-   "author": "filleokus",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 51000025,
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "domain": "mesmer.tools",
+   "score": 164,
+   "comments": 35,
+   "author": "mesmertech",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 21,
-   "story_id": 50990663,
-   "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-   "domain": "openai.com",
-   "score": 340,
-   "comments": 159,
-   "author": "chaos_emergent",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 51001491,
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "domain": "github.com",
+   "score": 78,
+   "comments": 7,
+   "author": "kristopolous",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 22,
-   "story_id": 50994523,
-   "title": "Git 2.98",
-   "domain": "blog.github.com",
-   "score": 126,
-   "comments": 43,
-   "author": "ndr",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50999318,
+   "title": "Apple Container (2025)",
+   "domain": "github.com",
+   "score": 216,
+   "comments": 45,
+   "author": "based2",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 23,
-   "story_id": 50994499,
-   "title": "Lost John le Carr\u00e9 novella featuring George Smiley discovered in Oxford",
-   "domain": "theguardian.com",
-   "score": 110,
-   "comments": 44,
-   "author": "benbreen",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 24,
-   "story_id": 50989948,
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "domain": "cam.ac.uk",
-   "score": 332,
-   "comments": 128,
-   "author": "frostbyte7",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 25,
-   "story_id": 51000559,
-   "title": "Bike Around NYC",
-   "domain": "bikenyc.netlify.app",
-   "score": 5,
-   "comments": 2,
-   "author": "madars",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 26,
-   "story_id": 50991037,
-   "title": "Darktable 5.8",
-   "domain": "darktable.org",
-   "score": 274,
-   "comments": 69,
-   "author": "xiaoyu2006",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 27,
-   "story_id": 50979487,
-   "title": "Reference and emulation material about Bull GAMMA 60 second generation computer",
-   "domain": "github.com",
-   "score": 12,
-   "comments": 0,
-   "author": "rbanffy",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 28,
-   "story_id": 50998337,
-   "title": "The unreasonable effectiveness of affine transformations",
-   "domain": "liorpachter.wordpress.com",
-   "score": 44,
-   "comments": 9,
-   "author": "nradov",
-   "snapshot_at": "2026-12-22T02:41:39"
-  },
-  {
-   "rank": 29,
    "story_id": 50960488,
    "title": "Vending-Bench 3",
    "domain": "andonlabs.com",
-   "score": 92,
-   "comments": 38,
+   "score": 150,
+   "comments": 43,
    "author": "lukaspetersson",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 24,
+   "story_id": 50999499,
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "domain": "twitter.com",
+   "score": 560,
+   "comments": 109,
+   "author": "yearoftherabbit",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 25,
+   "story_id": 51001954,
+   "title": "Radiance Sweeping \u2013 Building Real-Time Global Illumination",
+   "domain": "jason.today",
+   "score": 42,
+   "comments": 6,
+   "author": "jasonjmcghee",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 26,
+   "story_id": 50950740,
+   "title": "The Resurrection of StaLIn",
+   "domain": "call-with-current-continuation.org",
+   "score": 32,
+   "comments": 19,
+   "author": "frostbyte7",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 27,
+   "story_id": 50982424,
+   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "domain": "github.com",
+   "score": 64,
+   "comments": 24,
+   "author": "bpierre",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 28,
+   "story_id": 50994523,
+   "title": "Git 2.98",
+   "domain": "blog.github.com",
+   "score": 229,
+   "comments": 80,
+   "author": "ndr",
+   "snapshot_at": "2026-12-22T10:18:36"
+  },
+  {
+   "rank": 29,
+   "story_id": 50992330,
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "domain": "research.jfrog.com",
+   "score": 314,
+   "comments": 91,
+   "author": "acossta",
+   "snapshot_at": "2026-12-22T10:18:36"
   },
   {
    "rank": 30,
-   "story_id": 50981290,
-   "title": "How the carrier snail carefully dresses itself",
-   "domain": "news.umich.edu",
-   "score": 20,
-   "comments": 0,
-   "author": "bipi",
-   "snapshot_at": "2026-12-22T02:41:39"
+   "story_id": 50995231,
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "domain": "frontiermodelforum.org",
+   "score": 177,
+   "comments": 108,
+   "author": "antimora",
+   "snapshot_at": "2026-12-22T10:18:36"
   }
  ],
  "quality": {
@@ -917,10 +917,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 16952,
-   "fct_stories": 5568
+   "stg_snapshots": 17052,
+   "fct_stories": 5596
   },
-  "newest_snapshot_at": "2026-12-22T02:41:39+00:00",
+  "newest_snapshot_at": "2026-12-22T10:18:36+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
