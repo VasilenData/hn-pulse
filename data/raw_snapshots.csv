@@ -16851,3 +16851,103 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-21T21:06:18+00:00,98,50968353,Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code,,f6v,1877,559,2026-12-19T18:29:30+00:00
 2026-12-21T21:06:18+00:00,99,50993698,New features in Linux Mint 27,https://www.linuxmint.com/rel_adrien_whatsnew.php,rawsyn,6,2,2026-12-21T17:27:48+00:00
 2026-12-21T21:06:18+00:00,100,50950128,Great Stalacpipe Organ,https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ,maxweylandt,111,25,2026-12-18T11:46:35+00:00
+2026-12-22T02:41:39+00:00,1,50999227,Opus 5.6 can't write a tokenizer,https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1,ubutler,895,305,2026-12-21T23:34:20+00:00
+2026-12-22T02:41:39+00:00,2,51000756,Kimi K3.2 Flash,https://www.kimi.ai/blog/kimi-k3-2-flash,tocariimaa,80,18,2026-12-22T02:10:43+00:00
+2026-12-22T02:41:39+00:00,3,50995718,Opus 5.6 and Sonnet 5.6,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,_hmj,1004,1165,2026-12-21T19:36:02+00:00
+2026-12-22T02:41:39+00:00,4,50997088,"Don't cancel your subscriptions, open-source your traces",https://www.jonat.li/writing/share-your-traces,davidyli,679,146,2026-12-21T20:45:25+00:00
+2026-12-22T02:41:39+00:00,5,50999634,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",https://simonwillison.net/2026/Dec/21/claude-5-6/,acossta,114,25,2026-12-22T00:09:39+00:00
+2026-12-22T02:41:39+00:00,6,50996047,Upload your agent logs to accelerate open-source LLM research,https://commontraces.org/,MonLiH,480,53,2026-12-21T19:52:37+00:00
+2026-12-22T02:41:39+00:00,7,50999318,Apple Container (2025),https://github.com/apple/container,based2,126,19,2026-12-21T23:42:42+00:00
+2026-12-22T02:41:39+00:00,8,50993391,Pi Roam,https://pi.dev/roam,warthog,715,209,2026-12-21T17:05:56+00:00
+2026-12-22T02:41:39+00:00,9,50994007,Google Antigravity on Android and iOS,https://antigravity.google/blog/antigravity-mobile/,xnx,387,137,2026-12-21T17:48:14+00:00
+2026-12-22T02:41:39+00:00,10,51000839,DeepSeek prices may be causing Anthropic to influence government regulations,https://mutable.cc/blog/deepseek-is-crushing-anthropic/,0xbadcafebee,7,0,2026-12-22T02:18:16+00:00
+2026-12-22T02:41:39+00:00,11,50997263,macOS Golden Gate 27.3.1 Released,https://support.apple.com/en-us/150285,screenact-app,116,67,2026-12-21T20:56:46+00:00
+2026-12-22T02:41:39+00:00,12,50990681,OpenAI Voyager,https://openai.com/index/voyager/,thm,555,398,2026-12-21T13:58:01+00:00
+2026-12-22T02:41:39+00:00,13,50999499,Opus 5.6 blocks any research in number theory and algebraic geometry,https://twitter.com/littmath/status/2135122318204526837,yearoftherabbit,130,25,2026-12-21T23:59:00+00:00
+2026-12-22T02:41:39+00:00,14,50995231,Nvidia and SpaceXSI Join the Frontier Model Forum,https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/,antimora,128,81,2026-12-21T19:10:16+00:00
+2026-12-22T02:41:39+00:00,15,50992330,4k malicious agent skills on skills.sh deliver a Windows infostealer,https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/,acossta,280,87,2026-12-21T15:50:02+00:00
+2026-12-22T02:41:39+00:00,16,50998800,IACR Board Statement on AI and the Future of Open Cryptographic Research,https://iacr.org/policy/ai_statement.html,aburan28,45,11,2026-12-21T22:56:11+00:00
+2026-12-22T02:41:39+00:00,17,51000025,"Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",https://mesmer.tools/free-tools/tts-generator,mesmertech,17,9,2026-12-22T00:48:53+00:00
+2026-12-22T02:41:39+00:00,18,50976743,How it works: time-based garbage collection triggering,https://developer.android.com/blog/posts/time-based-garbage-collection-triggering,johnjeongukhur,9,0,2026-12-20T13:31:56+00:00
+2026-12-22T02:41:39+00:00,19,50997015,GNM – Google's new open-source 3D digital human head engine,https://google.github.io/GNM/,unitpriceindex,71,13,2026-12-21T20:41:55+00:00
+2026-12-22T02:41:39+00:00,20,50919057,A cheating scandal at the world stone skimming championship,https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal,filleokus,41,9,2026-12-16T13:05:58+00:00
+2026-12-22T02:41:39+00:00,21,50990663,GPT‑Ada helps physicists make progress on decades-old problems,https://openai.com/index/gpt-ada-physics/,chaos_emergent,340,159,2026-12-21T13:56:21+00:00
+2026-12-22T02:41:39+00:00,22,50994523,Git 2.98,https://blog.github.com/open-source/git/highlights-from-git-2-98/,ndr,126,43,2026-12-21T18:24:44+00:00
+2026-12-22T02:41:39+00:00,23,50994499,Lost John le Carré novella featuring George Smiley discovered in Oxford,https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford,benbreen,110,44,2026-12-21T18:23:27+00:00
+2026-12-22T02:41:39+00:00,24,50989948,"Brain adapts to robotic 'Third Thumb' almost instantly, study finds",https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds,frostbyte7,332,128,2026-12-21T12:54:46+00:00
+2026-12-22T02:41:39+00:00,25,51000559,Bike Around NYC,https://bikenyc.netlify.app/,madars,5,2,2026-12-22T01:48:30+00:00
+2026-12-22T02:41:39+00:00,26,50991037,Darktable 5.8,https://www.darktable.org/2026/12/darktable-5.8.0-released/,xiaoyu2006,274,69,2026-12-21T14:25:54+00:00
+2026-12-22T02:41:39+00:00,27,50979487,Reference and emulation material about Bull GAMMA 60 second generation computer,https://github.com/NAMIP-Computer-Museum/gamma60,rbanffy,12,0,2026-12-20T17:49:53+00:00
+2026-12-22T02:41:39+00:00,28,50998337,The unreasonable effectiveness of affine transformations,https://liorpachter.wordpress.com/2026/12/21/affine-transformations/,nradov,44,9,2026-12-21T22:14:26+00:00
+2026-12-22T02:41:39+00:00,29,50960488,Vending-Bench 3,https://andonlabs.com/evals/vending-bench-3,lukaspetersson,92,38,2026-12-19T02:07:57+00:00
+2026-12-22T02:41:39+00:00,30,50981290,How the carrier snail carefully dresses itself,https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/,bipi,20,0,2026-12-20T20:28:47+00:00
+2026-12-22T02:41:39+00:00,31,50998128,Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known,https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months,latein,178,65,2026-12-21T22:00:36+00:00
+2026-12-22T02:41:39+00:00,32,50991112,A protein-folding expert would like a word with mathematicians,https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/,ourmandave,218,139,2026-12-21T14:31:34+00:00
+2026-12-22T02:41:39+00:00,33,50988234,Working on Servo and improving the web platform for everyone,https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/,robin_reala,423,133,2026-12-21T09:47:28+00:00
+2026-12-22T02:41:39+00:00,34,50997451,Starship Flight 16,https://www.spacex.com/launches/starship-flight-16,runningmike,228,99,2026-12-21T21:10:34+00:00
+2026-12-22T02:41:39+00:00,35,50983680,Show HN: I built an HTML tool that decodes HN comment history,https://abixb.github.io/hindsight/,abixb,30,26,2026-12-21T00:43:56+00:00
+2026-12-22T02:41:39+00:00,36,50989626,I am not afraid for the future of mathematics,https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/,fcse,222,153,2026-12-21T12:25:03+00:00
+2026-12-22T02:41:39+00:00,37,50993159,Japan favoured by AI models when tested on open-ended cultural questions,"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",giuliomagnifico,73,106,2026-12-21T16:49:21+00:00
+2026-12-22T02:41:39+00:00,38,50952351,Formal Methods Theater,https://buttondown.com/hillelwayne/archive/formal-methods-theater/,jgrodziski,366,157,2026-12-18T14:58:17+00:00
+2026-12-22T02:41:39+00:00,39,50969929,Old Intel Datasheets Are a Mess,https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/,ingve,27,0,2026-12-19T20:42:17+00:00
+2026-12-22T02:41:39+00:00,40,50997270,Portugal's largest bank shuts website and app after cyberattack,https://www.cgd.pt/,pranshuchittora,201,100,2026-12-21T20:57:27+00:00
+2026-12-22T02:41:39+00:00,41,51000342,"With models later than Claude 5.5, structured outputs might never match schema",https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches,nreece,13,1,2026-12-22T01:24:01+00:00
+2026-12-22T02:41:39+00:00,42,50962091,The Secret Pipe Saving Europe's Most Fairytale Lake,https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake,Brajeshwar,66,11,2026-12-19T06:11:28+00:00
+2026-12-22T02:41:39+00:00,43,50959836,A shallow dive into formal verification,https://vitalik.eth.link/general/2026/05/18/fv.html,gurjeet,81,10,2026-12-19T00:45:48+00:00
+2026-12-22T02:41:39+00:00,44,50999149,An Update from the GameMaker Team,https://gamemaker.io/en/blog/gamemaker-team-update,ajdude,48,42,2026-12-21T23:26:51+00:00
+2026-12-22T02:41:39+00:00,45,50972899,Computing matmul with exponent 9/4,https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/,JonChesterfield,39,6,2026-12-20T02:48:30+00:00
+2026-12-22T02:41:39+00:00,46,50997945,"Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",https://pluto.security/blog/ai-ides-zero-click-rce/,acossta,54,6,2026-12-21T21:46:34+00:00
+2026-12-22T02:41:39+00:00,47,50994244,There's currently no reason to use Fable 5.2 or Opus 5.5,https://micjm.com/blog/fable-5-2-and-opus-5-5/,seizethecheese,608,328,2026-12-21T18:04:34+00:00
+2026-12-22T02:41:39+00:00,48,50987260,Free the Firmware,https://freethefirmware.org/,catab,213,61,2026-12-21T07:45:21+00:00
+2026-12-22T02:41:39+00:00,49,51000529,American workers' share of domestic income has fallen to 49.6%,https://twitter.com/fightforaunion/status/2133935825884741963,doener,12,8,2026-12-22T01:44:58+00:00
+2026-12-22T02:41:39+00:00,50,50995262,Libgit2 v2.0.0 Released,https://github.com/libgit2/libgit2/releases/tag/v2.0.0,lrm29,28,1,2026-12-21T19:11:53+00:00
+2026-12-22T02:41:39+00:00,51,50989370,ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation,https://actionmeshv2.rsabathier.com/,lnyan,138,28,2026-12-21T12:01:44+00:00
+2026-12-22T02:41:39+00:00,52,50984235,EY study finds AI value is lost where work hasn’t been redesigned,https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned,nreece,318,220,2026-12-21T01:58:31+00:00
+2026-12-22T02:41:39+00:00,53,50999214,The <Datasette-Lite> Web Component (Datasette Advent Day 20),https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/,metaultra83,7,0,2026-12-21T23:32:49+00:00
+2026-12-22T02:41:39+00:00,54,50997356,Tell HN: Google Search syndication hearing is on live now,,chris_f,36,5,2026-12-21T21:03:46+00:00
+2026-12-22T02:41:39+00:00,55,50991498,The Anti-Singularity,https://www.math.columbia.edu/~woit/wordpress/?p=16057,jjgreen,220,104,2026-12-21T14:56:45+00:00
+2026-12-22T02:41:39+00:00,56,50989599,Meta Spies on Muse Conversations,https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html,ndr,469,168,2026-12-21T12:23:01+00:00
+2026-12-22T02:41:39+00:00,57,50999569,6.3-Astra can play vinyl records with an iPhone camera,https://twitter.com/MattBeton/status/2135092394458796202,haunter,26,6,2026-12-22T00:04:15+00:00
+2026-12-22T02:41:39+00:00,58,50959387,Good Rag: Typography details and meticulous typesetting,https://goodrag.design/,hn-aarvin,128,36,2026-12-19T00:03:29+00:00
+2026-12-22T02:41:39+00:00,59,51000311,Cwaude's Constitution,https://anthwopic.com/constitution-2026,z-mach9,75,23,2026-12-22T01:20:32+00:00
+2026-12-22T02:41:39+00:00,60,50997969,"Why Did the Cop Search the Flock ALPR Data? ""Because.""",https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because,theahura,50,1,2026-12-21T21:48:52+00:00
+2026-12-22T02:41:39+00:00,61,50984249,"Yubikey-Agent, Now with Post-Quantum SSH Keys",https://words.filippo.io/yubikey-agent-pqc/,todsacerdoti,219,44,2026-12-21T01:59:29+00:00
+2026-12-22T02:41:39+00:00,62,50997921,JavaScript Engine and Runtime in Rust,https://lumenjs.org/,shimonamit,9,2,2026-12-21T21:45:20+00:00
+2026-12-22T02:41:39+00:00,63,50996913,GPT-6.2 Cyber,https://openai.com/index/introducing-gpt-6-2-cyber/,acossta,16,0,2026-12-21T20:36:38+00:00
+2026-12-22T02:41:39+00:00,64,50988103,Not a great way for paying back what you learned from others,https://twitter.com/arthurmensch/status/2134902728568774739,matthieu_bl,1315,546,2026-12-21T09:32:34+00:00
+2026-12-22T02:41:39+00:00,65,50957908,Numbers at Play,https://mathenchant.wordpress.com/2026/12/18/numbers-at-play/,akkartik,13,1,2026-12-18T21:57:54+00:00
+2026-12-22T02:41:39+00:00,66,50995849,Denmark is the second country where nobody is buying gas cars anymore,https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/,toomuchtodo,50,19,2026-12-21T19:42:31+00:00
+2026-12-22T02:41:39+00:00,67,50998841,EFF's new browser extension strips Google and Bing down to Just the Links,https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/,leephillips,19,0,2026-12-21T23:00:18+00:00
+2026-12-22T02:41:39+00:00,68,50977627,Ask HN: What are your predictions for 2027?,,csomar,762,1625,2026-12-20T15:06:01+00:00
+2026-12-22T02:41:39+00:00,69,50991352,I hope Anthropic don’t bring an end to our luck,https://simmsreeve.com/blog/lucky/,ISNIT,866,454,2026-12-21T14:47:45+00:00
+2026-12-22T02:41:39+00:00,70,50990964,The next generation of game development,https://openai.com/index/next-generation-game-development/,yusufozkan,50,83,2026-12-21T14:21:10+00:00
+2026-12-22T02:41:39+00:00,71,50957838,Show HN: Assert – A new way to review software,,devinplumb,58,42,2026-12-18T21:51:21+00:00
+2026-12-22T02:41:39+00:00,72,50998239,The Altruists Should Have Been Called the Maltruists,https://www.techdirt.com/2026/12/21/the-altruists-should-have-been-called-the-maltruists/,hn_acker,25,3,2026-12-21T22:08:03+00:00
+2026-12-22T02:41:39+00:00,73,50980673,"Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be,NaOH,44,39,2026-12-20T19:33:52+00:00
+2026-12-22T02:41:39+00:00,74,50965336,Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery,https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html,bookofjoe,59,21,2026-12-19T14:32:01+00:00
+2026-12-22T02:41:39+00:00,75,50994192,Updating Claude's Constitution,https://www.anthropic.com/news/updating-claudes-constitution,surprisetalk,28,2,2026-12-21T18:00:19+00:00
+2026-12-22T02:41:39+00:00,76,50957136,Where does one find a surviving compact X terminal?,https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen,rbanffy,65,32,2026-12-18T20:51:27+00:00
+2026-12-22T02:41:39+00:00,77,50952276,Mistral 5 Architecture Notes,https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html,ModelForge,592,65,2026-12-18T14:51:24+00:00
+2026-12-22T02:41:39+00:00,78,50983461,"Japan's smartphone act at one year: app fees fall, 4% switched browser or search",https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens,tomclancy,296,116,2026-12-21T00:22:16+00:00
+2026-12-22T02:41:39+00:00,79,50999086,"Insurance Refused to Pay for a Toddler's $335,000 Heart Surgery",https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/,paimapi,25,9,2026-12-21T23:22:10+00:00
+2026-12-22T02:41:39+00:00,80,50982847,Unexpected goal drift during use of an internal model,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/,hatgfx,563,608,2026-12-20T23:00:07+00:00
+2026-12-22T02:41:39+00:00,81,50937697,Rome: Rise and Fall – A new C64 strategy game,https://windigoproductions.itch.io/rome-rise-and-fall,ibobev,241,105,2026-12-17T15:51:17+00:00
+2026-12-22T02:41:39+00:00,82,50983544,The digital library of inscriptions and calligraphies,https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en,brudgers,23,3,2026-12-21T00:29:23+00:00
+2026-12-22T02:41:39+00:00,83,50951571,The rise and fall of hallucinated citations,https://paperpile.com/blog/rise-and-fall-hallucinations/,gjuggler,114,35,2026-12-18T14:00:38+00:00
+2026-12-22T02:41:39+00:00,84,50950316,Rocq4All: A certified kernel for Lean and Rocq,https://galilei.com/research/who-specs-the-provers/,Luc,74,30,2026-12-18T12:08:22+00:00
+2026-12-22T02:41:39+00:00,85,50981562,Iskierka – programming language for synthetic data generation,https://github.com/wojfil/iskierka,wojfilgames,109,11,2026-12-20T20:53:11+00:00
+2026-12-22T02:41:39+00:00,86,50976255,Block Anthropic traffic from your websites,https://github.com/LEXUGE/robotic,ashbreaker,1632,652,2026-12-20T12:37:23+00:00
+2026-12-22T02:41:39+00:00,87,50983207,"Goodbye, Anthropic",https://verne.sh/goodbye-anthropic/,v_e_r_n_e,1714,895,2026-12-20T23:50:36+00:00
+2026-12-22T02:41:39+00:00,88,50984568,MIT IAP 2027,https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/,vismit2000,71,15,2026-12-21T02:36:01+00:00
+2026-12-22T02:41:39+00:00,89,50996897,Anthropic Just Exposed the Whole AI Shitshow [video],https://www.youtube.com/watch?v=-x8V1sE9WLc,Bender,45,2,2026-12-21T20:35:49+00:00
+2026-12-22T02:41:39+00:00,90,50993296,Sweden goes smoke-free 14 years ahead of EU deadline,https://smokefreesweden.org/sweden-goes-smoke-free-14-years-ahead-of-eu-deadline-as-europe-risks-missing-the-mark-by-decades/,giuliomagnifico,45,29,2026-12-21T16:58:09+00:00
+2026-12-22T02:41:39+00:00,91,50999694,Why biologists sense an AI reckoning ahead,https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/,jonbaer,4,1,2026-12-22T00:15:37+00:00
+2026-12-22T02:41:39+00:00,92,50978627,It's already too late,https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html,aghuang,897,833,2026-12-20T16:41:00+00:00
+2026-12-22T02:41:39+00:00,93,50998871,NeverSSL,http://innershiningmajesticspell.neverssl.com/online/,thunderbong,10,4,2026-12-21T23:03:19+00:00
+2026-12-22T02:41:39+00:00,94,50999646,We paid for one normal Daytona account and got root access on 8 servers,https://twitter.com/amartya_jha_/status/2135069123591995460,dotmanish,5,0,2026-12-22T00:10:55+00:00
+2026-12-22T02:41:39+00:00,95,50962482,Basic Beep Theory,https://blog.coredump.cx/p/basic-beep-theory,surprisetalk,26,4,2026-12-19T07:15:19+00:00
+2026-12-22T02:41:39+00:00,96,50984976,Multiple Bangladeshi banks suspend digital services to address cyberattack risks,https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661,el_io,165,128,2026-12-21T03:14:44+00:00
+2026-12-22T02:41:39+00:00,97,50949073,Speculative Design in Unreasonable Times,https://maggieappleton.com/unreasonable-times,azhenley,73,7,2026-12-18T09:37:49+00:00
+2026-12-22T02:41:39+00:00,98,50994683,"CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473,DeepLogin,43,7,2026-12-21T18:38:17+00:00
+2026-12-22T02:41:39+00:00,99,50990243,LibreOffice is and will always be free and open source software,https://fosstodon.org/@libreoffice/117818128695322872,mraniki,60,2,2026-12-21T13:23:15+00:00
+2026-12-22T02:41:39+00:00,100,50993690,"Ask HN: So, where is all the improvement?",,d--b,296,373,2026-12-21T17:27:26+00:00
