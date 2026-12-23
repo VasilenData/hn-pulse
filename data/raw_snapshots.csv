@@ -17151,3 +17151,103 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-22T19:22:02+00:00,98,50950740,The Resurrection of StaLIn,http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt,frostbyte7,39,31,2026-12-18T12:51:37+00:00
 2026-12-22T19:22:02+00:00,99,50959836,A shallow dive into formal verification,https://vitalik.eth.link/general/2026/05/18/fv.html,gurjeet,87,15,2026-12-19T00:45:48+00:00
 2026-12-22T19:22:02+00:00,100,51004322,Evidence of silent model routing shifts in Claude,https://github.com/Francesco149/claude-routing-watch,gtirloni,8,0,2026-12-22T10:05:40+00:00
+2026-12-23T01:25:58+00:00,1,51012156,Starship Caught,https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt,iamronaldo,969,551,2026-12-22T19:46:26+00:00
+2026-12-23T01:25:58+00:00,2,51008888,Tell HN: Upvote interesting stories on /newest,,surprisetalk,447,53,2026-12-22T16:16:01+00:00
+2026-12-23T01:25:58+00:00,3,51008586,Mistral Discovery: Frontier AI in the hands of scientists,https://mistral.ai/news/mistral-discovery/,notfried,1285,260,2026-12-22T15:58:09+00:00
+2026-12-23T01:25:58+00:00,4,51012951,"OpenRouter Introduces ""Verified ZDR""",https://openrouter.ai/blog/announcements/verified-zdr/,Seattle3503,332,149,2026-12-22T20:33:31+00:00
+2026-12-23T01:25:58+00:00,5,51016173,A woman who mapped the moon,https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/,unpredict,42,1,2026-12-23T00:08:06+00:00
+2026-12-23T01:25:58+00:00,6,51014479,Mistral launching new Max-Tier: $1.8k in Vibe usage,https://mistral.ai/pricing/,perks_12,135,33,2026-12-22T22:02:33+00:00
+2026-12-23T01:25:58+00:00,7,50998293,New York governor vetoes threat to the open web,https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web,hn_acker,281,66,2026-12-21T22:11:36+00:00
+2026-12-23T01:25:58+00:00,8,51016411,Cloudflare's Responsible AI page stops saying they don't train LLMs on your data,,brushfoot,69,6,2026-12-23T00:28:03+00:00
+2026-12-23T01:25:58+00:00,9,51016339,letting go of an identity,https://jaronpate.com/writing/2026/letting-go,jaronp,35,23,2026-12-23T00:22:09+00:00
+2026-12-23T01:25:58+00:00,10,51013015,The Blood programming language,https://github.com/anomalyco/blood,closetheloopdev,309,154,2026-12-22T20:37:35+00:00
+2026-12-23T01:25:58+00:00,11,51012173,Google got Gemini back to the frontier,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/,xnx,237,89,2026-12-22T19:47:35+00:00
+2026-12-23T01:25:58+00:00,12,51015197,VioletOS: Smartphone operating system built on the seL4 microkernel,https://tellviolet.com/,ENadyr,67,22,2026-12-22T22:48:24+00:00
+2026-12-23T01:25:58+00:00,13,51016158,"I love you, William Morris",https://www.deadlanguagesociety.com/p/i-love-you-william-morris,flimp,20,2,2026-12-23T00:06:52+00:00
+2026-12-23T01:25:58+00:00,14,51006486,Linux on Apple Silicon M1-M6,https://aurorasilicon.org/,jgoyvaerts,746,629,2026-12-22T13:38:26+00:00
+2026-12-23T01:25:58+00:00,15,51015090,An update on OpenAI's approach to safety cases,https://openai.com/index/openai-safety-cases-update/,Philpax,45,10,2026-12-22T22:40:46+00:00
+2026-12-23T01:25:58+00:00,16,51008021,Ask HN: Best book you read in 2026?,,Insanity,206,326,2026-12-22T15:24:53+00:00
+2026-12-23T01:25:58+00:00,17,51015022,Forgejo source repository compromised by disgruntled contributor,https://social.anoxinon.de/@Codeberg/117831508891479730,erulabs,36,4,2026-12-22T22:36:08+00:00
+2026-12-23T01:25:58+00:00,18,51006911,Endometriosis: A cancer-like phenomenon,https://www.intechopen.com/chapters/1241764,Topfi,489,164,2026-12-22T14:08:25+00:00
+2026-12-23T01:25:58+00:00,19,51016262,What made Bell Labs special? (2012) [pdf],https://sites.stat.columbia.edu/gelman/research/published/bell.pdf,peter_d_sherman,14,10,2026-12-23T00:16:32+00:00
+2026-12-23T01:25:58+00:00,20,51012335,Anthropic's Crypto-Notes,https://github.com/anthropics/crypto-notes,madars,147,62,2026-12-22T19:56:29+00:00
+2026-12-23T01:25:58+00:00,21,51014069,BOOX Picco,https://shop.boox.com/products/picco,tosh,56,44,2026-12-22T21:37:04+00:00
+2026-12-23T01:25:58+00:00,22,50991571,Show HN: DuoInput – share one keyboard and mouse between Mac and Windows,https://github.com/Eginn-33/DuoInput,Eginn-33,8,1,2026-12-21T15:01:32+00:00
+2026-12-23T01:25:58+00:00,23,51012902,My challenge to everyone making TLA+ model checkers,https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/,angry_octet,81,10,2026-12-22T20:30:35+00:00
+2026-12-23T01:25:58+00:00,24,51002402,"Melbourne, One Tram Stop at a Time",https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/,HermanMartinus,44,6,2026-12-22T06:00:29+00:00
+2026-12-23T01:25:58+00:00,25,51005157,Bosch launches official heat pump APIs for local and remote access,https://developer.bosch-homecomfortgroup.com/,n03dic0de3,468,245,2026-12-22T11:36:06+00:00
+2026-12-23T01:25:58+00:00,26,50994869,Curved-space VR rendering using flat-space game engines,https://jcgt.org/published/0015/02/05/,ibobev,13,2,2026-12-21T18:48:22+00:00
+2026-12-23T01:25:58+00:00,27,51015578,"Insectothopter, a tiny robot from the 70s by the CIA",https://www.cia.gov/legacy/museum/artifact/insectothopter/,asxndu,25,10,2026-12-22T23:19:13+00:00
+2026-12-23T01:25:58+00:00,28,51000559,Bike Around NYC,https://bikenyc.netlify.app/,madars,144,44,2026-12-22T01:48:30+00:00
+2026-12-23T01:25:58+00:00,29,51015316,Web images leak private information,https://johnaugust.com/2026/web-images-quietly-leak-private-information,ingve,29,8,2026-12-22T22:58:55+00:00
+2026-12-23T01:25:58+00:00,30,51013783,Making AI represent knowledge more accurately using less space,https://arxiv.org/abs/2612.32595,velmu,55,9,2026-12-22T21:20:14+00:00
+2026-12-23T01:25:58+00:00,31,51011848,I do not consent to be governed by AI corporations,https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/,colingauvin,380,174,2026-12-22T19:28:08+00:00
+2026-12-23T01:25:58+00:00,32,51010557,"Anthropic is speedrunning the ""trust"" problem",,bennydog224,281,156,2026-12-22T18:00:00+00:00
+2026-12-23T01:25:58+00:00,33,51009503,You probably want to train your own decision model,https://www.gradiated.com/library/train-your-own-decision-model/,joshsny,160,37,2026-12-22T16:53:20+00:00
+2026-12-23T01:25:58+00:00,34,50975459,Ruby 4.1 is the most memory efficient version of Ruby,https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/,ksec,198,114,2026-12-20T10:44:30+00:00
+2026-12-23T01:25:58+00:00,35,51014113,Post-Millennium Problems,https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/,u1hcw9nx,40,24,2026-12-22T21:39:26+00:00
+2026-12-23T01:25:58+00:00,36,51015477,"The job market in software infrastructure, 2026",https://theconsensus.dev/p/2026/12/20/the-job-market-in-software-infrastructure.html,zdw,11,0,2026-12-22T23:12:19+00:00
+2026-12-23T01:25:58+00:00,37,51002442,Claude won't finish an XSS audit on my own website without “Defense Access”,https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27,hoodied,1679,510,2026-12-22T06:05:14+00:00
+2026-12-23T01:25:58+00:00,38,51013634,BookedOS: Community Driven Android E-Ink Experience,https://bookedos.dev/,tosh,43,12,2026-12-22T21:10:59+00:00
+2026-12-23T01:25:58+00:00,39,51001305,Can an indoor antenna hear shooting stars?,https://eirvane.com/meteores/en/,kristianpaul,60,7,2026-12-22T03:17:04+00:00
+2026-12-23T01:25:58+00:00,40,50995450,Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno,https://github.com/Prestical/BreadPilot,prest,12,0,2026-12-21T19:21:41+00:00
+2026-12-23T01:25:58+00:00,41,51006467,OpenWrt 25.12.7 fixes critical vulnerability,https://lwn.net/Articles/1115634/,trelane,158,82,2026-12-22T13:37:05+00:00
+2026-12-23T01:25:58+00:00,42,51009951,Claude Opus 5.6 requires data retention by default,https://claude.com/changelog/claude-opus-5-6-data-retention,borisjabes,620,266,2026-12-22T17:21:32+00:00
+2026-12-23T01:25:58+00:00,43,51002896,Ask HN: Where did you move to from Claude Code,,fnoef,1269,523,2026-12-22T07:21:28+00:00
+2026-12-23T01:25:58+00:00,44,50983819,Chicago's last manual public elevators retire,https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/,toomuchtodo,54,21,2026-12-21T01:00:39+00:00
+2026-12-23T01:25:58+00:00,45,51016073,Show HN: Libraries.ink – a home for the books you own,https://libraries.ink,samcgraw,5,1,2026-12-23T00:00:14+00:00
+2026-12-23T01:25:58+00:00,46,51015097,"""I Know Better Than You"": Evaluating Silent Instruction Overrides Across 15 LLMs",https://arxiv.org/abs/2612.03914,severine,14,1,2026-12-22T22:41:02+00:00
+2026-12-23T01:25:58+00:00,47,51015976,Chaff Bugs: Deterring Attackers by Making Software Buggier,https://arxiv.org/abs/1808.00659,jerlendds,5,1,2026-12-22T23:50:53+00:00
+2026-12-23T01:25:58+00:00,48,50999227,“I can't give you that tokenizer”,https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1,ubutler,2823,779,2026-12-21T23:34:20+00:00
+2026-12-23T01:25:58+00:00,49,50980673,"Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be,NaOH,56,42,2026-12-20T19:33:52+00:00
+2026-12-23T01:25:58+00:00,50,51009012,W3C Security incident of 19–20 December 2026,https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/,mooreds,74,13,2026-12-22T16:23:26+00:00
+2026-12-23T01:25:58+00:00,51,51011417,"Show HN: Lone Lisp, a Freestanding Lisp for Linux",https://github.com/lone-lang/lone,matheusmoreira,40,11,2026-12-22T18:58:47+00:00
+2026-12-23T01:25:58+00:00,52,50988579,Simulated Violin,https://www.virtu.is/p/simulated-violin,chaosprint,233,49,2026-12-21T10:33:00+00:00
+2026-12-23T01:25:58+00:00,53,51010356,Show HN: Walk through Apple's first office,https://www.designshippers.com/apple/#walk,krm01,49,6,2026-12-22T17:47:17+00:00
+2026-12-23T01:25:58+00:00,54,51010756,Ask HN: Are you going to stop using Claude at work?,,iamdamian,478,479,2026-12-22T18:13:58+00:00
+2026-12-23T01:25:58+00:00,55,51015234,Turning my reMarkable into a living planner,https://www.johnmaguire.me/blog/live-updating-remarkable-planner/,radlad,17,1,2026-12-22T22:51:03+00:00
+2026-12-23T01:25:58+00:00,56,50991524,Quantifier Elimination,https://www.strandmark.net/noquant.html,petters,83,14,2026-12-21T14:58:50+00:00
+2026-12-23T01:25:58+00:00,57,51014753,Mental frameworks I've given up,https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/,garrisonj,23,13,2026-12-22T22:20:45+00:00
+2026-12-23T01:25:58+00:00,58,51002321,A simple shot shows promise to reverse osteoarthritis within weeks,https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks,thelastgallon,275,70,2026-12-22T05:48:35+00:00
+2026-12-23T01:25:58+00:00,59,51010129,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown,https://github.com/mr-karan/paraph,mr-karan,57,9,2026-12-22T17:33:23+00:00
+2026-12-23T01:25:58+00:00,60,50977947,Finders Keepers,https://magazine.atavist.com/2026/finders-keepers-steamboat-arabia,wallflower,12,0,2026-12-20T15:32:38+00:00
+2026-12-23T01:25:58+00:00,61,51000839,DeepSeek prices may be causing Anthropic to influence government regulations,https://mutable.cc/blog/deepseek-is-crushing-anthropic/,0xbadcafebee,1184,627,2026-12-22T02:18:16+00:00
+2026-12-23T01:25:58+00:00,62,51015424,Show HN: Dead-simple tech support for your parents,https://github.com/cyranohelp/cyrano,pscanf,9,0,2026-12-22T23:08:23+00:00
+2026-12-23T01:25:58+00:00,63,51016703,Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron,https://research.nvidia.com/labs/nemotron/dory2.0/,qainsights,10,0,2026-12-23T00:55:07+00:00
+2026-12-23T01:25:58+00:00,64,51008514,Show HN: Native macOS Immich App,https://semblense.ricobeck.de,ricobecks,85,23,2026-12-22T15:53:08+00:00
+2026-12-23T01:25:58+00:00,65,51016643,"„Do not use Opus 5.6 for science""",https://www.reddit.com/r/Anthropic/comments/1yqny7n/do_not_use_opus_56_for_science/,dgellow,9,0,2026-12-23T00:49:11+00:00
+2026-12-23T01:25:58+00:00,66,51015455,Revisiting Windows NT circa April 1991,https://www.pcjs.org/blog/2026/12/21/,ingve,16,0,2026-12-22T23:10:58+00:00
+2026-12-23T01:25:58+00:00,67,50989780,Expanding proc macros without executing them,https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/,lukastyrychtr,16,3,2026-12-21T12:39:59+00:00
+2026-12-23T01:25:58+00:00,68,51001011,A map of almost 40k places in the US that have been renamed,https://www.beautifulpublicdata.com/places-renamed/,jonathanmkeegan,112,139,2026-12-22T02:39:45+00:00
+2026-12-23T01:25:58+00:00,69,51013492,Write 0 to 9. The Al guesses which country or region you are from,https://numbers.hitorikoubou.com/,RestartKernel,14,28,2026-12-22T21:03:34+00:00
+2026-12-23T01:25:58+00:00,70,50978369,"Typeface choice affects how quickly, accurately drivers read in-car screens",https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/,nate,43,22,2026-12-20T16:13:00+00:00
+2026-12-23T01:25:58+00:00,71,51015683,Looking for Mars 6,https://mackgrenfell.com/writing/mars-6,mektrik,5,0,2026-12-22T23:27:45+00:00
+2026-12-23T01:25:58+00:00,72,51012890,Oracles Are All You Need,https://pbdeuchler.github.io/posts/oracles-are-all-you-need/,hellerve,13,0,2026-12-22T20:30:15+00:00
+2026-12-23T01:25:58+00:00,73,51012866,INTELLECT-5-mini: Automating Pretraining Research,https://www.primeintellect.ai/pretraining,Philpax,14,0,2026-12-22T20:29:00+00:00
+2026-12-23T01:25:58+00:00,74,51002999,ASML Statement on Match Act,https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act,felipevb,180,185,2026-12-22T07:36:41+00:00
+2026-12-23T01:25:58+00:00,75,51014987,"Breaking Agent Sandboxes, Layer by Layer",https://blog.verina.io/agent-sandbox-layers/,matt_d,4,0,2026-12-22T22:34:13+00:00
+2026-12-23T01:25:58+00:00,76,51013474,AI is worse for the climate than previously known,https://skepticalscience.com/ai-worse-for-climate.html,lurtbancaster,220,147,2026-12-22T21:02:33+00:00
+2026-12-23T01:25:58+00:00,77,51013352,"Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children,mo7061,56,0,2026-12-22T20:56:14+00:00
+2026-12-23T01:25:58+00:00,78,51015529,Making Sid Music: Adding a C64 Tune to My Christmas Game,https://retrogamecoders.com/making-sid-music/,ibobev,5,0,2026-12-22T23:15:46+00:00
+2026-12-23T01:25:58+00:00,79,51000756,Kimi K3.2 Flash,https://www.kimi.ai/blog/kimi-k3-2-flash,tocariimaa,890,174,2026-12-22T02:10:43+00:00
+2026-12-23T01:25:58+00:00,80,51014579,"A Nut-less Monkey Could Do Your Job – Rebuttal to ""A.I. will empower us at work""",https://oureconomydoesntwork.substack.com/p/a-nut-less-monkey-could-do-your-job,econdoesntwork,32,3,2026-12-22T22:08:14+00:00
+2026-12-23T01:25:58+00:00,81,51002970,Zotero 11,https://www.zotero.org/blog/zotero-11/,y1zhou,200,23,2026-12-22T07:32:58+00:00
+2026-12-23T01:25:58+00:00,82,51006898,Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control,https://apollo.rokas.dev/,prototo3,66,35,2026-12-22T14:07:34+00:00
+2026-12-23T01:25:58+00:00,83,51004044,"Ask HN: Any way we could have an additional, non-AI frontpage?",,pif,1250,552,2026-12-22T09:36:14+00:00
+2026-12-23T01:25:58+00:00,84,51004507,A Little Gift: Inboxctl,https://xlii.space/eng/little-gift-inboxctl/,xlii,132,52,2026-12-22T10:27:33+00:00
+2026-12-23T01:25:58+00:00,85,51010736,"Cyberattack forces Japan's Suntory to halt alcohol, food shipments",https://japannews.yomiuri.co.jp/business/companies/20261211-363556/,mushstory,131,42,2026-12-22T18:13:00+00:00
+2026-12-23T01:25:58+00:00,86,51015382,"Delivering Almost 2EB of GTA VI, Akamai Stats",https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch,fcq,5,1,2026-12-22T23:03:56+00:00
+2026-12-23T01:25:58+00:00,87,51014430,U.S. Chips Powered Iranian Drones That Attacked American Forces,https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html,mikelgan,28,3,2026-12-22T21:59:47+00:00
+2026-12-23T01:25:58+00:00,88,50995718,Opus 5.6 and Sonnet 5.6,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,_hmj,1284,1381,2026-12-21T19:36:02+00:00
+2026-12-23T01:25:58+00:00,89,50970088,The Sword Polisher Who Chooses Not to Finish,https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish,bookofjoe,71,20,2026-12-19T20:58:31+00:00
+2026-12-23T01:25:58+00:00,90,51006769,Why Tonga Is Betting on Underwater Volcano Power,https://spectrum.ieee.org/tonga-offshore-geothermal,Brotikset,37,4,2026-12-22T13:59:05+00:00
+2026-12-23T01:25:58+00:00,91,50989360,I'm in Love with the Logo,https://hitogata.neocities.org/Logo,surprisetalk,111,42,2026-12-21T12:00:13+00:00
+2026-12-23T01:25:58+00:00,92,51005287,A Language Model Built by Hand,https://www.vals.ai/research/hand-built-language-model,bearbin,94,33,2026-12-22T11:50:33+00:00
+2026-12-23T01:25:58+00:00,93,51010508,"Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",https://www.garygitton.com/notes/rattle-lineage-audit,garygitton,232,93,2026-12-22T17:56:45+00:00
+2026-12-23T01:25:58+00:00,94,50999634,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",https://simonwillison.net/2026/Dec/21/claude-5-6/,acossta,702,111,2026-12-22T00:09:39+00:00
+2026-12-23T01:25:58+00:00,95,51016326,Oxc React Compiler to be released as the official React Compiler,https://twitter.com/reactjs/status/2135489899654517127,mlex,5,0,2026-12-23T00:21:27+00:00
+2026-12-23T01:25:58+00:00,96,51012824,Anthropic makes data retention mandatory on all Claude plans,https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models,spwa4,27,1,2026-12-22T20:26:33+00:00
+2026-12-23T01:25:58+00:00,97,51016225,"ChatGPT Codex accounts rerouting to ""GPT-6.2-Astra-degrade2-luna"" (GPT 5.6 Luna)",https://twitter.com/hoticc/status/2135187140397130235/photo/1,r3muxd,7,1,2026-12-23T00:13:06+00:00
+2026-12-23T01:25:58+00:00,98,51009572,Show HN: Counting tree rotations without rotating the tree,https://enesunal.github.io/19states/,enesunal,16,1,2026-12-22T16:57:38+00:00
+2026-12-23T01:25:58+00:00,99,51005488,Ask HN: Who is still coding and why?,,erlich,39,59,2026-12-22T12:07:06+00:00
+2026-12-23T01:25:58+00:00,100,51014633,"Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",https://silkcompute.com/,mococa,22,1,2026-12-22T22:12:15+00:00
