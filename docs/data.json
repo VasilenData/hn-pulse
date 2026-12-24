@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:50:55+00:00",
+ "generated_at": "2026-12-24T10:27:15+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -395,10 +395,10 @@
   },
   {
    "day": "2026-12-24",
-   "snapshots": 2,
-   "distinct_stories": 116,
-   "avg_score": 299.2,
-   "avg_comments": 124.3
+   "snapshots": 3,
+   "distinct_stories": 123,
+   "avg_score": 303.7,
+   "avg_comments": 127.3
   }
  ],
  "mart_top_domains": [
@@ -406,13 +406,13 @@
    "domain": "github.com",
    "stories": 468,
    "avg_peak_score": 158.0,
-   "total_comments": 29472
+   "total_comments": 29487
   },
   {
    "domain": "twitter.com",
-   "stories": 134,
-   "avg_peak_score": 194.6,
-   "total_comments": 15313
+   "stories": 135,
+   "avg_peak_score": 193.3,
+   "total_comments": 15318
   },
   {
    "domain": "theguardian.com",
@@ -430,7 +430,7 @@
    "domain": "nytimes.com",
    "stories": 62,
    "avg_peak_score": 165.4,
-   "total_comments": 4838
+   "total_comments": 4839
   },
   {
    "domain": "arxiv.org",
@@ -453,8 +453,8 @@
   {
    "domain": "openai.com",
    "stories": 36,
-   "avg_peak_score": 346.3,
-   "total_comments": 8918
+   "avg_peak_score": 347.2,
+   "total_comments": 8944
   },
   {
    "domain": "bbc.com",
@@ -497,17 +497,17 @@
   {
    "posted_hour_utc": 0,
    "stories": 225,
-   "avg_peak_score": 137.0
+   "avg_peak_score": 137.5
   },
   {
    "posted_hour_utc": 1,
    "stories": 178,
-   "avg_peak_score": 139.3
+   "avg_peak_score": 139.4
   },
   {
    "posted_hour_utc": 2,
    "stories": 163,
-   "avg_peak_score": 146.2
+   "avg_peak_score": 146.5
   },
   {
    "posted_hour_utc": 3,
@@ -516,33 +516,33 @@
   },
   {
    "posted_hour_utc": 4,
-   "stories": 154,
-   "avg_peak_score": 122.1
+   "stories": 155,
+   "avg_peak_score": 121.4
   },
   {
    "posted_hour_utc": 5,
    "stories": 148,
-   "avg_peak_score": 117.2
+   "avg_peak_score": 117.4
   },
   {
    "posted_hour_utc": 6,
    "stories": 103,
-   "avg_peak_score": 158.2
+   "avg_peak_score": 160.3
   },
   {
    "posted_hour_utc": 7,
-   "stories": 110,
-   "avg_peak_score": 175.5
+   "stories": 112,
+   "avg_peak_score": 172.9
   },
   {
    "posted_hour_utc": 8,
-   "stories": 121,
-   "avg_peak_score": 175.3
+   "stories": 122,
+   "avg_peak_score": 174.1
   },
   {
    "posted_hour_utc": 9,
-   "stories": 130,
-   "avg_peak_score": 161.9
+   "stories": 131,
+   "avg_peak_score": 160.7
   },
   {
    "posted_hour_utc": 10,
@@ -562,57 +562,57 @@
   {
    "posted_hour_utc": 13,
    "stories": 253,
-   "avg_peak_score": 181.8
+   "avg_peak_score": 181.9
   },
   {
    "posted_hour_utc": 14,
    "stories": 376,
-   "avg_peak_score": 187.7
+   "avg_peak_score": 187.8
   },
   {
    "posted_hour_utc": 15,
    "stories": 404,
-   "avg_peak_score": 166.4
+   "avg_peak_score": 166.5
   },
   {
    "posted_hour_utc": 16,
-   "stories": 364,
-   "avg_peak_score": 175.3
+   "stories": 365,
+   "avg_peak_score": 174.9
   },
   {
    "posted_hour_utc": 17,
    "stories": 408,
-   "avg_peak_score": 184.6
+   "avg_peak_score": 185.0
   },
   {
    "posted_hour_utc": 18,
    "stories": 409,
-   "avg_peak_score": 197.0
+   "avg_peak_score": 197.1
   },
   {
    "posted_hour_utc": 19,
    "stories": 364,
-   "avg_peak_score": 177.2
+   "avg_peak_score": 177.4
   },
   {
    "posted_hour_utc": 20,
    "stories": 362,
-   "avg_peak_score": 129.3
+   "avg_peak_score": 129.6
   },
   {
    "posted_hour_utc": 21,
-   "stories": 344,
-   "avg_peak_score": 161.4
+   "stories": 345,
+   "avg_peak_score": 161.1
   },
   {
    "posted_hour_utc": 22,
    "stories": 300,
-   "avg_peak_score": 119.8
+   "avg_peak_score": 119.9
   },
   {
    "posted_hour_utc": 23,
    "stories": 254,
-   "avg_peak_score": 167.4
+   "avg_peak_score": 168.0
   }
  ],
  "mart_front_page_now": [
@@ -621,300 +621,300 @@
    "story_id": 51033885,
    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
    "domain": "fermionresearch.com",
-   "score": 130,
-   "comments": 21,
+   "score": 333,
+   "comments": 145,
    "author": "thrtythreeforty",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 2,
    "story_id": 51025885,
    "title": "Shellvetica",
    "domain": "eieio.games",
-   "score": 1069,
-   "comments": 147,
+   "score": 1130,
+   "comments": 153,
    "author": "samwho",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 3,
    "story_id": 50999769,
    "title": "We are entering the software singularity",
    "domain": "borischerny.com",
-   "score": 645,
-   "comments": 921,
+   "score": 722,
+   "comments": 1032,
    "author": "carnevalem",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 4,
-   "story_id": 51010247,
-   "title": "The PalmPilot was a software wonderland\u2013no app store required",
-   "domain": "fastcompany.com",
-   "score": 116,
-   "comments": 69,
-   "author": "rbanffy",
-   "snapshot_at": "2026-12-24T07:50:48"
-  },
-  {
-   "rank": 5,
    "story_id": 51011477,
    "title": "New Inkling Interaction Model",
    "domain": "thinkingmachines.ai",
-   "score": 31,
-   "comments": 4,
+   "score": 81,
+   "comments": 11,
    "author": "maxall4",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
+  },
+  {
+   "rank": 5,
+   "story_id": 51010247,
+   "title": "The PalmPilot was a software wonderland\u2013no app store required",
+   "domain": "fastcompany.com",
+   "score": 157,
+   "comments": 100,
+   "author": "rbanffy",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 6,
-   "story_id": 51030851,
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "domain": "devin.ai",
-   "score": 287,
-   "comments": 96,
-   "author": "gmays",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51034783,
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "domain": "community.smartthings.com",
+   "score": 24,
+   "comments": 7,
+   "author": "mnkypete",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 7,
-   "story_id": 51030873,
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "domain": "micjm.com",
-   "score": 416,
-   "comments": 214,
-   "author": "seizethecheese",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51030851,
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "domain": "devin.ai",
+   "score": 351,
+   "comments": 121,
+   "author": "gmays",
+   "snapshot_at": "2026-12-24T10:27:09"
+  },
+  {
+   "rank": 8,
+   "story_id": 51014394,
+   "title": "Ugly (But Fast) Dot Product",
+   "domain": "fedemagnani.github.io",
+   "score": 45,
+   "comments": 5,
+   "author": "goshtasb",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 9,
-   "story_id": 51026332,
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "domain": "adriankrebs.ch",
-   "score": 419,
-   "comments": 193,
-   "author": "hubraumhugo",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51030873,
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "domain": "micjm.com",
+   "score": 475,
+   "comments": 238,
+   "author": "seizethecheese",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 10,
-   "story_id": 51032133,
-   "title": "A sonnet for another machine",
-   "domain": "openai.com",
-   "score": 346,
-   "comments": 353,
-   "author": "frabjoused",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51026332,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "domain": "adriankrebs.ch",
+   "score": 442,
+   "comments": 200,
+   "author": "hubraumhugo",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 11,
    "story_id": 51016384,
    "title": "ChromaType: Syntax Highlighting Baked into the Font",
    "domain": "paulirish.github.io",
-   "score": 35,
-   "comments": 5,
+   "score": 63,
+   "comments": 7,
    "author": "paulirish",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 12,
-   "story_id": 51029028,
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "domain": "jamanetwork.com",
-   "score": 196,
-   "comments": 106,
-   "author": "pavel_lishin",
-   "snapshot_at": "2026-12-24T07:50:48"
-  },
-  {
-   "rank": 13,
-   "story_id": 51031812,
-   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-   "domain": "news.ycombinator.com",
-   "score": 128,
-   "comments": 52,
-   "author": "nojs",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51034426,
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "domain": "science.org",
+   "score": 28,
+   "comments": 7,
+   "author": "400thecat",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 14,
-   "story_id": 51007596,
-   "title": "Coloring Call Stacks",
-   "domain": "kammerdienerb.github.io",
-   "score": 25,
-   "comments": 2,
-   "author": "kammerdiener",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51032133,
+   "title": "A sonnet for another machine",
+   "domain": "openai.com",
+   "score": 381,
+   "comments": 379,
+   "author": "frabjoused",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 15,
    "story_id": 51025260,
    "title": "Beating optimized CUDA with ordinary Rust",
    "domain": "vectorware.com",
-   "score": 347,
-   "comments": 130,
+   "score": 366,
+   "comments": 143,
    "author": "solaarphunk",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 16,
-   "story_id": 51028780,
-   "title": "Paged Out Issue #10 [pdf]",
-   "domain": "pagedout.institute",
-   "score": 213,
-   "comments": 14,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51029028,
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "domain": "jamanetwork.com",
+   "score": 215,
+   "comments": 116,
+   "author": "pavel_lishin",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 17,
-   "story_id": 51028871,
-   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-   "domain": "hippocraticpost.com",
-   "score": 117,
-   "comments": 40,
-   "author": "PaulHoule",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51028780,
+   "title": "Paged Out Issue #10 [pdf]",
+   "domain": "pagedout.institute",
+   "score": 236,
+   "comments": 17,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 18,
-   "story_id": 51028154,
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "domain": "righto.com",
-   "score": 167,
-   "comments": 41,
-   "author": "hasheddan",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51031812,
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "domain": "news.ycombinator.com",
+   "score": 159,
+   "comments": 74,
+   "author": "nojs",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 19,
-   "story_id": 51033607,
-   "title": "Did OpenAI just ban Codex from composing music through code?",
-   "domain": "reddit.com",
-   "score": 79,
-   "comments": 36,
-   "author": "yawnxyz",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51028154,
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "domain": "righto.com",
+   "score": 183,
+   "comments": 44,
+   "author": "hasheddan",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 20,
-   "story_id": 51028083,
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "domain": "e2b.dev",
-   "score": 160,
-   "comments": 77,
-   "author": "rtam07",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51028871,
+   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+   "domain": "hippocraticpost.com",
+   "score": 128,
+   "comments": 46,
+   "author": "PaulHoule",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 21,
-   "story_id": 51029680,
-   "title": "The Tragedy of WebRTC",
-   "domain": "pion.ly",
-   "score": 117,
-   "comments": 43,
-   "author": "Sean-Der",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51007596,
+   "title": "Coloring Call Stacks",
+   "domain": "kammerdienerb.github.io",
+   "score": 42,
+   "comments": 2,
+   "author": "kammerdiener",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 22,
-   "story_id": 51028661,
-   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-   "domain": "hexagonmath.org",
-   "score": 103,
-   "comments": 17,
-   "author": "csheehan10",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51018338,
+   "title": "Phantom of Heilbronn",
+   "domain": "en.wikipedia.org",
+   "score": 18,
+   "comments": 4,
+   "author": "gradus_ad",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 23,
-   "story_id": 51010937,
-   "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-   "domain": "futhark-lang.org",
-   "score": 24,
-   "comments": 0,
-   "author": "dverlaeckt80",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51028083,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "domain": "e2b.dev",
+   "score": 171,
+   "comments": 82,
+   "author": "rtam07",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 24,
-   "story_id": 51030392,
-   "title": "Ono-Sendai Model 7",
-   "domain": "runbeyondreality.com",
-   "score": 63,
-   "comments": 28,
-   "author": "adrianhon",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51009467,
+   "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
+   "domain": "metaoptics.sg",
+   "score": 3,
+   "comments": 0,
+   "author": "ksec",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 25,
-   "story_id": 51031398,
-   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-   "domain": "nissestyrelsen.dk",
-   "score": 29,
-   "comments": 7,
-   "author": "bryanrasmussen",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51029680,
+   "title": "The Tragedy of WebRTC",
+   "domain": "pion.ly",
+   "score": 133,
+   "comments": 50,
+   "author": "Sean-Der",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 26,
-   "story_id": 51030446,
-   "title": "I Stand with ASML",
-   "domain": "lithowar.com",
-   "score": 201,
-   "comments": 182,
-   "author": "anigbrowl",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51028661,
+   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+   "domain": "hexagonmath.org",
+   "score": 113,
+   "comments": 23,
+   "author": "csheehan10",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 27,
-   "story_id": 51028620,
-   "title": "Perplexity for Engineering",
-   "domain": "perplexity.ai",
-   "score": 77,
-   "comments": 33,
-   "author": "gmays",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51033607,
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "domain": "reddit.com",
+   "score": 105,
+   "comments": 41,
+   "author": "yawnxyz",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 28,
-   "story_id": 51026488,
-   "title": "What happened to SkyMall's IP addresses?",
-   "domain": "quin.fyi",
-   "score": 165,
-   "comments": 51,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51031398,
+   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+   "domain": "nissestyrelsen.dk",
+   "score": 41,
+   "comments": 8,
+   "author": "bryanrasmussen",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 29,
    "story_id": 51019176,
    "title": "Moonshot Kimi 3.2 Flash",
    "domain": "platform.kimi.ai",
-   "score": 512,
-   "comments": 177,
+   "score": 517,
+   "comments": 180,
    "author": "ma2kx",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 30,
-   "story_id": 51007683,
-   "title": "Deterministic GPU training and inference with integers instead of floats",
-   "domain": "github.com",
-   "score": 42,
-   "comments": 10,
-   "author": "sumbry",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51026488,
+   "title": "What happened to SkyMall's IP addresses?",
+   "domain": "quin.fyi",
+   "score": 172,
+   "comments": 52,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-24T10:27:09"
   },
   {
    "rank": 31,
-   "story_id": 51019482,
-   "title": "Baldur's Gate II",
-   "domain": "filfre.net",
-   "score": 357,
-   "comments": 176,
-   "author": "doppp",
-   "snapshot_at": "2026-12-24T07:50:48"
+   "story_id": 51030392,
+   "title": "Ono-Sendai Model 7",
+   "domain": "runbeyondreality.com",
+   "score": 65,
+   "comments": 28,
+   "author": "adrianhon",
+   "snapshot_at": "2026-12-24T10:27:09"
   }
  ],
  "quality": {
@@ -931,10 +931,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 17651,
-   "fct_stories": 5847
+   "stg_snapshots": 17750,
+   "fct_stories": 5854
   },
-  "newest_snapshot_at": "2026-12-24T07:50:48+00:00",
+  "newest_snapshot_at": "2026-12-24T10:27:09+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
