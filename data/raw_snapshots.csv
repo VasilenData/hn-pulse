@@ -17551,3 +17551,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-24T01:29:53+00:00,98,51009503,You probably want to train your own decision model,https://www.gradiated.com/library/train-your-own-decision-model/,joshsny,203,46,2026-12-22T16:53:20+00:00
 2026-12-24T01:29:53+00:00,99,51007158,Show HN: A benchmark for Libc string/memory functions,https://github.com/ClickHouse/libcBench,zX41ZdbW,47,4,2026-12-22T14:25:01+00:00
 2026-12-24T01:29:53+00:00,100,51019938,Tell HN: Claude is stopping my everything,,cik,1581,708,2026-12-23T08:07:08+00:00
+2026-12-24T07:50:48+00:00,1,51033885,Neutrino-2: Frontier 26B Reasoning in 4.8 GB,https://www.fermionresearch.com/research/neutrino-2/,thrtythreeforty,130,21,2026-12-24T06:01:58+00:00
+2026-12-24T07:50:48+00:00,2,51025885,Shellvetica,https://eieio.games/shellvetica/,samwho,1069,147,2026-12-23T17:13:48+00:00
+2026-12-24T07:50:48+00:00,3,50999769,We are entering the software singularity,https://borischerny.com/ai/2026/12/21/software-singularity.html,carnevalem,645,921,2026-12-22T00:22:44+00:00
+2026-12-24T07:50:48+00:00,4,51010247,The PalmPilot was a software wonderland–no app store required,https://www.fastcompany.com/91648185/palmpilot-apps,rbanffy,116,69,2026-12-22T17:40:08+00:00
+2026-12-24T07:50:48+00:00,5,51011477,New Inkling Interaction Model,https://thinkingmachines.ai/news/inkling-interaction/,maxall4,31,4,2026-12-22T19:03:56+00:00
+2026-12-24T07:50:48+00:00,6,51030851,Neon vs. Opus: we measured what benchmarks can't tell you,https://devin.ai/blog/neon-vs-opus,gmays,287,96,2026-12-23T23:51:07+00:00
+2026-12-24T07:50:48+00:00,7,51030873,Opus 5.6 passes Opus 5.5 as most condescending model,https://micjm.com/blog/opus-5.6-most-condescending/,seizethecheese,416,214,2026-12-23T23:53:32+00:00
+2026-12-24T07:50:48+00:00,9,51026332,Show HN: Tracking HN sentiment on AI labs and their models,https://www.adriankrebs.ch/hn-lab-sentiment/,hubraumhugo,419,193,2026-12-23T17:46:50+00:00
+2026-12-24T07:50:48+00:00,10,51032133,A sonnet for another machine,https://openai.com/index/surprising-agent-behavior-in-eim1/,frabjoused,346,353,2026-12-24T02:13:48+00:00
+2026-12-24T07:50:48+00:00,11,51016384,ChromaType: Syntax Highlighting Baked into the Font,https://paulirish.github.io/chromatype/,paulirish,35,5,2026-12-23T00:25:44+00:00
+2026-12-24T07:50:48+00:00,12,51029028,DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth,https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e,pavel_lishin,196,106,2026-12-23T21:18:15+00:00
+2026-12-24T07:50:48+00:00,13,51031812,"Warn HN: Vultr server down for 3 days, support unreachable",,nojs,128,52,2026-12-24T01:38:28+00:00
+2026-12-24T07:50:48+00:00,14,51007596,Coloring Call Stacks,https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html,kammerdiener,25,2,2026-12-22T14:57:21+00:00
+2026-12-24T07:50:48+00:00,15,51025260,Beating optimized CUDA with ordinary Rust,https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/,solaarphunk,347,130,2026-12-23T16:29:20+00:00
+2026-12-24T07:50:48+00:00,16,51028780,Paged Out Issue #10 [pdf],https://pagedout.institute/download/PagedOut_010.pdf,todsacerdoti,213,14,2026-12-23T20:57:30+00:00
+2026-12-24T07:50:48+00:00,17,51028871,"Exercise does not cause atrial fibrillation in men, new research suggests",https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/,PaulHoule,117,40,2026-12-23T21:04:41+00:00
+2026-12-24T07:50:48+00:00,18,51028154,Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021),http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html,hasheddan,167,41,2026-12-23T20:02:11+00:00
+2026-12-24T07:50:48+00:00,19,51033607,Did OpenAI just ban Codex from composing music through code?,https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/,yawnxyz,79,36,2026-12-24T05:23:39+00:00
+2026-12-24T07:50:48+00:00,20,51028083,Firecracker vs. GVisor for AI Agent Sandboxes,https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes,rtam07,160,77,2026-12-23T19:56:25+00:00
+2026-12-24T07:50:48+00:00,21,51029680,The Tragedy of WebRTC,https://pion.ly/blog/the-tragedy-of-webrtc/,Sean-Der,117,43,2026-12-23T22:12:22+00:00
+2026-12-24T07:50:48+00:00,22,51028661,Integer Factorization Reduces to Finding Nash Equilibrium,https://hexagonmath.org/2612.06298v1,csheehan10,103,17,2026-12-23T20:45:35+00:00
+2026-12-24T07:50:48+00:00,23,51010937,Unflattening a singleton array to one with (2^63-1)^2 elements,https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html,dverlaeckt80,24,0,2026-12-22T18:25:40+00:00
+2026-12-24T07:50:48+00:00,24,51030392,Ono-Sendai Model 7,https://runbeyondreality.com/,adrianhon,63,28,2026-12-23T23:06:06+00:00
+2026-12-24T07:50:48+00:00,25,51031398,Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes,https://nissestyrelsen.dk/en/index.html,bryanrasmussen,29,7,2026-12-24T00:50:46+00:00
+2026-12-24T07:50:48+00:00,26,51030446,I Stand with ASML,https://lithowar.com/stand-with-asml/,anigbrowl,201,182,2026-12-23T23:10:10+00:00
+2026-12-24T07:50:48+00:00,27,51028620,Perplexity for Engineering,https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering,gmays,77,33,2026-12-23T20:41:53+00:00
+2026-12-24T07:50:48+00:00,28,51026488,What happened to SkyMall's IP addresses?,https://quin.fyi/posts/skymall.html,todsacerdoti,165,51,2026-12-23T17:58:39+00:00
+2026-12-24T07:50:48+00:00,29,51019176,Moonshot Kimi 3.2 Flash,https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart,ma2kx,512,177,2026-12-23T06:27:34+00:00
+2026-12-24T07:50:48+00:00,30,51007683,Deterministic GPU training and inference with integers instead of floats,https://github.com/dj-haley/nocklayer,sumbry,42,10,2026-12-22T15:01:42+00:00
+2026-12-24T07:50:48+00:00,31,51019482,Baldur's Gate II,https://www.filfre.net/2026/12/baldurs-gate-ii/,doppp,357,176,2026-12-23T07:10:24+00:00
+2026-12-24T07:50:48+00:00,32,51030561,DOSember 2026: Super VGA and the Edge of Yesterday,https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/,ibobev,34,2,2026-12-23T23:22:17+00:00
+2026-12-24T07:50:48+00:00,33,51027650,The Technobenedictine Way,https://longnow.org/ideas/digital-monasticism-benedict-john-last/,magoghm,99,40,2026-12-23T19:21:30+00:00
+2026-12-24T07:50:48+00:00,34,50919927,Finding Shakespeare in a Haystack,https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack,benbreen,81,3,2026-12-16T14:11:47+00:00
+2026-12-24T07:50:48+00:00,35,51029408,Ironies of Automation [pdf] (1983),https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf,mavelikara,74,6,2026-12-23T21:53:41+00:00
+2026-12-24T07:50:48+00:00,36,51028704,Ask HN: Books where one page holds what took you years to learn?,,yoda7marinated,280,289,2026-12-23T20:49:18+00:00
+2026-12-24T07:50:48+00:00,37,51022963,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,https://github.com/erfanzar/inferrex,erfanzar,316,97,2026-12-23T13:43:24+00:00
+2026-12-24T07:50:48+00:00,38,51001215,C Appreciation: Curl,https://aartaka.me/curl.html,todsacerdoti,170,53,2026-12-22T03:05:33+00:00
+2026-12-24T07:50:48+00:00,39,51023871,Is technological stagnation behind construction's poor productivity?,https://www.construction-physics.com/p/is-technological-stagnation-behind,crescit_eundo,108,151,2026-12-23T14:52:28+00:00
+2026-12-24T07:50:48+00:00,40,51022194,The UK Web Archive: continuing our work behind the scenes,https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes,latein,129,17,2026-12-23T12:33:51+00:00
+2026-12-24T07:50:48+00:00,41,51006769,Why Tonga Is Betting on Underwater Volcano Power,https://spectrum.ieee.org/tonga-offshore-geothermal,Brotikset,111,18,2026-12-22T13:59:05+00:00
+2026-12-24T07:50:48+00:00,42,51023153,Air Force shoots down probable drone suspected of violating Finnish airspace,https://yle.fi/a/74-20263893,robotswantdata,326,356,2026-12-23T14:00:19+00:00
+2026-12-24T07:50:48+00:00,43,51025904,Inference engineering for decision models,https://www.baseten.co/blog/inference-engineering-for-decision-models/,philipkiely,106,12,2026-12-23T17:15:15+00:00
+2026-12-24T07:50:48+00:00,44,51022690,Undocumented Hacker News Features,https://github.com/minimaxir/hacker-news-undocumented,matheusmoreira,563,165,2026-12-23T13:18:34+00:00
+2026-12-24T07:50:48+00:00,45,51011192,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",https://github.com/manurueda/dardo,manurueda,85,28,2026-12-22T18:44:32+00:00
+2026-12-24T07:50:48+00:00,46,51019777,Microsoft's 1.4B Buildings,https://tech.marksblogg.com/ms-buildings-2026-11.html,marklit,212,38,2026-12-23T07:44:01+00:00
+2026-12-24T07:50:48+00:00,47,51002059,Learn You Galois Fields for Great Good,https://xorvoid.com/galois_fields_for_great_good_00.html,signa11,172,19,2026-12-22T05:10:47+00:00
+2026-12-24T07:50:48+00:00,48,51003493,A vet who bought a field near Mantua and turned it into a haven for waterbirds,https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/,N19PEDL2,90,14,2026-12-22T08:37:11+00:00
+2026-12-24T07:50:48+00:00,49,51022222,Companies Race to Make Their Cochlear Implants Invisible,https://spectrum.ieee.org/fully-implantable-cochlear-implant-device,sohkamyung,121,85,2026-12-23T12:36:47+00:00
+2026-12-24T07:50:48+00:00,50,51008888,Tell HN: Upvote interesting stories on /newest,,surprisetalk,1017,121,2026-12-22T16:16:01+00:00
+2026-12-24T07:50:48+00:00,51,51008586,Mistral Discovery: Frontier AI in the hands of scientists,https://mistral.ai/news/mistral-discovery/,notfried,1572,330,2026-12-22T15:58:09+00:00
+2026-12-24T07:50:48+00:00,52,51012156,Starship Caught,https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt,iamronaldo,1678,1023,2026-12-22T19:46:26+00:00
+2026-12-24T07:50:48+00:00,53,51016656,OLED ink jet printing: introduction and market status (2025),https://www.oled-info.com/oled-inkjet-printing,peter_d_sherman,30,7,2026-12-23T00:50:00+00:00
+2026-12-24T07:50:48+00:00,54,51023360,Anthropic removed criticism of the company from Claude's pretraining data [pdf],https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149,pavelrub,96,28,2026-12-23T14:17:17+00:00
+2026-12-24T07:50:48+00:00,55,51002242,Rust Tokio Mutex vs. Std Mutex,https://pdiffley.dev/blog/rust_tokio_vs_std_mutex,dhruv_ahuja,103,30,2026-12-22T05:37:13+00:00
+2026-12-24T07:50:48+00:00,56,51021542,Ask HN: What is your experience with DeepSeek harness?,,SweetSoftPillow,209,127,2026-12-23T11:29:39+00:00
+2026-12-24T07:50:48+00:00,57,51019266,Independent Assessment of Anthropic’s Agent Control and Monitoring Systems,https://metr.org/blog/2026-12-22-anthropic-control-assessment/,myhandleisbest,220,188,2026-12-23T06:40:37+00:00
+2026-12-24T07:50:48+00:00,58,51008110,"Where the joules go in verified code: Rattle's zlib, measured",https://chakibbelgaid.com/writing/rattle-zlib-energy/,chakibbelgaid,15,1,2026-12-22T15:28:53+00:00
+2026-12-24T07:50:48+00:00,59,51002442,Claude won't finish an XSS audit on my own website without “Defense Access”,https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27,hoodied,1751,522,2026-12-22T06:05:14+00:00
+2026-12-24T07:50:48+00:00,60,51028616,Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models,https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/,etherio,21,1,2026-12-23T20:41:44+00:00
+2026-12-24T07:50:48+00:00,61,50999227,“I can't give you that tokenizer”,https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1,ubutler,2898,801,2026-12-21T23:34:20+00:00
+2026-12-24T07:50:48+00:00,62,51020661,The Langlands Lab,https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/,mathgenius,163,72,2026-12-23T09:36:47+00:00
+2026-12-24T07:50:48+00:00,63,51016173,A woman who mapped the moon,https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/,unpredict,176,15,2026-12-23T00:08:06+00:00
+2026-12-24T07:50:48+00:00,64,51022771,Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js,https://sunfield.dev/alexandria,protortyp_3d,57,31,2026-12-23T13:25:58+00:00
+2026-12-24T07:50:48+00:00,65,50992215,How New York City Was Mapped by Air in 1924,https://www.bloomberg.com/news/features/2024-06-29/how-new-york-city-was-mapped-by-air-in-1924,gregsadetsky,47,1,2026-12-21T15:43:22+00:00
+2026-12-24T07:50:48+00:00,66,51032059,The Great Internet Collapse Occurs in 2028,https://helix.cc.cd/,Lularible,6,1,2026-12-24T02:07:11+00:00
+2026-12-24T07:50:48+00:00,67,51027263,Gorilla Arm Syndrome (2022),https://tiller.fyi/gorilla-arms/,aragonite,25,7,2026-12-23T18:55:20+00:00
+2026-12-24T07:50:48+00:00,68,51033239,Tencent Hy4.1 Flash,https://huggingface.co/tencent/Hy4.1-flash,jscyc,22,5,2026-12-24T04:32:51+00:00
+2026-12-24T07:50:48+00:00,69,51027707,"Tell HN: OpenAI is nerfing their models too, even with Daybreak",,stackghost,526,208,2026-12-23T19:26:21+00:00
+2026-12-24T07:50:48+00:00,70,51019417,Using GitHub from IPv6-only hosts,https://bitblueten.de/posts/2026-01-24-github-ipv6/,mohaera,172,91,2026-12-23T07:02:00+00:00
+2026-12-24T07:50:48+00:00,71,51028412,Tell HN: You can't use Claude to improve your SaaS security,,I_am_tiberius,50,10,2026-12-23T20:23:53+00:00
+2026-12-24T07:50:48+00:00,72,51019239,Targeted model compression leads to compute multipliers,https://www.doubleai.com/research/compression-and-mechanistic-intervention,ifiamyourllm,124,32,2026-12-23T06:36:28+00:00
+2026-12-24T07:50:48+00:00,73,51002896,Ask HN: Where did you move to from Claude Code,,fnoef,1378,549,2026-12-22T07:21:28+00:00
+2026-12-24T07:50:48+00:00,74,50990518,"Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/,crispweed,73,6,2026-12-21T13:45:26+00:00
+2026-12-24T07:50:48+00:00,75,51017091,Clint Eastwood has died,https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html,iamronaldo,906,214,2026-12-23T01:42:43+00:00
+2026-12-24T07:50:48+00:00,76,51023585,Calgary Compression Challenge,https://mattmahoney.net/dc/calgary.html,palaiologos,58,9,2026-12-23T14:32:22+00:00
+2026-12-24T07:50:48+00:00,77,51016887,Tiny Hat Linux – the new distro for old computers,https://github.com/xyproto/tinyhat,Gronnfalk,134,61,2026-12-23T01:16:36+00:00
+2026-12-24T07:50:48+00:00,78,51004801,WebAssembly components define a canonical ABI for cross-language values,https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md,vexel2951,96,19,2026-12-22T10:58:09+00:00
+2026-12-24T07:50:48+00:00,79,51032978,Forests thriving on rising CO₂ more than models predict,https://phys.org/news/2026-12-tree-forests-strongly.html,bilsbie,11,0,2026-12-24T04:03:48+00:00
+2026-12-24T07:50:48+00:00,80,50975459,Ruby 4.1 is the most memory efficient version of Ruby,https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/,ksec,224,127,2026-12-20T10:44:30+00:00
+2026-12-24T07:50:48+00:00,81,51028508,UK Judiciary Shares AI Prompts for Litigants in Person,https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/,robotswantdata,30,5,2026-12-23T20:32:09+00:00
+2026-12-24T07:50:48+00:00,82,51018472,UTM 5 brings snapshots and disposable VMs to Apple Virtualization,https://github.com/utmapp/UTM/releases/tag/v5.0.8,BOOSTERHIDROGEN,354,50,2026-12-23T04:44:21+00:00
+2026-12-24T07:50:48+00:00,83,51015197,VioletOS: Smartphone operating system built on the seL4 microkernel,https://tellviolet.com/,ENadyr,175,109,2026-12-22T22:48:24+00:00
+2026-12-24T07:50:48+00:00,84,51014069,BOOX Picco,https://shop.boox.com/products/picco,tosh,155,116,2026-12-22T21:37:04+00:00
+2026-12-24T07:50:48+00:00,85,51017768,The bitter lesson is still upon us,https://plicara.ai/essays/bitter-lesson-still-upon-us/,gmays,300,182,2026-12-23T02:59:09+00:00
+2026-12-24T07:50:48+00:00,86,51023662,I spent three months investigating Pangram's false positives,https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/,ravenical,28,0,2026-12-23T14:39:11+00:00
+2026-12-24T07:50:48+00:00,87,51012335,Anthropic's Crypto-Notes,https://github.com/anthropics/crypto-notes,madars,225,87,2026-12-22T19:56:29+00:00
+2026-12-24T07:50:48+00:00,88,51016158,"I love you, William Morris",https://www.deadlanguagesociety.com/p/i-love-you-william-morris,flimp,103,12,2026-12-23T00:06:52+00:00
+2026-12-24T07:50:48+00:00,89,51009572,Show HN: Counting tree rotations without rotating the tree,https://enesunal.github.io/19states/,enesunal,45,3,2026-12-22T16:57:38+00:00
+2026-12-24T07:50:48+00:00,90,51008513,Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth,https://random.earth/,kirchhoff,85,28,2026-12-22T15:53:07+00:00
+2026-12-24T07:50:48+00:00,91,51012951,Verified ZDR,https://openrouter.ai/blog/announcements/verified-zdr/,Seattle3503,521,225,2026-12-22T20:33:31+00:00
+2026-12-24T07:50:48+00:00,92,51012173,Google got Gemini back to the frontier,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/,xnx,483,253,2026-12-22T19:47:35+00:00
+2026-12-24T07:50:48+00:00,93,51000559,Bike Around NYC,https://bikenyc.netlify.app/,madars,207,54,2026-12-22T01:48:30+00:00
+2026-12-24T07:50:48+00:00,94,51025439,OSS Scanner: Early results and updates,https://www.anthropic.com/research/oss-scanner-dec-2026,dataking,48,26,2026-12-23T16:41:44+00:00
+2026-12-24T07:50:48+00:00,95,51016411,Cloudflare's Responsible AI page stops saying they don't train LLMs on your data,,brushfoot,820,110,2026-12-23T00:28:03+00:00
+2026-12-24T07:50:48+00:00,96,51000839,DeepSeek prices may be causing Anthropic to influence government regulations,https://mutable.cc/blog/deepseek-is-crushing-anthropic/,0xbadcafebee,1226,655,2026-12-22T02:18:16+00:00
+2026-12-24T07:50:48+00:00,97,51008021,Ask HN: Best book you read in 2026?,,Insanity,472,666,2026-12-22T15:24:53+00:00
+2026-12-24T07:50:48+00:00,98,51006486,Linux on Apple Silicon M1-M6,https://aurorasilicon.org/,jgoyvaerts,869,724,2026-12-22T13:38:26+00:00
+2026-12-24T07:50:48+00:00,99,50998293,New York governor vetoes threat to the open web,https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web,hn_acker,487,138,2026-12-21T22:11:36+00:00
+2026-12-24T07:50:48+00:00,100,51009503,You probably want to train your own decision model,https://www.gradiated.com/library/train-your-own-decision-model/,joshsny,205,46,2026-12-22T16:53:20+00:00
