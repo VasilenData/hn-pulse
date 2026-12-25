@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:22:18+00:00",
+ "generated_at": "2026-12-25T09:28:38+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -402,30 +402,30 @@
   },
   {
    "day": "2026-12-25",
-   "snapshots": 1,
-   "distinct_stories": 99,
-   "avg_score": 283.5,
-   "avg_comments": 127.7
+   "snapshots": 2,
+   "distinct_stories": 117,
+   "avg_score": 311.3,
+   "avg_comments": 137.3
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 475,
-   "avg_peak_score": 157.1,
-   "total_comments": 29790
+   "stories": 476,
+   "avg_peak_score": 157.0,
+   "total_comments": 29853
   },
   {
    "domain": "twitter.com",
-   "stories": 135,
-   "avg_peak_score": 193.3,
-   "total_comments": 15318
+   "stories": 136,
+   "avg_peak_score": 195.7,
+   "total_comments": 15478
   },
   {
    "domain": "nytimes.com",
    "stories": 65,
-   "avg_peak_score": 160.2,
-   "total_comments": 4921
+   "avg_peak_score": 161.3,
+   "total_comments": 4954
   },
   {
    "domain": "theguardian.com",
@@ -436,8 +436,8 @@
   {
    "domain": "reuters.com",
    "stories": 64,
-   "avg_peak_score": 123.0,
-   "total_comments": 7539
+   "avg_peak_score": 125.6,
+   "total_comments": 7607
   },
   {
    "domain": "arxiv.org",
@@ -454,14 +454,14 @@
   {
    "domain": "arstechnica.com",
    "stories": 44,
-   "avg_peak_score": 100.6,
-   "total_comments": 2821
+   "avg_peak_score": 101.8,
+   "total_comments": 2855
   },
   {
    "domain": "openai.com",
    "stories": 36,
-   "avg_peak_score": 348.9,
-   "total_comments": 9029
+   "avg_peak_score": 349.2,
+   "total_comments": 9041
   },
   {
    "domain": "bbc.com",
@@ -478,8 +478,8 @@
   {
    "domain": "theregister.com",
    "stories": 31,
-   "avg_peak_score": 109.0,
-   "total_comments": 1913
+   "avg_peak_score": 109.5,
+   "total_comments": 1918
   },
   {
    "domain": "ft.com",
@@ -494,72 +494,72 @@
    "total_comments": 6690
   },
   {
-   "domain": "wired.com",
+   "domain": "reddit.com",
    "stories": 27,
-   "avg_peak_score": 192.1,
-   "total_comments": 3705
+   "avg_peak_score": 217.6,
+   "total_comments": 2919
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
    "stories": 228,
-   "avg_peak_score": 137.0
+   "avg_peak_score": 137.3
   },
   {
    "posted_hour_utc": 1,
-   "stories": 179,
-   "avg_peak_score": 139.6
+   "stories": 180,
+   "avg_peak_score": 139.3
   },
   {
    "posted_hour_utc": 2,
-   "stories": 163,
-   "avg_peak_score": 146.8
+   "stories": 165,
+   "avg_peak_score": 146.7
   },
   {
    "posted_hour_utc": 3,
-   "stories": 179,
-   "avg_peak_score": 125.9
+   "stories": 181,
+   "avg_peak_score": 125.2
   },
   {
    "posted_hour_utc": 4,
-   "stories": 156,
-   "avg_peak_score": 121.1
+   "stories": 157,
+   "avg_peak_score": 120.8
   },
   {
    "posted_hour_utc": 5,
-   "stories": 150,
-   "avg_peak_score": 116.8
+   "stories": 155,
+   "avg_peak_score": 117.0
   },
   {
    "posted_hour_utc": 6,
-   "stories": 103,
-   "avg_peak_score": 164.0
+   "stories": 105,
+   "avg_peak_score": 161.5
   },
   {
    "posted_hour_utc": 7,
-   "stories": 116,
-   "avg_peak_score": 169.6
+   "stories": 118,
+   "avg_peak_score": 167.4
   },
   {
    "posted_hour_utc": 8,
    "stories": 122,
-   "avg_peak_score": 176.6
+   "avg_peak_score": 176.7
   },
   {
    "posted_hour_utc": 9,
    "stories": 131,
-   "avg_peak_score": 160.9
+   "avg_peak_score": 161.0
   },
   {
    "posted_hour_utc": 10,
    "stories": 142,
-   "avg_peak_score": 199.2
+   "avg_peak_score": 200.1
   },
   {
    "posted_hour_utc": 11,
    "stories": 162,
-   "avg_peak_score": 211.5
+   "avg_peak_score": 213.7
   },
   {
    "posted_hour_utc": 12,
@@ -574,12 +574,12 @@
   {
    "posted_hour_utc": 14,
    "stories": 379,
-   "avg_peak_score": 188.8
+   "avg_peak_score": 190.1
   },
   {
    "posted_hour_utc": 15,
    "stories": 410,
-   "avg_peak_score": 167.6
+   "avg_peak_score": 169.1
   },
   {
    "posted_hour_utc": 16,
@@ -589,37 +589,37 @@
   {
    "posted_hour_utc": 17,
    "stories": 414,
-   "avg_peak_score": 184.2
+   "avg_peak_score": 184.7
   },
   {
    "posted_hour_utc": 18,
    "stories": 413,
-   "avg_peak_score": 195.7
+   "avg_peak_score": 195.8
   },
   {
    "posted_hour_utc": 19,
    "stories": 367,
-   "avg_peak_score": 180.0
+   "avg_peak_score": 182.3
   },
   {
    "posted_hour_utc": 20,
    "stories": 368,
-   "avg_peak_score": 130.5
+   "avg_peak_score": 131.2
   },
   {
    "posted_hour_utc": 21,
    "stories": 353,
-   "avg_peak_score": 158.9
+   "avg_peak_score": 160.1
   },
   {
    "posted_hour_utc": 22,
    "stories": 304,
-   "avg_peak_score": 119.0
+   "avg_peak_score": 119.2
   },
   {
    "posted_hour_utc": 23,
    "stories": 256,
-   "avg_peak_score": 168.9
+   "avg_peak_score": 169.5
   }
  ],
  "mart_front_page_now": [
@@ -628,300 +628,300 @@
    "story_id": 51027595,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "domain": "semafor.com",
-   "score": 962,
-   "comments": 354,
+   "score": 1523,
+   "comments": 528,
    "author": "jorispeeters",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 2,
-   "story_id": 50991550,
-   "title": "Getting Started with Open Models",
-   "domain": "gist.github.com",
-   "score": 663,
-   "comments": 90,
-   "author": "abalashov",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51046440,
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "domain": "twitter.com",
+   "score": 515,
+   "comments": 160,
+   "author": "pr337h4m",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 3,
-   "story_id": 51041924,
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "domain": "openwall.com",
-   "score": 287,
-   "comments": 62,
-   "author": "amlweems",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51045612,
+   "title": "What's New in Ruby 4.1",
+   "domain": "nithinbekal.com",
+   "score": 153,
+   "comments": 54,
+   "author": "nithinbekal",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 4,
-   "story_id": 51043148,
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "domain": "calif.io",
-   "score": 118,
-   "comments": 28,
-   "author": "tech234a",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 50991550,
+   "title": "Getting Started with Open Models",
+   "domain": "gist.github.com",
+   "score": 1037,
+   "comments": 143,
+   "author": "abalashov",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 5,
-   "story_id": 51039008,
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "domain": "jeffgeerling.com",
-   "score": 406,
-   "comments": 196,
-   "author": "trollied",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51041924,
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "domain": "openwall.com",
+   "score": 529,
+   "comments": 166,
+   "author": "amlweems",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 6,
-   "story_id": 51036098,
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "domain": "reuters.com",
-   "score": 665,
-   "comments": 1013,
-   "author": "jacquesm",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51043148,
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "domain": "calif.io",
+   "score": 298,
+   "comments": 83,
+   "author": "tech234a",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 7,
-   "story_id": 51030842,
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "domain": "astralcodexten.com",
-   "score": 169,
-   "comments": 299,
-   "author": "paulpauper",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51046539,
+   "title": "Evenlab, a new color space",
+   "domain": "meetevenlab.vercel.app",
+   "score": 44,
+   "comments": 7,
+   "author": "hn-aarvin",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 8,
-   "story_id": 51040075,
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "domain": "nsarchive.gwu.edu",
-   "score": 187,
-   "comments": 82,
-   "author": "Jimmc414",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51045551,
+   "title": "Zerotier Data Security Incident",
+   "domain": "status.zerotier.com",
+   "score": 106,
+   "comments": 47,
+   "author": "deepspace",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 9,
-   "story_id": 51043687,
-   "title": "Ombrine \u2013 a web browser written from scratch in Go",
-   "domain": "github.com",
-   "score": 47,
-   "comments": 34,
-   "author": "cde",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51046821,
+   "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+   "domain": "regolith-desktop.com",
+   "score": 31,
+   "comments": 5,
+   "author": "kermatt",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 10,
-   "story_id": 51042528,
-   "title": "Roc is sans-io",
-   "domain": "arjunbajaj.com",
-   "score": 81,
-   "comments": 14,
-   "author": "arjunbajaj",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 11,
-   "story_id": 51028540,
-   "title": "Show HN: Say Sans \u2013 see how English sounds",
-   "domain": "adam.am",
-   "score": 156,
-   "comments": 88,
-   "author": "adammiribyan",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 12,
-   "story_id": 51041097,
-   "title": "An Ode to Header Files",
-   "domain": "blog.reverberate.org",
-   "score": 107,
-   "comments": 72,
-   "author": "faresahmed",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 13,
-   "story_id": 51028723,
-   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-   "domain": "nytimes.com",
-   "score": 118,
-   "comments": 63,
-   "author": "toomuchtodo",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 14,
-   "story_id": 51025885,
-   "title": "Shellvetica",
-   "domain": "eieio.games",
-   "score": 1340,
-   "comments": 164,
-   "author": "samwho",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 15,
-   "story_id": 51023662,
-   "title": "I spent three months investigating Pangram's false positives",
-   "domain": "xda-developers.com",
-   "score": 76,
-   "comments": 20,
-   "author": "ravenical",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 16,
-   "story_id": 51032936,
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "domain": "arstechnica.com",
-   "score": 119,
-   "comments": 49,
-   "author": "abixb",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 17,
-   "story_id": 51021064,
-   "title": "Cutting files is a broken abstraction",
-   "domain": "whynothugo.nl",
-   "score": 44,
-   "comments": 18,
-   "author": "ankitg12",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 18,
-   "story_id": 51034656,
-   "title": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia",
-   "domain": "wikimile.com",
-   "score": 48,
-   "comments": 18,
-   "author": "eric_khun",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 19,
-   "story_id": 51035762,
-   "title": "I built a live commentator for my kids' table hockey game",
-   "domain": "simedw.com",
-   "score": 93,
-   "comments": 17,
-   "author": "Brajeshwar",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 20,
-   "story_id": 51043296,
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "domain": "rewirenewsgroup.com",
-   "score": 133,
-   "comments": 41,
-   "author": "DeepLogin",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 21,
-   "story_id": 51044577,
-   "title": "Tell HN: Merry Christmas",
-   "domain": "news.ycombinator.com",
-   "score": 11,
-   "comments": 3,
-   "author": "sarreph",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 22,
-   "story_id": 51040683,
-   "title": "The App Store and the end of software scarcity",
-   "domain": "manton.org",
-   "score": 80,
-   "comments": 62,
-   "author": "ingve",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 23,
-   "story_id": 51024401,
-   "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-   "domain": "yagiz.co",
-   "score": 28,
-   "comments": 3,
-   "author": "usdogu",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 24,
-   "story_id": 51036170,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "domain": "vectorwire.ai",
-   "score": 1078,
-   "comments": 653,
-   "author": "theanonymousone",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 25,
-   "story_id": 51035653,
-   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-   "domain": "conductorshare.nd.edu",
-   "score": 222,
-   "comments": 99,
-   "author": "giuliomagnifico",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 26,
    "story_id": 51039205,
    "title": "Tell HN: Merry Christmas",
    "domain": "news.ycombinator.com",
-   "score": 816,
-   "comments": 268,
+   "score": 1308,
+   "comments": 396,
    "author": "Bluestein",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 12,
+   "story_id": 51039008,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "domain": "jeffgeerling.com",
+   "score": 497,
+   "comments": 226,
+   "author": "trollied",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 13,
+   "story_id": 51036098,
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "domain": "reuters.com",
+   "score": 836,
+   "comments": 1081,
+   "author": "jacquesm",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 14,
+   "story_id": 51045657,
+   "title": "Anacron was backdoored, what now",
+   "domain": "codon.org.uk",
+   "score": 58,
+   "comments": 31,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 15,
+   "story_id": 51030842,
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "domain": "astralcodexten.com",
+   "score": 266,
+   "comments": 452,
+   "author": "paulpauper",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 16,
+   "story_id": 51025885,
+   "title": "Shellvetica",
+   "domain": "eieio.games",
+   "score": 1382,
+   "comments": 166,
+   "author": "samwho",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 17,
+   "story_id": 51040075,
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "domain": "nsarchive.gwu.edu",
+   "score": 256,
+   "comments": 123,
+   "author": "Jimmc414",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 18,
+   "story_id": 51028723,
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "domain": "nytimes.com",
+   "score": 178,
+   "comments": 88,
+   "author": "toomuchtodo",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 19,
+   "story_id": 51028540,
+   "title": "Show HN: Say Sans \u2013 see how English sounds",
+   "domain": "adam.am",
+   "score": 231,
+   "comments": 111,
+   "author": "adammiribyan",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 20,
+   "story_id": 51042528,
+   "title": "Roc is sans-io",
+   "domain": "arjunbajaj.com",
+   "score": 138,
+   "comments": 29,
+   "author": "arjunbajaj",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 21,
+   "story_id": 51032936,
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "domain": "arstechnica.com",
+   "score": 172,
+   "comments": 83,
+   "author": "abixb",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 22,
+   "story_id": 51035762,
+   "title": "I built a live commentator for my kids' table hockey game",
+   "domain": "simedw.com",
+   "score": 158,
+   "comments": 26,
+   "author": "Brajeshwar",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 23,
+   "story_id": 51023662,
+   "title": "I spent three months investigating Pangram's false positives",
+   "domain": "xda-developers.com",
+   "score": 158,
+   "comments": 84,
+   "author": "ravenical",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 24,
+   "story_id": 51046210,
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "domain": "archive.org",
+   "score": 69,
+   "comments": 10,
+   "author": "khangaroo",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 25,
+   "story_id": 51041097,
+   "title": "An Ode to Header Files (2025)",
+   "domain": "blog.reverberate.org",
+   "score": 124,
+   "comments": 96,
+   "author": "faresahmed",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 26,
+   "story_id": 51021064,
+   "title": "Cutting files is a broken abstraction",
+   "domain": "whynothugo.nl",
+   "score": 87,
+   "comments": 33,
+   "author": "ankitg12",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 27,
-   "story_id": 51041036,
-   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-   "domain": "github.com",
-   "score": 48,
-   "comments": 26,
-   "author": "ksec",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51036170,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "domain": "vectorwire.ai",
+   "score": 1205,
+   "comments": 722,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 28,
-   "story_id": 51018893,
-   "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-   "domain": "news.ycombinator.com",
-   "score": 46,
-   "comments": 37,
-   "author": "veer5",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "story_id": 51044928,
+   "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+   "domain": "blog.ericgoldman.org",
+   "score": 80,
+   "comments": 17,
+   "author": "hn_acker",
+   "snapshot_at": "2026-12-25T09:28:31"
   },
   {
    "rank": 29,
-   "story_id": 51019439,
-   "title": "How Paul Dirac Discovered His Famous Equation",
-   "domain": "physicsespresso.substack.com",
-   "score": 58,
-   "comments": 7,
-   "author": "thunderbong",
-   "snapshot_at": "2026-12-25T01:22:13"
-  },
-  {
-   "rank": 30,
    "story_id": 51035998,
    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
    "domain": "mackgrenfell.com",
-   "score": 204,
-   "comments": 83,
+   "score": 268,
+   "comments": 93,
    "author": "mektrik",
-   "snapshot_at": "2026-12-25T01:22:13"
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 30,
+   "story_id": 51020661,
+   "title": "The Langlands Lab",
+   "domain": "xenaproject.wordpress.com",
+   "score": 206,
+   "comments": 88,
+   "author": "mathgenius",
+   "snapshot_at": "2026-12-25T09:28:31"
+  },
+  {
+   "rank": 31,
+   "story_id": 51024401,
+   "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+   "domain": "yagiz.co",
+   "score": 52,
+   "comments": 4,
+   "author": "usdogu",
+   "snapshot_at": "2026-12-25T09:28:31"
   }
  ],
  "quality": {
@@ -938,10 +938,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 17948,
-   "fct_stories": 5925
+   "stg_snapshots": 18047,
+   "fct_stories": 5940
   },
-  "newest_snapshot_at": "2026-12-25T01:22:13+00:00",
+  "newest_snapshot_at": "2026-12-25T09:28:31+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
