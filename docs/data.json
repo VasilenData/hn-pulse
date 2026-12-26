@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:44:59+00:00",
+ "generated_at": "2026-12-26T01:13:32+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -406,20 +406,27 @@
    "distinct_stories": 181,
    "avg_score": 295.2,
    "avg_comments": 129.3
+  },
+  {
+   "day": "2026-12-26",
+   "snapshots": 1,
+   "distinct_stories": 99,
+   "avg_score": 235.6,
+   "avg_comments": 112.6
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 483,
-   "avg_peak_score": 155.1,
-   "total_comments": 29916
+   "stories": 486,
+   "avg_peak_score": 155.2,
+   "total_comments": 30081
   },
   {
    "domain": "twitter.com",
-   "stories": 138,
-   "avg_peak_score": 203.6,
-   "total_comments": 15988
+   "stories": 139,
+   "avg_peak_score": 205.5,
+   "total_comments": 16261
   },
   {
    "domain": "nytimes.com",
@@ -430,8 +437,8 @@
   {
    "domain": "reuters.com",
    "stories": 65,
-   "avg_peak_score": 126.0,
-   "total_comments": 7652
+   "avg_peak_score": 126.3,
+   "total_comments": 7659
   },
   {
    "domain": "theguardian.com",
@@ -448,14 +455,14 @@
   {
    "domain": "youtube.com",
    "stories": 54,
-   "avg_peak_score": 88.2,
-   "total_comments": 2541
+   "avg_peak_score": 88.8,
+   "total_comments": 2548
   },
   {
    "domain": "arstechnica.com",
    "stories": 45,
-   "avg_peak_score": 100.8,
-   "total_comments": 2875
+   "avg_peak_score": 101.0,
+   "total_comments": 2882
   },
   {
    "domain": "openai.com",
@@ -503,38 +510,38 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 228,
-   "avg_peak_score": 137.5
+   "stories": 229,
+   "avg_peak_score": 137.0
   },
   {
    "posted_hour_utc": 1,
    "stories": 180,
-   "avg_peak_score": 139.5
+   "avg_peak_score": 139.6
   },
   {
    "posted_hour_utc": 2,
    "stories": 165,
-   "avg_peak_score": 147.8
+   "avg_peak_score": 147.9
   },
   {
    "posted_hour_utc": 3,
    "stories": 181,
-   "avg_peak_score": 126.4
+   "avg_peak_score": 126.7
   },
   {
    "posted_hour_utc": 4,
-   "stories": 157,
-   "avg_peak_score": 121.4
+   "stories": 158,
+   "avg_peak_score": 121.3
   },
   {
    "posted_hour_utc": 5,
    "stories": 155,
-   "avg_peak_score": 122.6
+   "avg_peak_score": 123.4
   },
   {
    "posted_hour_utc": 6,
    "stories": 105,
-   "avg_peak_score": 162.1
+   "avg_peak_score": 162.2
   },
   {
    "posted_hour_utc": 7,
@@ -543,385 +550,385 @@
   },
   {
    "posted_hour_utc": 8,
-   "stories": 122,
-   "avg_peak_score": 176.8
+   "stories": 123,
+   "avg_peak_score": 175.6
   },
   {
    "posted_hour_utc": 9,
    "stories": 132,
-   "avg_peak_score": 160.1
+   "avg_peak_score": 160.8
   },
   {
    "posted_hour_utc": 10,
    "stories": 143,
-   "avg_peak_score": 199.3
+   "avg_peak_score": 199.6
   },
   {
    "posted_hour_utc": 11,
    "stories": 169,
-   "avg_peak_score": 209.7
+   "avg_peak_score": 210.1
   },
   {
    "posted_hour_utc": 12,
-   "stories": 210,
-   "avg_peak_score": 251.3
+   "stories": 211,
+   "avg_peak_score": 251.6
   },
   {
    "posted_hour_utc": 13,
-   "stories": 260,
-   "avg_peak_score": 179.9
+   "stories": 261,
+   "avg_peak_score": 179.8
   },
   {
    "posted_hour_utc": 14,
-   "stories": 390,
-   "avg_peak_score": 187.7
+   "stories": 391,
+   "avg_peak_score": 188.4
   },
   {
    "posted_hour_utc": 15,
    "stories": 417,
-   "avg_peak_score": 168.0
+   "avg_peak_score": 168.9
   },
   {
    "posted_hour_utc": 16,
    "stories": 378,
-   "avg_peak_score": 169.7
+   "avg_peak_score": 170.0
   },
   {
    "posted_hour_utc": 17,
-   "stories": 424,
-   "avg_peak_score": 180.8
+   "stories": 425,
+   "avg_peak_score": 181.2
   },
   {
    "posted_hour_utc": 18,
-   "stories": 420,
-   "avg_peak_score": 192.7
+   "stories": 422,
+   "avg_peak_score": 194.2
   },
   {
    "posted_hour_utc": 19,
-   "stories": 367,
-   "avg_peak_score": 183.7
+   "stories": 374,
+   "avg_peak_score": 182.1
   },
   {
    "posted_hour_utc": 20,
-   "stories": 368,
-   "avg_peak_score": 131.4
+   "stories": 371,
+   "avg_peak_score": 131.0
   },
   {
    "posted_hour_utc": 21,
-   "stories": 353,
-   "avg_peak_score": 160.6
+   "stories": 357,
+   "avg_peak_score": 159.5
   },
   {
    "posted_hour_utc": 22,
-   "stories": 304,
-   "avg_peak_score": 119.2
+   "stories": 305,
+   "avg_peak_score": 119.0
   },
   {
    "posted_hour_utc": 23,
-   "stories": 256,
-   "avg_peak_score": 169.7
+   "stories": 259,
+   "avg_peak_score": 167.9
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51050196,
-   "title": "Found a backdoor on my NixOS laptop",
-   "domain": "discourse.nixos.org",
-   "score": 354,
-   "comments": 224,
-   "author": "aendruk",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51052051,
+   "title": "Freenet 1.0",
+   "domain": "freenet.org",
+   "score": 698,
+   "comments": 234,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 2,
-   "story_id": 51050669,
-   "title": "Inference Cooperative is AI under users' control",
-   "domain": "docs.inference.coop",
-   "score": 127,
-   "comments": 40,
-   "author": "ntnsndr",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053147,
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "domain": "news.ycombinator.com",
+   "score": 138,
+   "comments": 287,
+   "author": "floweronthehill",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 3,
-   "story_id": 51049398,
-   "title": "The Grug Brained Developer (2022)",
-   "domain": "grugbrain.dev",
-   "score": 434,
-   "comments": 145,
-   "author": "tosh",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51054657,
+   "title": "150 Years of the Telephone",
+   "domain": "spectrum.ieee.org",
+   "score": 43,
+   "comments": 11,
+   "author": "sohkamyung",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 4,
-   "story_id": 51052051,
-   "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-   "domain": "freenet.org",
-   "score": 19,
-   "comments": 1,
-   "author": "theanonymousone",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51052363,
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "domain": "washingtonpost.com",
+   "score": 117,
+   "comments": 4,
+   "author": "tosh",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 5,
-   "story_id": 51050528,
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "domain": "news.ycombinator.com",
-   "score": 142,
-   "comments": 100,
-   "author": "dmitriisn",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51050669,
+   "title": "Inference Cooperative",
+   "domain": "docs.inference.coop",
+   "score": 286,
+   "comments": 110,
+   "author": "ntnsndr",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 6,
-   "story_id": 51048325,
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "domain": "japan.kfc.co.jp",
-   "score": 194,
-   "comments": 114,
-   "author": "frostbyte64",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51055600,
+   "title": "Bash is the only tool a coding agent needs",
+   "domain": "ytimesy.com",
+   "score": 8,
+   "comments": 5,
+   "author": "hkpatel",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 7,
-   "story_id": 51048999,
-   "title": "France suspends online fine payments after ANSSI confirms compromise",
-   "domain": "hol.org",
-   "score": 109,
-   "comments": 28,
-   "author": "Michael_Kantor",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053511,
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "domain": "github.com",
+   "score": 105,
+   "comments": 49,
+   "author": "aiNohY6g",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 8,
-   "story_id": 51051388,
-   "title": "Show HN: Microsprite \u2013 Pixel art editor with Godot/Phaser export and MCP",
-   "domain": "microsprite.com",
-   "score": 17,
-   "comments": 2,
-   "author": "mighil",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053272,
+   "title": "I Built a Ruby Compiler",
+   "domain": "mpov.timmorgan.org",
+   "score": 89,
+   "comments": 54,
+   "author": "azhenley",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 9,
-   "story_id": 51052040,
-   "title": "Chronos \u2013 Can you tell when a video was recorded from the hum in the room?",
-   "domain": "tomdco.com",
-   "score": 9,
-   "comments": 0,
-   "author": "elvis70",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51051998,
+   "title": "World's largest telescope dome perform its first half-turn",
+   "domain": "nautil.us",
+   "score": 70,
+   "comments": 19,
+   "author": "Tomte",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 10,
-   "story_id": 51048937,
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
-   "domain": "twitter.com",
-   "score": 668,
-   "comments": 274,
-   "author": "kyzo",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51054983,
+   "title": "Evil Attractor States in LLMs",
+   "domain": "lesswrong.com",
+   "score": 21,
+   "comments": 3,
+   "author": "crab2",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 11,
-   "story_id": 51050983,
-   "title": "Christmas HN Edition?",
-   "domain": "news.ycombinator.com",
-   "score": 73,
-   "comments": 26,
-   "author": "hmokiguess",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51049398,
+   "title": "The Grug Brained Developer (2022)",
+   "domain": "grugbrain.dev",
+   "score": 573,
+   "comments": 188,
+   "author": "tosh",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 12,
-   "story_id": 51051252,
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "domain": "rejigged.app",
-   "score": 18,
-   "comments": 1,
-   "author": "watersb1323",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 13,
-   "story_id": 51051509,
-   "title": "Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview",
-   "domain": "github.com",
-   "score": 28,
-   "comments": 25,
-   "author": "ehellman",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 14,
-   "story_id": 51052393,
-   "title": "Merry Christmas from the Rietta Family",
-   "domain": "rietta.com",
-   "score": 4,
-   "comments": 1,
-   "author": "rietta",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 15,
-   "story_id": 51049653,
-   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-   "domain": "codewithrails.com",
-   "score": 50,
-   "comments": 5,
-   "author": "drchiu",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 16,
-   "story_id": 51049698,
-   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-   "domain": "github.com",
-   "score": 54,
-   "comments": 12,
-   "author": "vegetable",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 17,
-   "story_id": 51052017,
-   "title": "What Makes a Quantum Programming Language?",
-   "domain": "abhamra.com",
-   "score": 5,
-   "comments": 0,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 18,
    "story_id": 51052301,
    "title": "Challenging projects every programmer should try (2019)",
    "domain": "austinhenley.com",
-   "score": 7,
-   "comments": 0,
+   "score": 124,
+   "comments": 59,
    "author": "azhenley",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 13,
+   "story_id": 51049767,
+   "title": "Post-Millennium Problem 1",
+   "domain": "johncarlosbaez.wordpress.com",
+   "score": 100,
+   "comments": 37,
+   "author": "lokicik",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 14,
+   "story_id": 51048642,
+   "title": "The Teletext Museum",
+   "domain": "teletext.mb21.co.uk",
+   "score": 51,
+   "comments": 13,
+   "author": "reqo",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 15,
+   "story_id": 51046184,
+   "title": "A proposal for a new KDE design system",
+   "domain": "thelibre.news",
+   "score": 96,
+   "comments": 59,
+   "author": "luyu_wu",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 16,
+   "story_id": 51050196,
+   "title": "Found a backdoor on my NixOS laptop",
+   "domain": "discourse.nixos.org",
+   "score": 512,
+   "comments": 396,
+   "author": "aendruk",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 17,
+   "story_id": 51050528,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "domain": "news.ycombinator.com",
+   "score": 252,
+   "comments": 167,
+   "author": "dmitriisn",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 18,
+   "story_id": 51047663,
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "domain": "github.com",
+   "score": 124,
+   "comments": 25,
+   "author": "CTOSian",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 19,
-   "story_id": 51051982,
-   "title": "Is Your API Latin or Mandarin?",
-   "domain": "truelathe.com",
-   "score": 5,
-   "comments": 0,
-   "author": "benamato",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053188,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "domain": "twitter.com",
+   "score": 187,
+   "comments": 116,
+   "author": "enraged_camel",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 20,
-   "story_id": 51049880,
-   "title": "Coinbase Hack \u2013 $80M+ Stolen",
-   "domain": "crypto.news",
-   "score": 188,
-   "comments": 39,
-   "author": "frostbyte64",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053113,
+   "title": "Hy4.1 Flash",
+   "domain": "github.com",
+   "score": 103,
+   "comments": 15,
+   "author": "tosh",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 21,
-   "story_id": 51050900,
-   "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-   "domain": "szymkowiak.fr",
-   "score": 13,
+   "story_id": 51051835,
+   "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+   "domain": "youtube.com",
+   "score": 39,
    "comments": 7,
-   "author": "patrick_rtk",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "author": "thunderbong",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 22,
-   "story_id": 51046440,
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "domain": "twitter.com",
-   "score": 1311,
-   "comments": 391,
-   "author": "pr337h4m",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51051890,
+   "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+   "domain": "github.com",
+   "score": 63,
+   "comments": 9,
+   "author": "johnnysilicio",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 23,
-   "story_id": 51048950,
-   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-   "domain": "news.ycombinator.com",
-   "score": 123,
-   "comments": 42,
-   "author": "wg0",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51051727,
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "domain": "developers.googleblog.com",
+   "score": 40,
+   "comments": 1,
+   "author": "saikatsg",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 24,
-   "story_id": 51041924,
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "domain": "openwall.com",
-   "score": 690,
-   "comments": 263,
-   "author": "amlweems",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51053701,
+   "title": "Recreation of the EIM-1 wedding alignment incident",
+   "domain": "heartofthelake.art",
+   "score": 38,
+   "comments": 34,
+   "author": "dr_hur",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 25,
-   "story_id": 51051890,
-   "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-   "domain": "github.com",
-   "score": 4,
-   "comments": 0,
-   "author": "johnnysilicio",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51051252,
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "domain": "rejigged.app",
+   "score": 65,
+   "comments": 19,
+   "author": "watersb1323",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 26,
-   "story_id": 51050386,
-   "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
-   "domain": "news.ycombinator.com",
-   "score": 46,
-   "comments": 46,
-   "author": "fandorin",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51048204,
+   "title": "A V.92 software modem that connects to real modems, plus the BBS",
+   "domain": "github.com",
+   "score": 43,
+   "comments": 10,
+   "author": "rmoriz",
+   "snapshot_at": "2026-12-26T01:13:25"
+  },
+  {
+   "rank": 27,
+   "story_id": 51052017,
+   "title": "What makes a quantum programming language?",
+   "domain": "abhamra.com",
+   "score": 45,
+   "comments": 9,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 28,
-   "story_id": 51045612,
-   "title": "What's New in Ruby 4.1",
-   "domain": "nithinbekal.com",
-   "score": 258,
-   "comments": 122,
-   "author": "nithinbekal",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51052794,
+   "title": "Jev 1.16",
+   "domain": "typesafe.ai",
+   "score": 145,
+   "comments": 79,
+   "author": "solatic",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 29,
-   "story_id": 51027595,
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "domain": "semafor.com",
-   "score": 1864,
-   "comments": 654,
-   "author": "jorispeeters",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51049698,
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "domain": "github.com",
+   "score": 128,
+   "comments": 45,
+   "author": "vegetable",
+   "snapshot_at": "2026-12-26T01:13:25"
   },
   {
    "rank": 30,
-   "story_id": 51045657,
-   "title": "Anacron was backdoored, what now",
-   "domain": "codon.org.uk",
-   "score": 219,
-   "comments": 133,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-25T18:44:53"
-  },
-  {
-   "rank": 31,
-   "story_id": 51049676,
-   "title": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload",
-   "domain": "github.com",
-   "score": 35,
-   "comments": 9,
-   "author": "cl3m",
-   "snapshot_at": "2026-12-25T18:44:53"
+   "story_id": 51050983,
+   "title": "Ask HN: Christmas HN Edition?",
+   "domain": "news.ycombinator.com",
+   "score": 143,
+   "comments": 56,
+   "author": "hmokiguess",
+   "snapshot_at": "2026-12-26T01:13:25"
   }
  ],
  "quality": {
@@ -938,10 +945,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 18344,
-   "fct_stories": 6002
+   "stg_snapshots": 18443,
+   "fct_stories": 6029
   },
-  "newest_snapshot_at": "2026-12-25T18:44:53+00:00",
+  "newest_snapshot_at": "2026-12-26T01:13:25+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
