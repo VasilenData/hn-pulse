@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:13:32+00:00",
+ "generated_at": "2026-12-26T09:00:57+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -409,42 +409,42 @@
   },
   {
    "day": "2026-12-26",
-   "snapshots": 1,
-   "distinct_stories": 99,
-   "avg_score": 235.6,
-   "avg_comments": 112.6
+   "snapshots": 2,
+   "distinct_stories": 125,
+   "avg_score": 260.8,
+   "avg_comments": 123.8
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 486,
-   "avg_peak_score": 155.2,
-   "total_comments": 30081
+   "stories": 490,
+   "avg_peak_score": 154.8,
+   "total_comments": 30247
   },
   {
    "domain": "twitter.com",
-   "stories": 139,
-   "avg_peak_score": 205.5,
-   "total_comments": 16261
-  },
-  {
-   "domain": "nytimes.com",
-   "stories": 65,
-   "avg_peak_score": 161.7,
-   "total_comments": 4979
+   "stories": 140,
+   "avg_peak_score": 206.1,
+   "total_comments": 16423
   },
   {
    "domain": "reuters.com",
    "stories": 65,
-   "avg_peak_score": 126.3,
-   "total_comments": 7659
+   "avg_peak_score": 126.4,
+   "total_comments": 7660
   },
   {
    "domain": "theguardian.com",
    "stories": 65,
    "avg_peak_score": 104.2,
    "total_comments": 4528
+  },
+  {
+   "domain": "nytimes.com",
+   "stories": 64,
+   "avg_peak_score": 157.6,
+   "total_comments": 4582
   },
   {
    "domain": "arxiv.org",
@@ -455,8 +455,8 @@
   {
    "domain": "youtube.com",
    "stories": 54,
-   "avg_peak_score": 88.8,
-   "total_comments": 2548
+   "avg_peak_score": 90.3,
+   "total_comments": 2556
   },
   {
    "domain": "arstechnica.com",
@@ -510,43 +510,43 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 229,
-   "avg_peak_score": 137.0
+   "stories": 232,
+   "avg_peak_score": 136.5
   },
   {
    "posted_hour_utc": 1,
-   "stories": 180,
-   "avg_peak_score": 139.6
+   "stories": 183,
+   "avg_peak_score": 138.2
   },
   {
    "posted_hour_utc": 2,
-   "stories": 165,
-   "avg_peak_score": 147.9
+   "stories": 168,
+   "avg_peak_score": 146.1
   },
   {
    "posted_hour_utc": 3,
-   "stories": 181,
-   "avg_peak_score": 126.7
+   "stories": 182,
+   "avg_peak_score": 126.1
   },
   {
    "posted_hour_utc": 4,
-   "stories": 158,
-   "avg_peak_score": 121.3
+   "stories": 160,
+   "avg_peak_score": 121.0
   },
   {
    "posted_hour_utc": 5,
-   "stories": 155,
-   "avg_peak_score": 123.4
+   "stories": 156,
+   "avg_peak_score": 123.3
   },
   {
    "posted_hour_utc": 6,
-   "stories": 105,
-   "avg_peak_score": 162.2
+   "stories": 109,
+   "avg_peak_score": 156.8
   },
   {
    "posted_hour_utc": 7,
-   "stories": 118,
-   "avg_peak_score": 167.6
+   "stories": 121,
+   "avg_peak_score": 163.8
   },
   {
    "posted_hour_utc": 8,
@@ -556,77 +556,77 @@
   {
    "posted_hour_utc": 9,
    "stories": 132,
-   "avg_peak_score": 160.8
+   "avg_peak_score": 161.4
   },
   {
    "posted_hour_utc": 10,
    "stories": 143,
-   "avg_peak_score": 199.6
+   "avg_peak_score": 199.9
   },
   {
    "posted_hour_utc": 11,
    "stories": 169,
-   "avg_peak_score": 210.1
+   "avg_peak_score": 210.3
   },
   {
    "posted_hour_utc": 12,
    "stories": 211,
-   "avg_peak_score": 251.6
+   "avg_peak_score": 252.0
   },
   {
    "posted_hour_utc": 13,
    "stories": 261,
-   "avg_peak_score": 179.8
+   "avg_peak_score": 180.2
   },
   {
    "posted_hour_utc": 14,
    "stories": 391,
-   "avg_peak_score": 188.4
+   "avg_peak_score": 189.0
   },
   {
    "posted_hour_utc": 15,
    "stories": 417,
-   "avg_peak_score": 168.9
+   "avg_peak_score": 169.3
   },
   {
    "posted_hour_utc": 16,
    "stories": 378,
-   "avg_peak_score": 170.0
+   "avg_peak_score": 170.1
   },
   {
    "posted_hour_utc": 17,
    "stories": 425,
-   "avg_peak_score": 181.2
+   "avg_peak_score": 181.7
   },
   {
    "posted_hour_utc": 18,
    "stories": 422,
-   "avg_peak_score": 194.2
+   "avg_peak_score": 195.3
   },
   {
    "posted_hour_utc": 19,
-   "stories": 374,
-   "avg_peak_score": 182.1
+   "stories": 375,
+   "avg_peak_score": 183.2
   },
   {
    "posted_hour_utc": 20,
-   "stories": 371,
-   "avg_peak_score": 131.0
+   "stories": 373,
+   "avg_peak_score": 130.7
   },
   {
    "posted_hour_utc": 21,
    "stories": 357,
-   "avg_peak_score": 159.5
+   "avg_peak_score": 160.2
   },
   {
    "posted_hour_utc": 22,
-   "stories": 305,
-   "avg_peak_score": 119.0
+   "stories": 306,
+   "avg_peak_score": 118.9
   },
   {
    "posted_hour_utc": 23,
    "stories": 259,
-   "avg_peak_score": 167.9
+   "avg_peak_score": 168.6
   }
  ],
  "mart_front_page_now": [
@@ -635,300 +635,300 @@
    "story_id": 51052051,
    "title": "Freenet 1.0",
    "domain": "freenet.org",
-   "score": 698,
-   "comments": 234,
+   "score": 1051,
+   "comments": 351,
    "author": "theanonymousone",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 2,
    "story_id": 51053147,
    "title": "Ask HN: What fiction books have you been reading in 2026?",
    "domain": "news.ycombinator.com",
-   "score": 138,
-   "comments": 287,
+   "score": 385,
+   "comments": 607,
    "author": "floweronthehill",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 3,
-   "story_id": 51054657,
-   "title": "150 Years of the Telephone",
-   "domain": "spectrum.ieee.org",
-   "score": 43,
-   "comments": 11,
-   "author": "sohkamyung",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51054158,
+   "title": "End of an Era",
+   "domain": "highcaffeinecontent.com",
+   "score": 370,
+   "comments": 302,
+   "author": "czottmann",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 4,
-   "story_id": 51052363,
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "domain": "washingtonpost.com",
-   "score": 117,
-   "comments": 4,
-   "author": "tosh",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51058181,
+   "title": "Happy Eyeballs v3 in Firefox",
+   "domain": "datatracker.ietf.org",
+   "score": 15,
+   "comments": 5,
+   "author": "doodlesdev",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 5,
-   "story_id": 51050669,
-   "title": "Inference Cooperative",
-   "domain": "docs.inference.coop",
-   "score": 286,
-   "comments": 110,
-   "author": "ntnsndr",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51058031,
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "domain": "science.org",
+   "score": 16,
+   "comments": 1,
+   "author": "surprisetalk",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 6,
-   "story_id": 51055600,
-   "title": "Bash is the only tool a coding agent needs",
-   "domain": "ytimesy.com",
-   "score": 8,
-   "comments": 5,
-   "author": "hkpatel",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51058093,
+   "title": "Bookworm is a 3D PDF reader",
+   "domain": "github.com",
+   "score": 11,
+   "comments": 0,
+   "author": "resarytrew",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 7,
-   "story_id": 51053511,
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "domain": "github.com",
-   "score": 105,
-   "comments": 49,
-   "author": "aiNohY6g",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51055742,
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "domain": "asminternational.org",
+   "score": 75,
+   "comments": 45,
+   "author": "rbanffy",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 8,
-   "story_id": 51053272,
-   "title": "I Built a Ruby Compiler",
-   "domain": "mpov.timmorgan.org",
-   "score": 89,
-   "comments": 54,
-   "author": "azhenley",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51050669,
+   "title": "Inference Cooperative",
+   "domain": "docs.inference.coop",
+   "score": 364,
+   "comments": 121,
+   "author": "ntnsndr",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 9,
-   "story_id": 51051998,
-   "title": "World's largest telescope dome perform its first half-turn",
-   "domain": "nautil.us",
-   "score": 70,
-   "comments": 19,
-   "author": "Tomte",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51052363,
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "domain": "washingtonpost.com",
+   "score": 176,
+   "comments": 20,
+   "author": "tosh",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 10,
-   "story_id": 51054983,
-   "title": "Evil Attractor States in LLMs",
-   "domain": "lesswrong.com",
-   "score": 21,
+   "story_id": 51056331,
+   "title": "In-browser STM32 bare metal Arduino-like IDE",
+   "domain": "eevblog.com",
+   "score": 49,
    "comments": 3,
-   "author": "crab2",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "author": "drozd",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 11,
-   "story_id": 51049398,
-   "title": "The Grug Brained Developer (2022)",
-   "domain": "grugbrain.dev",
-   "score": 573,
-   "comments": 188,
-   "author": "tosh",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51058253,
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "domain": "hardenedvault.com",
+   "score": 29,
+   "comments": 0,
+   "author": "nalaginrut",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 12,
-   "story_id": 51052301,
-   "title": "Challenging projects every programmer should try (2019)",
-   "domain": "austinhenley.com",
-   "score": 124,
-   "comments": 59,
-   "author": "azhenley",
-   "snapshot_at": "2026-12-26T01:13:25"
-  },
-  {
-   "rank": 13,
-   "story_id": 51049767,
-   "title": "Post-Millennium Problem 1",
-   "domain": "johncarlosbaez.wordpress.com",
-   "score": 100,
-   "comments": 37,
-   "author": "lokicik",
-   "snapshot_at": "2026-12-26T01:13:25"
-  },
-  {
-   "rank": 14,
-   "story_id": 51048642,
-   "title": "The Teletext Museum",
-   "domain": "teletext.mb21.co.uk",
-   "score": 51,
-   "comments": 13,
-   "author": "reqo",
-   "snapshot_at": "2026-12-26T01:13:25"
-  },
-  {
-   "rank": 15,
    "story_id": 51046184,
    "title": "A proposal for a new KDE design system",
    "domain": "thelibre.news",
-   "score": 96,
-   "comments": 59,
+   "score": 190,
+   "comments": 101,
    "author": "luyu_wu",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "snapshot_at": "2026-12-26T09:00:49"
+  },
+  {
+   "rank": 13,
+   "story_id": 51049398,
+   "title": "The Grug Brained Developer (2022)",
+   "domain": "grugbrain.dev",
+   "score": 649,
+   "comments": 203,
+   "author": "tosh",
+   "snapshot_at": "2026-12-26T09:00:49"
+  },
+  {
+   "rank": 14,
+   "story_id": 51053272,
+   "title": "I Built a Ruby Compiler",
+   "domain": "mpov.timmorgan.org",
+   "score": 144,
+   "comments": 84,
+   "author": "azhenley",
+   "snapshot_at": "2026-12-26T09:00:49"
+  },
+  {
+   "rank": 15,
+   "story_id": 51053511,
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "domain": "github.com",
+   "score": 171,
+   "comments": 93,
+   "author": "aiNohY6g",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 16,
-   "story_id": 51050196,
-   "title": "Found a backdoor on my NixOS laptop",
-   "domain": "discourse.nixos.org",
-   "score": 512,
-   "comments": 396,
-   "author": "aendruk",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51054657,
+   "title": "150 Years of the Telephone",
+   "domain": "spectrum.ieee.org",
+   "score": 94,
+   "comments": 25,
+   "author": "sohkamyung",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 17,
-   "story_id": 51050528,
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "domain": "news.ycombinator.com",
-   "score": 252,
-   "comments": 167,
-   "author": "dmitriisn",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51051998,
+   "title": "World's largest telescope dome perform its first half-turn",
+   "domain": "nautil.us",
+   "score": 124,
+   "comments": 56,
+   "author": "Tomte",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 18,
    "story_id": 51047663,
    "title": "C-Portify: USB-B to USB-C conversion kit",
    "domain": "github.com",
-   "score": 124,
-   "comments": 25,
+   "score": 203,
+   "comments": 55,
    "author": "CTOSian",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 19,
-   "story_id": 51053188,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "domain": "twitter.com",
-   "score": 187,
-   "comments": 116,
-   "author": "enraged_camel",
-   "snapshot_at": "2026-12-26T01:13:25"
-  },
-  {
-   "rank": 20,
-   "story_id": 51053113,
-   "title": "Hy4.1 Flash",
-   "domain": "github.com",
-   "score": 103,
-   "comments": 15,
-   "author": "tosh",
-   "snapshot_at": "2026-12-26T01:13:25"
-  },
-  {
-   "rank": 21,
    "story_id": 51051835,
    "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
    "domain": "youtube.com",
-   "score": 39,
-   "comments": 7,
+   "score": 117,
+   "comments": 15,
    "author": "thunderbong",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "snapshot_at": "2026-12-26T09:00:49"
+  },
+  {
+   "rank": 20,
+   "story_id": 51049767,
+   "title": "Post-Millennium Problem 1",
+   "domain": "johncarlosbaez.wordpress.com",
+   "score": 143,
+   "comments": 58,
+   "author": "lokicik",
+   "snapshot_at": "2026-12-26T09:00:49"
+  },
+  {
+   "rank": 21,
+   "story_id": 51052301,
+   "title": "Challenging projects every programmer should try (2019)",
+   "domain": "austinhenley.com",
+   "score": 185,
+   "comments": 90,
+   "author": "azhenley",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 22,
-   "story_id": 51051890,
-   "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
-   "domain": "github.com",
-   "score": 63,
-   "comments": 9,
-   "author": "johnnysilicio",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51050528,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "domain": "news.ycombinator.com",
+   "score": 306,
+   "comments": 204,
+   "author": "dmitriisn",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 23,
-   "story_id": 51051727,
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "domain": "developers.googleblog.com",
-   "score": 40,
-   "comments": 1,
-   "author": "saikatsg",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51054983,
+   "title": "Evil Attractor States in LLMs",
+   "domain": "lesswrong.com",
+   "score": 186,
+   "comments": 117,
+   "author": "crab2",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 24,
-   "story_id": 51053701,
-   "title": "Recreation of the EIM-1 wedding alignment incident",
-   "domain": "heartofthelake.art",
-   "score": 38,
-   "comments": 34,
-   "author": "dr_hur",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51048642,
+   "title": "The Teletext Museum",
+   "domain": "teletext.mb21.co.uk",
+   "score": 66,
+   "comments": 16,
+   "author": "reqo",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 25,
-   "story_id": 51051252,
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "domain": "rejigged.app",
-   "score": 65,
-   "comments": 19,
-   "author": "watersb1323",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51053188,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "domain": "twitter.com",
+   "score": 360,
+   "comments": 231,
+   "author": "enraged_camel",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 26,
-   "story_id": 51048204,
-   "title": "A V.92 software modem that connects to real modems, plus the BBS",
-   "domain": "github.com",
-   "score": 43,
-   "comments": 10,
-   "author": "rmoriz",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51027595,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "domain": "semafor.com",
+   "score": 1926,
+   "comments": 695,
+   "author": "jorispeeters",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 27,
-   "story_id": 51052017,
-   "title": "What makes a quantum programming language?",
-   "domain": "abhamra.com",
-   "score": 45,
-   "comments": 9,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51050196,
+   "title": "Found a backdoor on my NixOS laptop",
+   "domain": "discourse.nixos.org",
+   "score": 594,
+   "comments": 465,
+   "author": "aendruk",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 28,
-   "story_id": 51052794,
-   "title": "Jev 1.16",
-   "domain": "typesafe.ai",
-   "score": 145,
-   "comments": 79,
-   "author": "solatic",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51025885,
+   "title": "Shellvetica",
+   "domain": "eieio.games",
+   "score": 1453,
+   "comments": 168,
+   "author": "samwho",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 29,
-   "story_id": 51049698,
-   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "story_id": 51048204,
+   "title": "A V.92 software modem that connects to real modems, plus the BBS",
    "domain": "github.com",
-   "score": 128,
-   "comments": 45,
-   "author": "vegetable",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "score": 75,
+   "comments": 15,
+   "author": "rmoriz",
+   "snapshot_at": "2026-12-26T09:00:49"
   },
   {
    "rank": 30,
-   "story_id": 51050983,
-   "title": "Ask HN: Christmas HN Edition?",
-   "domain": "news.ycombinator.com",
-   "score": 143,
-   "comments": 56,
-   "author": "hmokiguess",
-   "snapshot_at": "2026-12-26T01:13:25"
+   "story_id": 51051727,
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "domain": "developers.googleblog.com",
+   "score": 69,
+   "comments": 6,
+   "author": "saikatsg",
+   "snapshot_at": "2026-12-26T09:00:49"
   }
  ],
  "quality": {
@@ -945,10 +945,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 18443,
-   "fct_stories": 6029
+   "stg_snapshots": 18542,
+   "fct_stories": 6053
   },
-  "newest_snapshot_at": "2026-12-26T01:13:25+00:00",
+  "newest_snapshot_at": "2026-12-26T09:00:49+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
