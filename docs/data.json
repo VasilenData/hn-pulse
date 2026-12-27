@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:53:31+00:00",
+ "generated_at": "2026-12-27T05:50:10+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -413,20 +413,27 @@
    "distinct_stories": 182,
    "avg_score": 266.9,
    "avg_comments": 130.6
+  },
+  {
+   "day": "2026-12-27",
+   "snapshots": 1,
+   "distinct_stories": 99,
+   "avg_score": 194.2,
+   "avg_comments": 99.0
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 496,
-   "avg_peak_score": 154.6,
-   "total_comments": 30618
+   "stories": 503,
+   "avg_peak_score": 153.0,
+   "total_comments": 30693
   },
   {
    "domain": "twitter.com",
    "stories": 142,
-   "avg_peak_score": 206.5,
-   "total_comments": 16834
+   "avg_peak_score": 206.7,
+   "total_comments": 16839
   },
   {
    "domain": "theguardian.com",
@@ -449,14 +456,14 @@
   {
    "domain": "arxiv.org",
    "stories": 60,
-   "avg_peak_score": 89.6,
-   "total_comments": 1798
+   "avg_peak_score": 90.0,
+   "total_comments": 1807
   },
   {
    "domain": "youtube.com",
    "stories": 54,
-   "avg_peak_score": 91.4,
-   "total_comments": 2559
+   "avg_peak_score": 91.5,
+   "total_comments": 2560
   },
   {
    "domain": "arstechnica.com",
@@ -484,9 +491,9 @@
   },
   {
    "domain": "theregister.com",
-   "stories": 31,
-   "avg_peak_score": 109.5,
-   "total_comments": 1920
+   "stories": 32,
+   "avg_peak_score": 106.3,
+   "total_comments": 1921
   },
   {
    "domain": "ft.com",
@@ -495,53 +502,53 @@
    "total_comments": 2121
   },
   {
-   "domain": "en.wikipedia.org",
+   "domain": "reddit.com",
    "stories": 29,
-   "avg_peak_score": 32.6,
-   "total_comments": 305
+   "avg_peak_score": 222.6,
+   "total_comments": 3218
   },
   {
-   "domain": "anthropic.com",
-   "stories": 28,
-   "avg_peak_score": 280.0,
-   "total_comments": 6690
+   "domain": "en.wikipedia.org",
+   "stories": 29,
+   "avg_peak_score": 33.7,
+   "total_comments": 308
   }
  ],
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 233,
-   "avg_peak_score": 137.1
+   "stories": 236,
+   "avg_peak_score": 136.4
   },
   {
    "posted_hour_utc": 1,
-   "stories": 183,
-   "avg_peak_score": 138.3
+   "stories": 187,
+   "avg_peak_score": 135.6
   },
   {
    "posted_hour_utc": 2,
-   "stories": 169,
-   "avg_peak_score": 145.8
+   "stories": 177,
+   "avg_peak_score": 140.8
   },
   {
    "posted_hour_utc": 3,
-   "stories": 182,
-   "avg_peak_score": 126.2
+   "stories": 188,
+   "avg_peak_score": 122.6
   },
   {
    "posted_hour_utc": 4,
-   "stories": 161,
-   "avg_peak_score": 121.4
+   "stories": 168,
+   "avg_peak_score": 116.9
   },
   {
    "posted_hour_utc": 5,
-   "stories": 157,
-   "avg_peak_score": 122.9
+   "stories": 159,
+   "avg_peak_score": 121.6
   },
   {
    "posted_hour_utc": 6,
    "stories": 109,
-   "avg_peak_score": 161.1
+   "avg_peak_score": 162.6
   },
   {
    "posted_hour_utc": 7,
@@ -550,8 +557,8 @@
   },
   {
    "posted_hour_utc": 8,
-   "stories": 125,
-   "avg_peak_score": 173.9
+   "stories": 126,
+   "avg_peak_score": 173.3
   },
   {
    "posted_hour_utc": 9,
@@ -561,72 +568,72 @@
   {
    "posted_hour_utc": 10,
    "stories": 145,
-   "avg_peak_score": 199.2
+   "avg_peak_score": 199.6
   },
   {
    "posted_hour_utc": 11,
    "stories": 171,
-   "avg_peak_score": 208.6
+   "avg_peak_score": 208.9
   },
   {
    "posted_hour_utc": 12,
-   "stories": 212,
-   "avg_peak_score": 251.5
+   "stories": 213,
+   "avg_peak_score": 250.4
   },
   {
    "posted_hour_utc": 13,
    "stories": 265,
-   "avg_peak_score": 180.5
+   "avg_peak_score": 180.7
   },
   {
    "posted_hour_utc": 14,
    "stories": 398,
-   "avg_peak_score": 187.4
+   "avg_peak_score": 187.9
   },
   {
    "posted_hour_utc": 15,
    "stories": 423,
-   "avg_peak_score": 171.8
+   "avg_peak_score": 173.3
   },
   {
    "posted_hour_utc": 16,
-   "stories": 384,
-   "avg_peak_score": 170.1
+   "stories": 385,
+   "avg_peak_score": 171.0
   },
   {
    "posted_hour_utc": 17,
-   "stories": 429,
+   "stories": 430,
    "avg_peak_score": 181.1
   },
   {
    "posted_hour_utc": 18,
-   "stories": 426,
-   "avg_peak_score": 194.5
+   "stories": 427,
+   "avg_peak_score": 194.2
   },
   {
    "posted_hour_utc": 19,
    "stories": 380,
-   "avg_peak_score": 182.6
+   "avg_peak_score": 183.1
   },
   {
    "posted_hour_utc": 20,
-   "stories": 379,
-   "avg_peak_score": 129.5
+   "stories": 381,
+   "avg_peak_score": 130.1
   },
   {
    "posted_hour_utc": 21,
-   "stories": 359,
-   "avg_peak_score": 160.9
+   "stories": 362,
+   "avg_peak_score": 160.7
   },
   {
    "posted_hour_utc": 22,
-   "stories": 307,
-   "avg_peak_score": 118.8
+   "stories": 310,
+   "avg_peak_score": 118.0
   },
   {
    "posted_hour_utc": 23,
-   "stories": 259,
-   "avg_peak_score": 168.8
+   "stories": 262,
+   "avg_peak_score": 167.6
   }
  ],
  "mart_front_page_now": [
@@ -635,300 +642,300 @@
    "story_id": 51062875,
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "domain": "epoch.ai",
-   "score": 588,
-   "comments": 241,
+   "score": 915,
+   "comments": 371,
    "author": "ksec",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 2,
-   "story_id": 51066416,
-   "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-   "domain": "ukpirateradio.co.uk",
-   "score": 53,
-   "comments": 6,
-   "author": "rdmuser",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070318,
+   "title": "New Model Decay",
+   "domain": "jeremycai.com",
+   "score": 23,
+   "comments": 16,
+   "author": "jjeremycai",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 3,
-   "story_id": 51055663,
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "domain": "michiganmedicine.org",
-   "score": 184,
-   "comments": 35,
-   "author": "geox",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51065904,
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "domain": "media.mit.edu",
+   "score": 140,
+   "comments": 7,
+   "author": "ndr",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 4,
-   "story_id": 51061881,
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "domain": "news.ycombinator.com",
-   "score": 1016,
-   "comments": 745,
-   "author": "thelamer",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070087,
+   "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+   "domain": "bsos.umd.edu",
+   "score": 24,
+   "comments": 17,
+   "author": "gmays",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 5,
-   "story_id": 51066178,
-   "title": "C/C++: Faster Than Light Compiler",
-   "domain": "rysana.com",
-   "score": 32,
-   "comments": 20,
-   "author": "magoghm",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070392,
+   "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+   "domain": "tianxingwu.github.io",
+   "score": 11,
+   "comments": 2,
+   "author": "JDDunn9",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 6,
-   "story_id": 51063954,
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "domain": "stepsecurity.io",
-   "score": 105,
-   "comments": 31,
-   "author": "acossta",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070142,
+   "title": "Dither is a programming language for creative coding",
+   "domain": "dither-lang.netlify.app",
+   "score": 24,
+   "comments": 2,
+   "author": "droidjj",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 7,
-   "story_id": 51066798,
-   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-   "domain": "lesswrong.com",
-   "score": 16,
-   "comments": 0,
-   "author": "dguard",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070257,
+   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "domain": "osaidefense.org",
+   "score": 18,
+   "comments": 1,
+   "author": "simonpure",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 8,
-   "story_id": 51057952,
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "domain": "archaeologymag.com",
-   "score": 114,
-   "comments": 17,
-   "author": "geox",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51061881,
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "domain": "news.ycombinator.com",
+   "score": 1532,
+   "comments": 1083,
+   "author": "thelamer",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 9,
-   "story_id": 51032454,
-   "title": "We Built the Saturn V",
-   "domain": "smithsonianmag.com",
-   "score": 64,
-   "comments": 18,
-   "author": "johnnyballgame",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51069573,
+   "title": "Show HN: An ESP32 Car Gauge",
+   "domain": "github.com",
+   "score": 39,
+   "comments": 12,
+   "author": "subtlemuffins",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 10,
-   "story_id": 51061657,
-   "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
-   "domain": "aaronfeller.substack.com",
-   "score": 182,
-   "comments": 230,
-   "author": "JohnHammersley",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070233,
+   "title": "Parrot \u2013 Find tests that pass without testing anything",
+   "domain": "github.com",
+   "score": 12,
+   "comments": 0,
+   "author": "gg2574",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 11,
-   "story_id": 51053815,
-   "title": "Roughly Here: Finds where you are from network delay alone",
-   "domain": "roughlyhere.com",
-   "score": 142,
-   "comments": 67,
-   "author": "theanonymousone",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51069516,
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "domain": "github.com",
+   "score": 43,
+   "comments": 9,
+   "author": "fivebuckshop",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 12,
-   "story_id": 51060641,
-   "title": "Simpler, Faster, Alternative to Nix",
-   "domain": "namios.dev",
-   "score": 285,
-   "comments": 140,
-   "author": "kunnbb",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51066416,
+   "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+   "domain": "ukpirateradio.co.uk",
+   "score": 164,
+   "comments": 43,
+   "author": "rdmuser",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 13,
-   "story_id": 51052680,
-   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-   "domain": "github.com",
-   "score": 77,
-   "comments": 15,
-   "author": "ejboy",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51066798,
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "domain": "lesswrong.com",
+   "score": 144,
+   "comments": 35,
+   "author": "dguard",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 14,
-   "story_id": 51054650,
-   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-   "domain": "arxiv.org",
-   "score": 52,
-   "comments": 10,
-   "author": "Bluestein",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51055663,
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "domain": "michiganmedicine.org",
+   "score": 291,
+   "comments": 72,
+   "author": "geox",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 15,
-   "story_id": 51066780,
-   "title": "Embrace the suck",
-   "domain": "arslan.io",
-   "score": 5,
-   "comments": 1,
-   "author": "gpi",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51033495,
+   "title": "Revisiting Windows NT circa April 1991",
+   "domain": "pcjs.org",
+   "score": 8,
+   "comments": 0,
+   "author": "wewewedxfgdf",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 16,
-   "story_id": 51058779,
-   "title": "Moonotype: A font that runs Lua",
-   "domain": "moonotype.jross.dev",
-   "score": 60,
-   "comments": 13,
-   "author": "namjh",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51069669,
+   "title": "Ask HN: How Would AI Smell?",
+   "domain": "news.ycombinator.com",
+   "score": 51,
+   "comments": 50,
+   "author": "alexgyurov",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 17,
-   "story_id": 51024835,
-   "title": "Midnight in Hanoi",
-   "domain": "vincecoppola.substack.com",
-   "score": 8,
-   "comments": 0,
-   "author": "NaOH",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51061657,
+   "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+   "domain": "aaronfeller.substack.com",
+   "score": 335,
+   "comments": 357,
+   "author": "JohnHammersley",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 18,
-   "story_id": 51059688,
-   "title": "Logic Theorist",
-   "domain": "en.wikipedia.org",
-   "score": 64,
-   "comments": 3,
-   "author": "nill0",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51057952,
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "domain": "archaeologymag.com",
+   "score": 206,
+   "comments": 51,
+   "author": "geox",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 19,
-   "story_id": 51052870,
-   "title": "CosyAI: Cooperative Self-Hosting",
-   "domain": "cosyai.org",
-   "score": 72,
-   "comments": 20,
-   "author": "layer8",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51068052,
+   "title": "The Art of the Holzhausen",
+   "domain": "slate.com",
+   "score": 50,
+   "comments": 10,
+   "author": "flannery",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 20,
-   "story_id": 51061402,
-   "title": "We are investigating a security incident affecting the Gem platform",
-   "domain": "status.gem.com",
-   "score": 102,
-   "comments": 64,
-   "author": "jequals5",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51053815,
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "domain": "roughlyhere.com",
+   "score": 262,
+   "comments": 111,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 21,
-   "story_id": 51063338,
-   "title": "My blog does not have DNSSEC any more",
-   "domain": "ralfj.de",
-   "score": 54,
-   "comments": 23,
-   "author": "ndr",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51032454,
+   "title": "We Built the Saturn V",
+   "domain": "smithsonianmag.com",
+   "score": 154,
+   "comments": 49,
+   "author": "johnnyballgame",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 22,
-   "story_id": 51058031,
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "domain": "science.org",
-   "score": 155,
-   "comments": 176,
-   "author": "surprisetalk",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51047491,
+   "title": "Rethinking the Linux desktop as a terminal multiplexer",
+   "domain": "ratspace.io",
+   "score": 59,
+   "comments": 24,
+   "author": "orhunp",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 23,
-   "story_id": 51059526,
-   "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-   "domain": "github.com",
-   "score": 212,
-   "comments": 62,
-   "author": "tuct",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51063954,
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "domain": "stepsecurity.io",
+   "score": 171,
+   "comments": 80,
+   "author": "acossta",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 24,
-   "story_id": 51028505,
-   "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
-   "domain": "beautifulbooks.info",
-   "score": 14,
+   "story_id": 51069721,
+   "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+   "domain": "csb.gov",
+   "score": 15,
    "comments": 2,
-   "author": "rdmuser",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "author": "Jimmc414",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 25,
-   "story_id": 51062162,
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "domain": "reddit.com",
-   "score": 439,
-   "comments": 209,
-   "author": "Betelbuddy",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51052680,
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "domain": "github.com",
+   "score": 168,
+   "comments": 31,
+   "author": "ejboy",
+   "snapshot_at": "2026-12-27T05:50:03"
+  },
+  {
+   "rank": 26,
+   "story_id": 51036435,
+   "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+   "domain": "eetasia.com",
+   "score": 12,
+   "comments": 0,
+   "author": "giuliomagnifico",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 27,
-   "story_id": 51059804,
-   "title": "London's facial recognition cameras blur the lines between security and privacy",
-   "domain": "cnn.com",
-   "score": 99,
-   "comments": 124,
-   "author": "cisc",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51025944,
+   "title": "Why milk comes in bags in parts of Canada (2020)",
+   "domain": "cbc.ca",
+   "score": 57,
+   "comments": 105,
+   "author": "mooreds",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 28,
-   "story_id": 51063238,
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "domain": "news.ycombinator.com",
-   "score": 219,
-   "comments": 208,
-   "author": "pacarvalho",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51070619,
+   "title": "Europe builds world-class EVs \u2013 but will Americans pay the price?",
+   "domain": "theverge.com",
+   "score": 10,
+   "comments": 0,
+   "author": "diogofonseca",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 29,
-   "story_id": 51062716,
-   "title": "Global Blackboard service outage due to security incident",
-   "domain": "status.blackboard.com",
-   "score": 103,
-   "comments": 40,
-   "author": "dwm",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51032086,
+   "title": "Chia Amisola: There Are No Gardens on the Internet",
+   "domain": "artlab.hyundai.com",
+   "score": 19,
+   "comments": 3,
+   "author": "momentmaker",
+   "snapshot_at": "2026-12-27T05:50:03"
   },
   {
    "rank": 30,
-   "story_id": 51063812,
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "domain": "news.ycombinator.com",
-   "score": 138,
-   "comments": 158,
-   "author": "shakermaker83",
-   "snapshot_at": "2026-12-26T21:53:23"
-  },
-  {
-   "rank": 31,
-   "story_id": 51061126,
-   "title": "Ask HN: Why are phone networks not compromised yet?",
-   "domain": "news.ycombinator.com",
-   "score": 152,
-   "comments": 138,
-   "author": "ilumanty",
-   "snapshot_at": "2026-12-26T21:53:23"
+   "story_id": 51062572,
+   "title": "How BART Works",
+   "domain": "gaissmai.github.io",
+   "score": 30,
+   "comments": 18,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-27T05:50:03"
   }
  ],
  "quality": {
@@ -945,10 +952,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 18839,
-   "fct_stories": 6110
+   "stg_snapshots": 18938,
+   "fct_stories": 6156
   },
-  "newest_snapshot_at": "2026-12-26T21:53:23+00:00",
+  "newest_snapshot_at": "2026-12-27T05:50:03+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
