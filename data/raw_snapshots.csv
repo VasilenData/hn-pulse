@@ -19234,3 +19234,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-28T01:09:56+00:00,98,51067022,Reflections on Gandhi (1949),https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/,georgex7,67,79,2026-12-26T21:38:21+00:00
 2026-12-28T01:09:56+00:00,99,51058031,Abandonment of safe medical advice by LLMs under patient resistance,https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F,surprisetalk,215,228,2026-12-26T06:21:09+00:00
 2026-12-28T01:09:56+00:00,100,51024835,Midnight in Hanoi,https://vincecoppola.substack.com/p/midnight-in-hanoi,NaOH,58,14,2026-12-23T16:02:12+00:00
+2026-12-28T11:37:14+00:00,1,51085372,I Give Up on Games,https://ivysly.com/blog/i-give-up-on-games,Fraterkes,59,29,2026-12-28T10:49:57+00:00
+2026-12-28T11:37:14+00:00,2,51083345,I'm Exhausted,,eayurt,719,306,2026-12-28T07:38:47+00:00
+2026-12-28T11:37:14+00:00,3,51081074,Writing Leads to Thinking,https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/,pavel_lishin,464,110,2026-12-28T02:59:06+00:00
+2026-12-28T11:37:14+00:00,4,51080048,M4 Max on Linux: up to 2.8× the battery life,https://axxzywastaken.github.io/aurora-feed/,cwaffles,557,284,2026-12-28T00:56:44+00:00
+2026-12-28T11:37:14+00:00,5,51084032,Joining Thinking Machines,https://www.andyrdt.com/posts/joining-thinking-machines,gwgundersen,56,13,2026-12-28T08:42:48+00:00
+2026-12-28T11:37:14+00:00,6,51074546,"Pulling up the ladder, locking down the future",https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/,joshstrange,1518,630,2026-12-27T15:02:38+00:00
+2026-12-28T11:37:14+00:00,7,51083908,Playing Chess with Astra and Fable,https://alexandershov.github.io/playing-chess-with-astra-and-fable/,NigelTufnel,76,28,2026-12-28T08:31:20+00:00
+2026-12-28T11:37:14+00:00,8,51084326,U.S. Has Launched Military Strike on Cuba,https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military,illidan1000,319,235,2026-12-28T09:09:05+00:00
+2026-12-28T11:37:14+00:00,9,51080837,Anthropic engineer confirms putting a trojan in Claude Desktop,https://twitter.com/addyosmani/status/2137276318526148657,stefan_,1592,452,2026-12-28T02:32:15+00:00
+2026-12-28T11:37:14+00:00,10,51081476,University of Arizona Systems Down After Cybersecurity Incident,https://it.arizona.edu/incident,ircompute,108,9,2026-12-28T03:45:35+00:00
+2026-12-28T11:37:14+00:00,11,51079983,"Ansible Galaxy down over 24 hours, no ETA for recovery",https://status.ansible.community,geerlingguy,161,65,2026-12-28T00:46:43+00:00
+2026-12-28T11:37:14+00:00,12,51080177,Ask HN: What are you building in your Christmas holidays?,,cookiengineer,142,360,2026-12-28T01:14:56+00:00
+2026-12-28T11:37:14+00:00,13,51075712,JSON Huang: an algorithm for parsing JSON on GPUs,http://chunkofcoal.com/posts/gpu-json/,matthewmatthew,588,103,2026-12-27T16:51:00+00:00
+2026-12-28T11:37:14+00:00,14,51079804,AI in 2050: Three obsessions and a utopia,https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/,andsoitis,143,84,2026-12-28T00:19:36+00:00
+2026-12-28T11:37:14+00:00,15,51027024,A 3.7B-year-old continental core in Botswana is rewriting plate tectonics,https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics,jethronethro,42,3,2026-12-23T18:38:31+00:00
+2026-12-28T11:37:14+00:00,16,51072633,New Collision Attacks on SHA-512,https://eprint.iacr.org/2026/3595,quantumauditlab,623,187,2026-12-27T11:10:56+00:00
+2026-12-28T11:37:14+00:00,17,51081936,FM Radio Cartridge for Game Boy,https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html,mindracer,104,8,2026-12-28T04:39:26+00:00
+2026-12-28T11:37:14+00:00,18,51080911,My Little Software Factory,https://obryant.dev/p/little-software-factory/,jacobobryant,98,42,2026-12-28T02:42:00+00:00
+2026-12-28T11:37:14+00:00,19,51085152,Exploring CPU Caches,https://david.alvarezrosa.com/posts/exploring-cpu-caches/,dalvrosa,10,0,2026-12-28T10:30:31+00:00
+2026-12-28T11:37:14+00:00,20,51084462,NetHack 5.0.1,https://www.nethack.org/common/index.html,paraiuspau,13,0,2026-12-28T09:21:31+00:00
+2026-12-28T11:37:14+00:00,21,51050531,Got a New Phone? Here's How to Melt Your Old One with Thermite,https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/,zdw,15,5,2026-12-25T15:34:32+00:00
+2026-12-28T11:37:14+00:00,22,51073734,Tinyapps.org: catalog of <1.44MB software for Windows and Mac,https://tinyapps.org/,_mpn_,397,81,2026-12-27T13:45:12+00:00
+2026-12-28T11:37:14+00:00,23,51080492,Researchers use RH lean formalization to leap frog Qwens's math abilities,https://arxiv.org/abs/2612.32252,kakedadaba,120,53,2026-12-28T01:49:16+00:00
+2026-12-28T11:37:14+00:00,24,51085572,"Scientists found the missing nutrients bees need, boosting colonies up to 15x",https://www.sciencedaily.com/releases/2026/12/261220203223.htm,agos,10,0,2026-12-28T11:09:37+00:00
+2026-12-28T11:37:14+00:00,25,51079811,Running neural nets in Super Mario Bros. via arbitrary code execution,https://echo.ls/smb1-ace/,maplet,91,28,2026-12-28T00:21:13+00:00
+2026-12-28T11:37:14+00:00,26,51045308,Everything I know about arithmetic tensor geometry,http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html,u1hcw9nx,183,47,2026-12-25T02:05:02+00:00
+2026-12-28T11:37:14+00:00,27,51038736,My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle,https://fabian-kuebler.com/posts/ambitious-christmas-present/,FabianCarbonara,29,12,2026-12-24T15:21:47+00:00
+2026-12-28T11:37:14+00:00,28,51074580,Model_Citizens: 40th Chaos Communication Congress,https://events.ccc.de/congress/2026/infos/startpage.html,sebastian_z,278,130,2026-12-27T15:05:27+00:00
+2026-12-28T11:37:14+00:00,29,51073598,"Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",https://epoch.ai/data-insights/nvidia-euv-capacity-share,acossta,411,321,2026-12-27T13:29:24+00:00
+2026-12-28T11:37:14+00:00,30,51072336,Asahi Linux Progress Linux 7.4,https://asahilinux.org/2026/12/progress-report-7-4/,hjun1052,526,208,2026-12-27T10:13:54+00:00
+2026-12-28T11:37:14+00:00,31,51058395,The Fate of Classics,https://acoup.blog/2026/12/04/collections-the-fate-of-classics/,jdjxicndkso,45,14,2026-12-26T07:25:32+00:00
+2026-12-28T11:37:14+00:00,32,51079241,"Anthropic engineer: ""Claude should be allowed to kill in some circumstances""",https://twitter.com/nicodalporto/status/2137242152950452287,rot33,456,329,2026-12-27T23:05:55+00:00
+2026-12-28T11:37:14+00:00,33,51080118,Why people don't use RSS readers,https://dynomight.net/feed-readers/,Curiositry,174,85,2026-12-28T01:08:01+00:00
+2026-12-28T11:37:14+00:00,34,51024641,Show HN: Bureau – Write your C++ game UI with React,https://bureau.tubatuba.net/,phaser,6,4,2026-12-23T15:47:01+00:00
+2026-12-28T11:37:14+00:00,35,51084404,The Fault Lines Under the AI Boom,https://www.innerkore.com/blog/ai-boom-fault-lines/,DonAtimator,5,1,2026-12-28T09:15:47+00:00
+2026-12-28T11:37:14+00:00,36,51072509,"He was one of the world’s most wanted men, so he bought a west African country",https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country,bryanrasmussen,365,186,2026-12-27T10:48:46+00:00
+2026-12-28T11:37:14+00:00,37,51035710,I spent 4 days trying to fake a human mouse,https://sylvestre.dev/blog/human-mouse-movement,kugurerdem,377,118,2026-12-24T10:27:21+00:00
+2026-12-28T11:37:14+00:00,38,51076855,New stool test detects 90% of colorectal cancer cases,https://www.sciencedaily.com/releases/2026/12/261220230524.htm,brandonb,385,137,2026-12-27T18:46:34+00:00
+2026-12-28T11:37:14+00:00,39,51061178,Ove-the-Air Computation Uses Interference to Crunch Data,https://spectrum.ieee.org/wireless-network-over-air-computation,yubblegum,25,0,2026-12-26T14:08:57+00:00
+2026-12-28T11:37:14+00:00,40,51075346,Jucheware: The Everyday Software of North Korean IT Workers [video],https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers,freelaptops,99,16,2026-12-27T16:16:26+00:00
+2026-12-28T11:37:14+00:00,41,51036952,DotMatrix: A coding font struck dot by dot,https://gissio.github.io/font_DotMatrix/,g0xA52A2A,16,2,2026-12-24T12:51:29+00:00
+2026-12-28T11:37:14+00:00,42,51085553,Insecure RSA Keys in China's Passport-Issuing Certificates,https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html,hannob,4,0,2026-12-28T11:07:42+00:00
+2026-12-28T11:37:14+00:00,43,51060602,"China's lab-grown diamond boom, fading demand squeeze global industry",https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/,arealaccount,36,6,2026-12-26T13:03:53+00:00
+2026-12-28T11:37:14+00:00,44,51079145,Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10,https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/,runtimenotes,63,5,2026-12-27T22:55:25+00:00
+2026-12-28T11:37:14+00:00,45,51076992,"Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/,todsacerdoti,85,18,2026-12-27T19:02:55+00:00
+2026-12-28T11:37:14+00:00,46,51071146,Dav1d 1.6.0 Concorde,https://jbkempf.com/blog/2026/dav1d-1.6.0/,ksec,266,55,2026-12-27T06:48:48+00:00
+2026-12-28T11:37:14+00:00,47,51080516,How to make atomically precise materials,https://playground.thrice.me/mbe/,groznyj,25,4,2026-12-28T01:53:02+00:00
+2026-12-28T11:37:14+00:00,48,51036693,"Tailremote, a WebRTC desktop streaming that fits on a floppy",https://github.com/LewisOrton/tailremote,gigatexal,142,42,2026-12-24T12:27:54+00:00
+2026-12-28T11:37:14+00:00,49,51081274,Show HN: Multiplayer ADE for Teams Alignment,https://chord.xerus.ai,raghav0610,13,3,2026-12-28T03:23:34+00:00
+2026-12-28T11:37:14+00:00,50,51042938,Frequency Modulation Synthesis,https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/,DesaiAshu,62,2,2026-12-24T21:23:17+00:00
+2026-12-28T11:37:14+00:00,51,51024725,Predictive store forwarding on Zen 3,https://hexrat.cc/pages/blog/2026_12_23,renehsz,60,16,2026-12-23T15:53:17+00:00
+2026-12-28T11:37:14+00:00,52,51084909,"After 26 years, Freenet 1.0 released",https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released,MilnerRoute,6,0,2026-12-28T10:08:47+00:00
+2026-12-28T11:37:14+00:00,53,51062875,Frontier AI arrives in laptop-sized open models approximately 11 months later,https://epoch.ai/data-insights/laptop-open-models-eci-gap,ksec,1183,471,2026-12-26T16:19:19+00:00
+2026-12-28T11:37:14+00:00,54,51070087,"Meta-review identifies what works and what doesn't, to reduce crime and violence",https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and,gmays,237,490,2026-12-27T03:47:52+00:00
+2026-12-28T11:37:14+00:00,55,51035138,You Can't Force People to Fix Things: An Interview with Colin Percival,https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/,luu,188,87,2026-12-24T09:07:27+00:00
+2026-12-28T11:37:14+00:00,56,51073273,"Ask HN: What is your favorite deep, elegant, or beautiful explanation?",,joddystreet,413,434,2026-12-27T12:48:39+00:00
+2026-12-28T11:37:14+00:00,57,51085084,US Strikes Cuba,https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike,DSingularity,4,1,2026-12-28T10:24:09+00:00
+2026-12-28T11:37:14+00:00,58,51077249,AI debt insurance cost surges to record level,https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de,cs702,224,157,2026-12-27T19:28:49+00:00
+2026-12-28T11:37:14+00:00,59,51072023,"Japan's word of the year is 'gyurareru', a term for losing your job to AI",https://www.nippon.com/en/articles/-/58275,DeepLogin,550,273,2026-12-27T09:16:39+00:00
+2026-12-28T11:37:14+00:00,60,51070459,Intel GPU D270: Software Ready for Evolving AI Models,https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html,peter_d_sherman,145,77,2026-12-27T04:46:00+00:00
+2026-12-28T11:37:14+00:00,61,51053626,"Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/,gslin,69,6,2026-12-25T20:38:25+00:00
+2026-12-28T11:37:14+00:00,62,51023882,I built a camera lens that works like the human eye [video],https://www.youtube.com/watch?v=C0heNYbhG3s,NordStreamYacht,182,18,2026-12-23T14:53:05+00:00
+2026-12-28T11:37:14+00:00,63,51065904,Filling arbitrary shapes with non-overlapping procedural floral patterns,https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/,ndr,616,48,2026-12-26T20:01:22+00:00
+2026-12-28T11:37:14+00:00,64,51067212,State of Obsidian 2026,https://obsidian.md/2026/,kepano,268,179,2026-12-26T21:54:54+00:00
+2026-12-28T11:37:14+00:00,65,51080991,"Virtua Fighter: Unused Graphics and Models, and More",https://sudden-desu.net/entry/virtua-fighter/,atan2,8,0,2026-12-28T02:50:02+00:00
+2026-12-28T11:37:14+00:00,66,51080423,Phonon Nano,https://www.fermionresearch.com/research/phonon-nano/,gmays,13,1,2026-12-28T01:41:33+00:00
+2026-12-28T11:37:14+00:00,67,51084368,Crashes on a Louisiana road grown by 3k% since Meta data center construction,https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone,DeepLogin,5,0,2026-12-28T09:12:32+00:00
+2026-12-28T11:37:14+00:00,68,51075782,Windows 3.1 source code leaked,https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/,todsacerdoti,182,42,2026-12-27T16:58:30+00:00
+2026-12-28T11:37:14+00:00,69,51072320,Full Birch and Swinnerton-Dyer Conjecture,https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026,bananaflag,107,28,2026-12-27T10:10:21+00:00
+2026-12-28T11:37:14+00:00,70,51063954,Proxmox VE flaw lets container console users run commands as root on the host,https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root,acossta,221,102,2026-12-26T17:35:31+00:00
+2026-12-28T11:37:14+00:00,71,51066798,Is buffer overflow detection already clean in Qwen3-32B?,https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b,dguard,197,45,2026-12-26T21:18:28+00:00
+2026-12-28T11:37:14+00:00,72,51033495,Revisiting Windows NT circa April 1991,https://www.pcjs.org/blog/2026/12/21/,wewewedxfgdf,108,49,2026-12-24T05:09:37+00:00
+2026-12-28T11:37:14+00:00,73,51082303,Ask HN: What does AI 2.0 look like?,,bmo-tech55,14,24,2026-12-28T05:26:04+00:00
+2026-12-28T11:37:14+00:00,74,51025885,Shellvetica,https://eieio.games/shellvetica/,samwho,1491,168,2026-12-23T17:13:48+00:00
+2026-12-28T11:37:14+00:00,75,51032454,We Built the Saturn V,https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/,johnnyballgame,194,66,2026-12-24T02:53:05+00:00
+2026-12-28T11:37:14+00:00,76,51061881,Tell HN: Everyone is building something and no one is using anything,,thelamer,1862,1337,2026-12-26T15:10:46+00:00
+2026-12-28T11:37:14+00:00,77,51066178,C/C++: Faster Than Light Compiler,https://rysana.com/ftlc,magoghm,218,182,2026-12-26T20:23:20+00:00
+2026-12-28T11:37:14+00:00,78,51083800,Tell HN: Compute Is the New Oil,,aeroscissorz1,3,1,2026-12-28T08:20:50+00:00
+2026-12-28T11:37:14+00:00,79,51059804,London's facial recognition cameras blur the lines between security and privacy,https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr,cisc,185,208,2026-12-26T11:10:31+00:00
+2026-12-28T11:37:14+00:00,80,51052680,Project Skymetal: Incrementally Porting Bazel from Java to Rust,https://github.com/bazelbuild/bazel/issues/32824,ejboy,200,49,2026-12-25T19:02:26+00:00
+2026-12-28T11:37:14+00:00,82,51070392,WorldFlow – Large-scale Text-to-Video Generation in Representation Space,https://tianxingwu.github.io/pages/WorldFlow/,JDDunn9,110,10,2026-12-27T04:36:46+00:00
+2026-12-28T11:37:14+00:00,83,51080868,Fraud at a Distance? How Remote Work Shapes Financial Misconduct,https://www.nber.org/papers/w34417,toomuchtodo,6,0,2026-12-28T02:37:06+00:00
+2026-12-28T11:37:14+00:00,84,51036405,How Does the P-85 EPiano2 Bark?,https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark,surprisetalk,28,5,2026-12-24T12:00:17+00:00
+2026-12-28T11:37:14+00:00,85,51042946,The Art and Architecture of the Temporary Barricade (2016),https://placesjournal.org/article/architecture-of-barricades/,NaOH,10,0,2026-12-24T21:23:55+00:00
+2026-12-28T11:37:14+00:00,86,51081568,Time for Anthropic to Build the Tower,https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/,kevinburke,58,50,2026-12-28T03:57:44+00:00
+2026-12-28T11:37:14+00:00,87,51034370,Unraveling the Iridescence of Bird Feathers,https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/,1659447091,34,6,2026-12-24T07:08:17+00:00
+2026-12-28T11:37:14+00:00,88,51052051,Freenet 1.0,https://freenet.org/about/news/freenet-1-0/,theanonymousone,1414,586,2026-12-25T18:01:56+00:00
+2026-12-28T11:37:14+00:00,89,51081153,Solaris gets closer to sunset as Oracle ends support for all but 1 version,https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873,NordStreamYacht,30,11,2026-12-28T03:07:49+00:00
+2026-12-28T11:37:14+00:00,90,51046440,Opus had silently removed full protein sequences from our mutation SFT data,https://twitter.com/wufang40615703/status/2136311263143874671,pr337h4m,1559,496,2026-12-25T05:34:38+00:00
+2026-12-28T11:37:14+00:00,91,51047217,"Verified optimization for Doppio, a Lean proof checker",https://leanprover.github.io/doppio/,matt_d,43,5,2026-12-25T07:53:13+00:00
+2026-12-28T11:37:14+00:00,92,51036435,Kioxia develops firmware-based SSD recovery for radiation errors in orbit,https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/,giuliomagnifico,55,9,2026-12-24T12:03:17+00:00
+2026-12-28T11:37:14+00:00,93,51077622,ArcaOS Arca Noae's OS/2-based operating system,https://www.arcanoae.com/arcaos/,Bluestein,10,0,2026-12-27T20:04:56+00:00
+2026-12-28T11:37:14+00:00,94,51027595,Open-source AI backers are organizing for a Washington fight,https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight,jorispeeters,2006,737,2026-12-23T19:17:45+00:00
+2026-12-28T11:37:14+00:00,95,51055663,Pill designed to remove radioactive metals well tolerated in first human trial,https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial,geox,370,87,2026-12-26T00:31:37+00:00
+2026-12-28T11:37:14+00:00,96,51074534,Dedicated Cryptanalysis Safeguards for Gemini,https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/,rbinv,176,211,2026-12-27T15:01:07+00:00
+2026-12-28T11:37:14+00:00,97,51018813,The Vindication of Ernst Mach?,https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us,Hooke,26,9,2026-12-23T05:39:38+00:00
+2026-12-28T11:37:14+00:00,98,51080110,"My 2 year attempt at a ""perfect"" shell",https://cjshell.github.io/cjsh/playground/,cadenfinley,7,0,2026-12-28T01:06:56+00:00
+2026-12-28T11:37:14+00:00,99,51068052,The Art of the Holzhausen,https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html,flannery,75,17,2026-12-26T23:19:56+00:00
+2026-12-28T11:37:14+00:00,100,51052870,CosyAI: Cooperative Self-Hosting,https://cosyai.org/cooperative-self-hosting/,layer8,163,44,2026-12-25T19:23:56+00:00
