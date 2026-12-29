@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:55:41+00:00",
+ "generated_at": "2026-12-29T07:12:36+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -430,30 +430,30 @@
   },
   {
    "day": "2026-12-29",
-   "snapshots": 1,
-   "distinct_stories": 100,
-   "avg_score": 261.0,
-   "avg_comments": 118.2
+   "snapshots": 2,
+   "distinct_stories": 111,
+   "avg_score": 264.0,
+   "avg_comments": 117.6
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 518,
-   "avg_peak_score": 153.0,
-   "total_comments": 31325
+   "stories": 520,
+   "avg_peak_score": 152.8,
+   "total_comments": 31362
   },
   {
    "domain": "twitter.com",
    "stories": 148,
-   "avg_peak_score": 236.3,
-   "total_comments": 18659
+   "avg_peak_score": 236.8,
+   "total_comments": 18676
   },
   {
    "domain": "nytimes.com",
    "stories": 68,
-   "avg_peak_score": 163.6,
-   "total_comments": 5333
+   "avg_peak_score": 163.9,
+   "total_comments": 5334
   },
   {
    "domain": "theguardian.com",
@@ -499,8 +499,8 @@
   },
   {
    "domain": "theregister.com",
-   "stories": 33,
-   "avg_peak_score": 103.9,
+   "stories": 34,
+   "avg_peak_score": 101.4,
    "total_comments": 1932
   },
   {
@@ -531,33 +531,33 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 247,
-   "avg_peak_score": 136.5
+   "stories": 248,
+   "avg_peak_score": 136.1
   },
   {
    "posted_hour_utc": 1,
    "stories": 201,
-   "avg_peak_score": 132.0
+   "avg_peak_score": 134.0
   },
   {
    "posted_hour_utc": 2,
    "stories": 186,
-   "avg_peak_score": 157.9
+   "avg_peak_score": 158.3
   },
   {
    "posted_hour_utc": 3,
-   "stories": 195,
-   "avg_peak_score": 122.2
+   "stories": 197,
+   "avg_peak_score": 121.4
   },
   {
    "posted_hour_utc": 4,
    "stories": 171,
-   "avg_peak_score": 118.0
+   "avg_peak_score": 119.4
   },
   {
    "posted_hour_utc": 5,
-   "stories": 162,
-   "avg_peak_score": 120.5
+   "stories": 167,
+   "avg_peak_score": 117.8
   },
   {
    "posted_hour_utc": 6,
@@ -567,22 +567,22 @@
   {
    "posted_hour_utc": 7,
    "stories": 130,
-   "avg_peak_score": 177.3
+   "avg_peak_score": 177.6
   },
   {
    "posted_hour_utc": 8,
-   "stories": 129,
-   "avg_peak_score": 172.7
+   "stories": 130,
+   "avg_peak_score": 171.8
   },
   {
    "posted_hour_utc": 9,
-   "stories": 140,
-   "avg_peak_score": 162.3
+   "stories": 141,
+   "avg_peak_score": 161.3
   },
   {
    "posted_hour_utc": 10,
    "stories": 154,
-   "avg_peak_score": 200.8
+   "avg_peak_score": 200.9
   },
   {
    "posted_hour_utc": 11,
@@ -592,7 +592,7 @@
   {
    "posted_hour_utc": 12,
    "stories": 224,
-   "avg_peak_score": 253.7
+   "avg_peak_score": 254.0
   },
   {
    "posted_hour_utc": 13,
@@ -612,7 +612,7 @@
   {
    "posted_hour_utc": 16,
    "stories": 395,
-   "avg_peak_score": 172.8
+   "avg_peak_score": 173.0
   },
   {
    "posted_hour_utc": 17,
@@ -627,329 +627,329 @@
   {
    "posted_hour_utc": 19,
    "stories": 394,
-   "avg_peak_score": 182.0
+   "avg_peak_score": 182.5
   },
   {
    "posted_hour_utc": 20,
    "stories": 396,
-   "avg_peak_score": 136.7
+   "avg_peak_score": 137.4
   },
   {
    "posted_hour_utc": 21,
    "stories": 379,
-   "avg_peak_score": 155.9
+   "avg_peak_score": 156.0
   },
   {
    "posted_hour_utc": 22,
-   "stories": 320,
-   "avg_peak_score": 116.3
+   "stories": 321,
+   "avg_peak_score": 116.1
   },
   {
    "posted_hour_utc": 23,
    "stories": 270,
-   "avg_peak_score": 165.7
+   "avg_peak_score": 165.9
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51097445,
-   "title": "Removing a fraud prevention test from Claude",
-   "domain": "support.claude.com",
-   "score": 184,
-   "comments": 143,
-   "author": "matthieu_bl",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51099528,
+   "title": "AI Is Making Everything Sound the Same",
+   "domain": "thereader.mitpress.mit.edu",
+   "score": 50,
+   "comments": 21,
+   "author": "the-mitr",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 2,
-   "story_id": 51097400,
-   "title": "Humane",
-   "domain": "yanirnulman.com",
-   "score": 107,
-   "comments": 39,
-   "author": "jxmorris12",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51097445,
+   "title": "Removing a fraud prevention test from Claude",
+   "domain": "support.claude.com",
+   "score": 401,
+   "comments": 273,
+   "author": "matthieu_bl",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 3,
-   "story_id": 51090336,
-   "title": "Claymation with Three.js",
+   "story_id": 51099356,
+   "title": "rm -rf /usr (2011)",
    "domain": "github.com",
-   "score": 727,
-   "comments": 126,
-   "author": "_doctor_love",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "score": 46,
+   "comments": 6,
+   "author": "frostbyte64",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 4,
-   "story_id": 51098444,
-   "title": "A rare look inside the shuttered San Francisco Centre mall",
-   "domain": "mrericsir.com",
-   "score": 34,
-   "comments": 20,
-   "author": "MrEricSir",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 5,
-   "story_id": 51092981,
-   "title": "What will enter the public domain in 2027?",
-   "domain": "publicdomainreview.org",
-   "score": 370,
-   "comments": 116,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 6,
-   "story_id": 51093131,
-   "title": "The Mind of a DeepSeek Engineer",
-   "domain": "fredgao.com",
-   "score": 392,
-   "comments": 210,
-   "author": "airhangerf15",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 7,
-   "story_id": 51090466,
-   "title": "Major breach of Ansible's official registry",
-   "domain": "lava.security",
-   "score": 503,
-   "comments": 131,
-   "author": "geerlingguy",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 8,
    "story_id": 51097527,
    "title": "OpenRouter for Uncensored Models",
    "domain": "openuncensored.com",
-   "score": 61,
-   "comments": 38,
+   "score": 141,
+   "comments": 66,
    "author": "mmh0000",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 5,
+   "story_id": 51090336,
+   "title": "Claymation with Three.js",
+   "domain": "github.com",
+   "score": 781,
+   "comments": 134,
+   "author": "_doctor_love",
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 6,
+   "story_id": 51097400,
+   "title": "Humane",
+   "domain": "yanirnulman.com",
+   "score": 162,
+   "comments": 69,
+   "author": "jxmorris12",
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 7,
+   "story_id": 51071582,
+   "title": "NetBSD: The operating system that refuses to retire",
+   "domain": "yespress.io",
+   "score": 54,
+   "comments": 18,
+   "author": "jaypatelani",
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 8,
+   "story_id": 51092981,
+   "title": "What will enter the public domain in 2027?",
+   "domain": "publicdomainreview.org",
+   "score": 406,
+   "comments": 121,
+   "author": "ChrisArchitect",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 9,
-   "story_id": 51095312,
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "domain": "stratosphereips.org",
-   "score": 161,
-   "comments": 28,
-   "author": "WaluigiBSOD",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51093131,
+   "title": "The Mind of a DeepSeek Engineer",
+   "domain": "fredgao.com",
+   "score": 485,
+   "comments": 247,
+   "author": "airhangerf15",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 10,
-   "story_id": 51093837,
-   "title": "Time to DeClaude",
-   "domain": "de-claude.net",
-   "score": 1435,
-   "comments": 322,
-   "author": "hdjY28",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51090466,
+   "title": "Major breach of Ansible's official registry",
+   "domain": "lava.security",
+   "score": 533,
+   "comments": 138,
+   "author": "geerlingguy",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 11,
-   "story_id": 51093851,
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "domain": "github.com",
-   "score": 802,
-   "comments": 288,
-   "author": "prototo3",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51095312,
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "domain": "stratosphereips.org",
+   "score": 185,
+   "comments": 39,
+   "author": "WaluigiBSOD",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 12,
-   "story_id": 51093501,
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "domain": "lwn.net",
-   "score": 697,
-   "comments": 340,
-   "author": "LawnGnome",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51093837,
+   "title": "Time to DeClaude",
+   "domain": "de-claude.net",
+   "score": 1567,
+   "comments": 346,
+   "author": "hdjY28",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 13,
-   "story_id": 51098769,
-   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-   "domain": "emeraldbook.org",
-   "score": 4,
-   "comments": 0,
-   "author": "razorbeamz",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51093851,
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "domain": "github.com",
+   "score": 886,
+   "comments": 305,
+   "author": "prototo3",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 14,
-   "story_id": 51087429,
-   "title": "OpenSSH 10.7",
-   "domain": "openssh.org",
-   "score": 545,
-   "comments": 148,
-   "author": "hellcow",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51098599,
+   "title": "Gratitude in the Time of Private Equity",
+   "domain": "zeldman.com",
+   "score": 39,
+   "comments": 6,
+   "author": "zdw",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 15,
-   "story_id": 51069475,
-   "title": "Lockfree Programming: A Mental Model",
-   "domain": "xorvoid.com",
-   "score": 96,
-   "comments": 18,
-   "author": "ibobev",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51079151,
+   "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
+   "domain": "github.com",
+   "score": 6,
+   "comments": 0,
+   "author": "kklemon",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 16,
-   "story_id": 51078317,
-   "title": "DOS64SMP \u2013 x86-64 DOS Extender",
-   "domain": "github.com",
-   "score": 37,
-   "comments": 1,
-   "author": "userbinator",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51093501,
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "domain": "lwn.net",
+   "score": 742,
+   "comments": 355,
+   "author": "LawnGnome",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 17,
-   "story_id": 51067945,
-   "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
-   "domain": "github.com",
-   "score": 8,
-   "comments": 0,
-   "author": "polyrand",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51098063,
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "domain": "facebookresearch.github.io",
+   "score": 29,
+   "comments": 5,
+   "author": "ChrisArchitect",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 18,
    "story_id": 51092939,
    "title": "Mosquito biting preferences at a large music festival",
    "domain": "journals.plos.org",
-   "score": 147,
-   "comments": 84,
+   "score": 171,
+   "comments": 95,
    "author": "bookofjoe",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 19,
-   "story_id": 51096845,
-   "title": "Inference Cooperative",
-   "domain": "inference.coop",
-   "score": 52,
-   "comments": 9,
-   "author": "jruohonen",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51084377,
+   "title": "Milk and Cookies: An Abstract Algebra",
+   "domain": "xorvoid.com",
+   "score": 12,
+   "comments": 0,
+   "author": "oersted",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 20,
-   "story_id": 51096046,
-   "title": "Progress in the slow removal of high memory",
-   "domain": "lwn.net",
-   "score": 44,
-   "comments": 4,
-   "author": "Jimmc414",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51096845,
+   "title": "Inference Cooperative",
+   "domain": "inference.coop",
+   "score": 69,
+   "comments": 11,
+   "author": "jruohonen",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 21,
-   "story_id": 51098063,
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-   "domain": "facebookresearch.github.io",
-   "score": 12,
-   "comments": 2,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51069475,
+   "title": "Lockfree Programming: A Mental Model",
+   "domain": "xorvoid.com",
+   "score": 117,
+   "comments": 21,
+   "author": "ibobev",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 22,
-   "story_id": 51093092,
-   "title": "Old cRPGs on a Cheap Plastic Handheld",
-   "domain": "max.engineer",
-   "score": 104,
-   "comments": 33,
-   "author": "hakunin",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51078317,
+   "title": "DOS64SMP \u2013 x86-64 DOS Extender",
+   "domain": "github.com",
+   "score": 50,
+   "comments": 1,
+   "author": "userbinator",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 23,
-   "story_id": 51094636,
-   "title": "Show HN: Stem Fission, a new music source separation model",
-   "domain": "github.com",
-   "score": 86,
-   "comments": 29,
-   "author": "Reubend",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51096046,
+   "title": "Progress in the slow removal of high memory",
+   "domain": "lwn.net",
+   "score": 57,
+   "comments": 7,
+   "author": "Jimmc414",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 24,
-   "story_id": 51036649,
-   "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-   "domain": "nytimes.com",
-   "score": 272,
-   "comments": 98,
-   "author": "droidjj",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 25,
-   "story_id": 51097345,
-   "title": "Springer Nature websites offline for days after cyberattack",
-   "domain": "science.org",
-   "score": 57,
-   "comments": 35,
-   "author": "1659447091",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 26,
-   "story_id": 51086611,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "domain": "twitter.com",
-   "score": 1921,
-   "comments": 561,
-   "author": "helsinkiandrew",
-   "snapshot_at": "2026-12-29T04:55:36"
-  },
-  {
-   "rank": 27,
    "story_id": 51089265,
    "title": "QBasically",
    "domain": "qbasically.com",
-   "score": 236,
-   "comments": 93,
+   "score": 251,
+   "comments": 97,
    "author": "mysterydip",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 25,
+   "story_id": 51098769,
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "domain": "emeraldbook.org",
+   "score": 240,
+   "comments": 128,
+   "author": "razorbeamz",
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 26,
+   "story_id": 51093092,
+   "title": "Old cRPGs on a Cheap Plastic Handheld",
+   "domain": "max.engineer",
+   "score": 119,
+   "comments": 38,
+   "author": "hakunin",
+   "snapshot_at": "2026-12-29T07:12:29"
+  },
+  {
+   "rank": 27,
+   "story_id": 51094636,
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "domain": "github.com",
+   "score": 100,
+   "comments": 30,
+   "author": "Reubend",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 28,
-   "story_id": 51086990,
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "domain": "events.ccc.de",
-   "score": 299,
-   "comments": 72,
-   "author": "ersinesen",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51083354,
+   "title": "US launches airstrikes on Cuba",
+   "domain": "apnews.com",
+   "score": 1003,
+   "comments": 2141,
+   "author": "flexie",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 29,
-   "story_id": 51097384,
-   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-   "domain": "media.ccc.de",
-   "score": 49,
-   "comments": 31,
-   "author": "Fnoord",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51097345,
+   "title": "Springer Nature websites offline for days after cyberattack",
+   "domain": "science.org",
+   "score": 79,
+   "comments": 43,
+   "author": "1659447091",
+   "snapshot_at": "2026-12-29T07:12:29"
   },
   {
    "rank": 30,
-   "story_id": 51093845,
-   "title": "Beyond the Git bottleneck: scaling Git on any server",
-   "domain": "source.dev",
-   "score": 63,
-   "comments": 16,
-   "author": "javierhonduco",
-   "snapshot_at": "2026-12-29T04:55:36"
+   "story_id": 51067945,
+   "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+   "domain": "github.com",
+   "score": 14,
+   "comments": 4,
+   "author": "polyrand",
+   "snapshot_at": "2026-12-29T07:12:29"
   }
  ],
  "quality": {
@@ -966,10 +966,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 19533,
-   "fct_stories": 6369
+   "stg_snapshots": 19633,
+   "fct_stories": 6380
   },
-  "newest_snapshot_at": "2026-12-29T04:55:36+00:00",
+  "newest_snapshot_at": "2026-12-29T07:12:29+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
