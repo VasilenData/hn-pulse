@@ -19432,3 +19432,103 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-28T22:31:31+00:00,98,51050531,Got a New Phone? Here's How to Melt Your Old One with Thermite,https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/,zdw,29,16,2026-12-25T15:34:32+00:00
 2026-12-28T22:31:31+00:00,99,51070087,"Meta-review identifies what works and what doesn't, to reduce crime and violence",https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and,gmays,240,525,2026-12-27T03:47:52+00:00
 2026-12-28T22:31:31+00:00,100,51093699,2026 United States Attack on Cuba,https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba,panco96,4,0,2026-12-28T20:28:08+00:00
+2026-12-29T04:55:36+00:00,1,51097445,Removing a fraud prevention test from Claude,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,matthieu_bl,184,143,2026-12-29T01:18:53+00:00
+2026-12-29T04:55:36+00:00,2,51097400,Humane,https://www.yanirnulman.com/humane,jxmorris12,107,39,2026-12-29T01:13:50+00:00
+2026-12-29T04:55:36+00:00,3,51090336,Claymation with Three.js,https://github.com/fournarin/claymation,_doctor_love,727,126,2026-12-28T16:52:49+00:00
+2026-12-29T04:55:36+00:00,4,51098444,A rare look inside the shuttered San Francisco Centre mall,https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/,MrEricSir,34,20,2026-12-29T03:28:32+00:00
+2026-12-29T04:55:36+00:00,5,51092981,What will enter the public domain in 2027?,https://publicdomainreview.org/features/entering-the-public-domain/2027/,ChrisArchitect,370,116,2026-12-28T19:39:32+00:00
+2026-12-29T04:55:36+00:00,6,51093131,The Mind of a DeepSeek Engineer,https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer,airhangerf15,392,210,2026-12-28T19:51:59+00:00
+2026-12-29T04:55:36+00:00,7,51090466,Major breach of Ansible's official registry,https://lava.security/blog/ansible-galaxy-compromise,geerlingguy,503,131,2026-12-28T17:00:54+00:00
+2026-12-29T04:55:36+00:00,8,51097527,OpenRouter for Uncensored Models,https://openuncensored.com,mmh0000,61,38,2026-12-29T01:30:04+00:00
+2026-12-29T04:55:36+00:00,9,51095312,"The recovery of the Morris Worm's original source code, after 38 years",https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm,WaluigiBSOD,161,28,2026-12-28T22:13:22+00:00
+2026-12-29T04:55:36+00:00,10,51093837,Time to DeClaude,https://de-claude.net/,hdjY28,1435,322,2026-12-28T20:36:07+00:00
+2026-12-29T04:55:36+00:00,11,51093851,Check if Claude Desktop's hidden device check ran on your computer,https://github.com/LayoutXML/Umber-Finch-check,prototo3,802,288,2026-12-28T20:36:56+00:00
+2026-12-29T04:55:36+00:00,12,51093501,Linux man-pages are no longer maintained due to lack of funding,https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/,LawnGnome,697,340,2026-12-28T20:16:25+00:00
+2026-12-29T04:55:36+00:00,13,51098769,"Not One Case: How Every Single ""Rogue AI"" Incident Was Prompted to Go Rogue",https://emeraldbook.org/news/dec-2526-2/,razorbeamz,4,0,2026-12-29T04:13:21+00:00
+2026-12-29T04:55:36+00:00,14,51087429,OpenSSH 10.7,https://www.openssh.org/releasenotes.html,hellcow,545,148,2026-12-28T13:41:43+00:00
+2026-12-29T04:55:36+00:00,15,51069475,Lockfree Programming: A Mental Model,https://xorvoid.com/lockfree_programming_a_mental_model.html,ibobev,96,18,2026-12-27T02:22:32+00:00
+2026-12-29T04:55:36+00:00,16,51078317,DOS64SMP – x86-64 DOS Extender,https://github.com/TheWhiteAmbit/dos64smp,userbinator,37,1,2026-12-27T21:19:58+00:00
+2026-12-29T04:55:36+00:00,17,51067945,Swipterm: Boot unmodified ARM64 Linux kernels on iOS,https://github.com/swipt-automation/Swipterm,polyrand,8,0,2026-12-26T23:11:07+00:00
+2026-12-29T04:55:36+00:00,18,51092939,Mosquito biting preferences at a large music festival,https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875,bookofjoe,147,84,2026-12-28T19:36:56+00:00
+2026-12-29T04:55:36+00:00,19,51096845,Inference Cooperative,https://inference.coop/,jruohonen,52,9,2026-12-29T00:18:46+00:00
+2026-12-29T04:55:36+00:00,20,51096046,Progress in the slow removal of high memory,https://lwn.net/Articles/1111617/,Jimmc414,44,4,2026-12-28T23:09:32+00:00
+2026-12-29T04:55:36+00:00,21,51098063,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,https://facebookresearch.github.io/DeFormer/,ChrisArchitect,12,2,2026-12-29T02:34:20+00:00
+2026-12-29T04:55:36+00:00,22,51093092,Old cRPGs on a Cheap Plastic Handheld,https://max.engineer/miyoo-flip-crpgs,hakunin,104,33,2026-12-28T19:48:43+00:00
+2026-12-29T04:55:36+00:00,23,51094636,"Show HN: Stem Fission, a new music source separation model",https://github.com/facebookresearch/stem-fission,Reubend,86,29,2026-12-28T21:28:47+00:00
+2026-12-29T04:55:36+00:00,24,51036649,A new A.I. find in a 1968 photo from space: The flash of a nuclear test,https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html,droidjj,272,98,2026-12-24T12:23:51+00:00
+2026-12-29T04:55:36+00:00,25,51097345,Springer Nature websites offline for days after cyberattack,https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack,1659447091,57,35,2026-12-29T01:05:50+00:00
+2026-12-29T04:55:36+00:00,26,51086611,Anthropic is stealing researchers' work and banning their accounts?,https://twitter.com/centendwiz/status/2137249654743941211,helsinkiandrew,1921,561,2026-12-28T12:36:17+00:00
+2026-12-29T04:55:36+00:00,27,51089265,QBasically,https://www.qbasically.com/,mysterydip,236,93,2026-12-28T15:40:59+00:00
+2026-12-29T04:55:36+00:00,28,51086990,A SpaceX Odyssey: Hacking the Starlink User Terminal,https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/,ersinesen,299,72,2026-12-28T13:07:00+00:00
+2026-12-29T04:55:36+00:00,29,51097384,The future of electronics is European: A sovereign factory in Hamburg [video],https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg,Fnoord,49,31,2026-12-29T01:12:08+00:00
+2026-12-29T04:55:36+00:00,30,51093845,Beyond the Git bottleneck: scaling Git on any server,https://www.source.dev/journal/beyond-the-git-bottleneck,javierhonduco,63,16,2026-12-28T20:36:38+00:00
+2026-12-29T04:55:36+00:00,31,51083354,US launches airstrikes on Cuba,https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1,flexie,960,2088,2026-12-28T07:39:31+00:00
+2026-12-29T04:55:36+00:00,32,51093899,Fraude – Anthropic Wall of Shame,https://edison-land.github.io/fraude/?lang=en,hdjY28,465,93,2026-12-28T20:39:57+00:00
+2026-12-29T04:55:36+00:00,33,51093827,Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises,https://yacht-simulator.up.railway.app,Tomasmillar,61,12,2026-12-28T20:35:37+00:00
+2026-12-29T04:55:36+00:00,34,51086720,FastAPI now supports MCP (powered by FastMCP),https://fastapi.tiangolo.com/tutorial/mcp/,tiangolo,202,45,2026-12-28T12:43:26+00:00
+2026-12-29T04:55:36+00:00,35,51098273,Using Merkle trees as a final line of defense (and a challenge),https://blog.magnolia-ca.eu/signer/,todsacerdoti,3,0,2026-12-29T03:01:36+00:00
+2026-12-29T04:55:36+00:00,36,51073191,Fingerprinting the Encoder – Part II,https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/,HermanMartinus,14,0,2026-12-27T12:39:33+00:00
+2026-12-29T04:55:36+00:00,37,51083908,Playing chess with Astra and Fable,https://alexandershov.github.io/playing-chess-with-astra-and-fable/,NigelTufnel,184,92,2026-12-28T08:31:20+00:00
+2026-12-29T04:55:36+00:00,38,51096341,Gitea 29.0.0,https://blog.gitea.com/release-of-29.0.0/,silverwind,14,0,2026-12-28T23:31:59+00:00
+2026-12-29T04:55:36+00:00,39,51095170,Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video],https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer,dverlaeckt80,25,0,2026-12-28T22:04:21+00:00
+2026-12-29T04:55:36+00:00,40,51065739,Biology won't fall to AI the way math did,https://bartkolendowski.com/writing/biology-is-not-math.html,riskcomplex,132,221,2026-12-26T19:49:28+00:00
+2026-12-29T04:55:36+00:00,41,51084462,NetHack 5.0.1,https://www.nethack.org/common/index.html,paraiuspau,223,66,2026-12-28T09:21:31+00:00
+2026-12-29T04:55:36+00:00,42,51098591,Texas Asks Israel to Buy Its Bonds Back,https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203,Georgelemental,11,2,2026-12-29T03:47:09+00:00
+2026-12-29T04:55:36+00:00,43,51096430,American companies must protect 'open-weight' AI from regulatory capture,https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/,ibash,53,2,2026-12-28T23:38:45+00:00
+2026-12-29T04:55:36+00:00,44,51093184,"Tell HN: Read more ""noob"" stories and comments",,Purplestein,77,26,2026-12-28T19:55:10+00:00
+2026-12-29T04:55:36+00:00,45,51093486,OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI,https://github.com/Aligned-Institute/owasp-llm-procurement-checklist,alignedinstitut,34,1,2026-12-28T20:15:36+00:00
+2026-12-29T04:55:36+00:00,46,51090522,File descriptors with strings attached,https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/,chmaynard,63,12,2026-12-28T17:03:47+00:00
+2026-12-29T04:55:36+00:00,47,51055323,Show HN: Outfit – Portable Ruby for Computers and Smartphones,https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/,Kerrick,53,13,2026-12-25T23:54:59+00:00
+2026-12-29T04:55:36+00:00,48,51084032,Joining Thinking Machines,https://www.andyrdt.com/posts/joining-thinking-machines,gwgundersen,195,77,2026-12-28T08:42:48+00:00
+2026-12-29T04:55:36+00:00,49,51081074,Writing Leads to Thinking,https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/,pavel_lishin,821,190,2026-12-28T02:59:06+00:00
+2026-12-29T04:55:36+00:00,50,51093891,Regulators blamed brain injuries related to Six Flags' roller coaster on riders,https://lamaterial.com/p/x2-six-flags-investigation,Jimmc414,122,32,2026-12-28T20:39:24+00:00
+2026-12-29T04:55:36+00:00,51,51075712,JSON Huang: an algorithm for parsing JSON on GPUs,http://chunkofcoal.com/posts/gpu-json/,matthewmatthew,655,111,2026-12-27T16:51:00+00:00
+2026-12-29T04:55:36+00:00,52,51090253,Geoffrey Hinton wants open weights banned,https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban,baddash,287,364,2026-12-28T16:47:41+00:00
+2026-12-29T04:55:36+00:00,53,51091536,"Mistral AI discloses breach, asks users to rotate credentials",https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/,pluc,154,26,2026-12-28T18:06:20+00:00
+2026-12-29T04:55:36+00:00,54,51074546,"Pulling up the ladder, locking down the future",https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/,joshstrange,1647,693,2026-12-27T15:02:38+00:00
+2026-12-29T04:55:36+00:00,55,51085572,"Scientists found the missing nutrients bees need, boosting colonies up to 15x",https://www.sciencedaily.com/releases/2026/12/261220203223.htm,agos,401,124,2026-12-28T11:09:37+00:00
+2026-12-29T04:55:36+00:00,56,51054311,Fsend – Computer-to-computer file transfer,https://github.com/polius/fsend,rickcarlino,93,51,2026-12-25T21:47:00+00:00
+2026-12-29T04:55:36+00:00,57,51095831,Hit a Guardrail- File a Chargeback,,solarpunk_enthu,20,10,2026-12-28T22:53:08+00:00
+2026-12-29T04:55:36+00:00,58,51061716,Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf],https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf,surprisetalk,19,1,2026-12-26T14:57:17+00:00
+2026-12-29T04:55:36+00:00,59,51080048,M4 Max on Linux: up to 2.8× the battery life,https://axxzywastaken.github.io/aurora-feed/,cwaffles,744,374,2026-12-28T00:56:44+00:00
+2026-12-29T04:55:36+00:00,60,51093831,Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive,https://github.com/anycua/kalino,unikcc,13,2,2026-12-28T20:35:45+00:00
+2026-12-29T04:55:36+00:00,61,51093215,CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC,https://github.com/dinosn/CVE-2026-126983,AleksicIvan,17,1,2026-12-28T19:57:34+00:00
+2026-12-29T04:55:36+00:00,62,51095595,New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike,https://www.petervijeh.com/projects/cuba-strike,p-s-v,164,77,2026-12-28T22:35:04+00:00
+2026-12-29T04:55:36+00:00,63,51080837,Anthropic engineer confirms putting a trojan in Claude Desktop,https://twitter.com/addyosmani/status/2137276318526148657,stefan_,2967,780,2026-12-28T02:32:15+00:00
+2026-12-29T04:55:36+00:00,64,51066865,R12288 Coordinates to Die (From the Antikythera Journal),https://coordinates.antikythera.org/,coolerballs,23,2,2026-12-26T21:24:07+00:00
+2026-12-29T04:55:36+00:00,65,51091408,The Hidden Corruption of Society,https://mycodingtales.com/the-hidden-corruption-of-society/,Draiken,27,5,2026-12-28T17:59:36+00:00
+2026-12-29T04:55:36+00:00,66,51095482,The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent,https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent,Jimmc414,69,53,2026-12-28T22:25:55+00:00
+2026-12-29T04:55:36+00:00,67,51096951,Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser,https://omalled.com/projects/apps/uncraq/,omalled,9,2,2026-12-29T00:28:19+00:00
+2026-12-29T04:55:36+00:00,68,51086663,SomebodyGPT – Humans Replace AI,https://somebodygpt.com/,djbonka,385,176,2026-12-28T12:39:41+00:00
+2026-12-29T04:55:36+00:00,69,51041372,Using Codex for echolocation on a Pixel 8,https://corlin.io/echo-orbit,keithgroves,97,21,2026-12-24T19:00:05+00:00
+2026-12-29T04:55:36+00:00,70,51091554,Chemical from car tires might disrupt human brain cells and promote dementia,https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/,lonelyasacloud,105,32,2026-12-28T18:07:30+00:00
+2026-12-29T04:55:36+00:00,71,51094921,NTP Pool: Overserved and underserved countries,https://news.ntppool.org/2026/12/country-capacity/,geerlingguy,8,0,2026-12-28T21:47:36+00:00
+2026-12-29T04:55:36+00:00,72,51088098,Ask HN: What's your optimistic take on software engineering going forward?,,entropicboot,66,151,2026-12-28T14:30:45+00:00
+2026-12-29T04:55:36+00:00,73,51045308,Everything I know about arithmetic tensor geometry,http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html,u1hcw9nx,203,55,2026-12-25T02:05:02+00:00
+2026-12-29T04:55:36+00:00,74,51027024,A 3.7B-year-old continental core in Botswana is rewriting plate tectonics,https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics,jethronethro,86,8,2026-12-23T18:38:31+00:00
+2026-12-29T04:55:36+00:00,75,51092266,Claude Desktop ran hidden system checks on users' PCs,https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/,CharlesW,72,14,2026-12-28T18:51:26+00:00
+2026-12-29T04:55:36+00:00,76,51098008,"Portland, OR: Why ""The City That Works"" Stopped Working",https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working,osnium123,11,3,2026-12-29T02:29:01+00:00
+2026-12-29T04:55:36+00:00,77,51080492,Researchers use RH lean formalization to leap frog Qwens's math abilities,https://arxiv.org/abs/2612.32252,kakedadaba,162,65,2026-12-28T01:49:16+00:00
+2026-12-29T04:55:36+00:00,78,51096515,"Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",https://github.com/jjba23/anansi,jjba23,4,1,2026-12-28T23:45:55+00:00
+2026-12-29T04:55:36+00:00,79,51088569,"End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co,dverlaeckt80,29,1,2026-12-28T14:56:43+00:00
+2026-12-29T04:55:36+00:00,80,51085152,Exploring CPU Caches,https://david.alvarezrosa.com/posts/exploring-cpu-caches/,dalvrosa,69,12,2026-12-28T10:30:31+00:00
+2026-12-29T04:55:36+00:00,81,51079885,Unbricking a Fiio Echo Mini,https://anarc.at/blog/2026-12-26-fiio-unbrick/,lumpa,25,6,2026-12-28T00:32:13+00:00
+2026-12-29T04:55:36+00:00,82,51094394,1700 rave tapes from 1988-1995 uploaded to Internet Archive,https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to,882542F3884314B,55,3,2026-12-28T21:12:02+00:00
+2026-12-29T04:55:36+00:00,83,51063422,"Neural nets, fluids and splats on a 1988 console [video]",https://twitter.com/gandamu_ml/status/2136341459129565560,msephton,52,7,2026-12-26T16:54:35+00:00
+2026-12-29T04:55:36+00:00,84,51081936,FM Radio Cartridge for Game Boy,https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html,mindracer,163,26,2026-12-28T04:39:26+00:00
+2026-12-29T04:55:36+00:00,85,51087392,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account,https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g,wondersky,29,0,2026-12-28T13:38:58+00:00
+2026-12-29T04:55:36+00:00,86,51072509,"He was one of the world’s most wanted men, so he bought a west African country",https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country,bryanrasmussen,392,205,2026-12-27T10:48:46+00:00
+2026-12-29T04:55:36+00:00,87,51081476,University of Arizona Systems Down After Cybersecurity Incident,https://it.arizona.edu/incident,ircompute,233,26,2026-12-28T03:45:35+00:00
+2026-12-29T04:55:36+00:00,88,51079811,Running neural nets in Super Mario Bros. via arbitrary code execution,https://echo.ls/smb1-ace/,maplet,110,30,2026-12-28T00:21:13+00:00
+2026-12-29T04:55:36+00:00,89,51079241,"Anthropic engineer: ""Claude should be allowed to kill in some circumstances""",https://twitter.com/nicodalporto/status/2137242152950452287,rot33,604,428,2026-12-27T23:05:55+00:00
+2026-12-29T04:55:36+00:00,90,51094404,Caldera – Abstract Strategy Game,https://github.com/TheImmortalPython/caldera-game,ImmortalCrow,11,3,2026-12-28T21:13:19+00:00
+2026-12-29T04:55:36+00:00,91,51080177,Ask HN: What are you building in your Christmas holidays?,,cookiengineer,255,659,2026-12-28T01:14:56+00:00
+2026-12-29T04:55:36+00:00,92,51035710,I spent 4 days trying to fake a human mouse,https://sylvestre.dev/blog/human-mouse-movement,kugurerdem,398,122,2026-12-24T10:27:21+00:00
+2026-12-29T04:55:36+00:00,93,51072633,New Collision Attacks on SHA-512,https://eprint.iacr.org/2026/3595,quantumauditlab,651,200,2026-12-27T11:10:56+00:00
+2026-12-29T04:55:36+00:00,94,51080911,My Little Software Factory,https://obryant.dev/p/little-software-factory/,jacobobryant,144,70,2026-12-28T02:42:00+00:00
+2026-12-29T04:55:36+00:00,95,51097028,Harvard Business Publishing is investigating a security incident,https://hbr.org/,workfromspace,11,4,2026-12-29T00:35:05+00:00
+2026-12-29T04:55:36+00:00,96,51080118,Why people don't use RSS readers,https://dynomight.net/feed-readers/,Curiositry,224,123,2026-12-28T01:08:01+00:00
+2026-12-29T04:55:36+00:00,97,51085372,I Give Up on Games,https://ivysly.com/blog/i-give-up-on-games,Fraterkes,460,436,2026-12-28T10:49:57+00:00
+2026-12-29T04:55:36+00:00,98,51097548,Cuba approves homegrown Alzheimer's drug,https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug,brandonb,12,1,2026-12-29T01:33:03+00:00
+2026-12-29T04:55:36+00:00,99,51092820,Tell HN: I am still not convinced,,Whazzzup,273,226,2026-12-28T19:28:44+00:00
+2026-12-29T04:55:36+00:00,100,51085553,Insecure RSA Keys in China's Passport-Issuing Certificates,https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html,hannob,178,23,2026-12-28T11:07:42+00:00
