@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:18:35+00:00",
+ "generated_at": "2026-12-29T23:41:49+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -430,30 +430,30 @@
   },
   {
    "day": "2026-12-29",
-   "snapshots": 4,
-   "distinct_stories": 164,
-   "avg_score": 278.3,
-   "avg_comments": 122.4
+   "snapshots": 5,
+   "distinct_stories": 218,
+   "avg_score": 256.2,
+   "avg_comments": 112.1
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 525,
-   "avg_peak_score": 153.4,
-   "total_comments": 31726
+   "stories": 529,
+   "avg_peak_score": 153.7,
+   "total_comments": 32052
   },
   {
    "domain": "twitter.com",
-   "stories": 150,
-   "avg_peak_score": 237.0,
-   "total_comments": 18888
+   "stories": 151,
+   "avg_peak_score": 235.8,
+   "total_comments": 18405
   },
   {
    "domain": "theguardian.com",
-   "stories": 69,
-   "avg_peak_score": 100.4,
-   "total_comments": 4584
+   "stories": 70,
+   "avg_peak_score": 99.5,
+   "total_comments": 4590
   },
   {
    "domain": "nytimes.com",
@@ -469,9 +469,9 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 62,
-   "avg_peak_score": 90.2,
-   "total_comments": 1878
+   "stories": 63,
+   "avg_peak_score": 89.7,
+   "total_comments": 1897
   },
   {
    "domain": "youtube.com",
@@ -481,9 +481,9 @@
   },
   {
    "domain": "arstechnica.com",
-   "stories": 46,
-   "avg_peak_score": 99.0,
-   "total_comments": 2883
+   "stories": 47,
+   "avg_peak_score": 97.1,
+   "total_comments": 2884
   },
   {
    "domain": "openai.com",
@@ -511,15 +511,15 @@
   },
   {
    "domain": "en.wikipedia.org",
-   "stories": 33,
-   "avg_peak_score": 32.3,
-   "total_comments": 323
+   "stories": 34,
+   "avg_peak_score": 33.6,
+   "total_comments": 361
   },
   {
    "domain": "reddit.com",
-   "stories": 31,
-   "avg_peak_score": 214.3,
-   "total_comments": 3259
+   "stories": 32,
+   "avg_peak_score": 211.1,
+   "total_comments": 3279
   },
   {
    "domain": "ft.com",
@@ -536,33 +536,33 @@
   },
   {
    "posted_hour_utc": 1,
-   "stories": 201,
-   "avg_peak_score": 140.4
+   "stories": 202,
+   "avg_peak_score": 140.6
   },
   {
    "posted_hour_utc": 2,
-   "stories": 186,
-   "avg_peak_score": 159.4
+   "stories": 187,
+   "avg_peak_score": 158.6
   },
   {
    "posted_hour_utc": 3,
-   "stories": 198,
-   "avg_peak_score": 121.8
+   "stories": 199,
+   "avg_peak_score": 122.0
   },
   {
    "posted_hour_utc": 4,
-   "stories": 171,
-   "avg_peak_score": 120.5
+   "stories": 172,
+   "avg_peak_score": 119.9
   },
   {
    "posted_hour_utc": 5,
-   "stories": 170,
-   "avg_peak_score": 117.7
+   "stories": 171,
+   "avg_peak_score": 117.9
   },
   {
    "posted_hour_utc": 6,
    "stories": 115,
-   "avg_peak_score": 159.0
+   "avg_peak_score": 159.2
   },
   {
    "posted_hour_utc": 7,
@@ -571,385 +571,385 @@
   },
   {
    "posted_hour_utc": 8,
-   "stories": 132,
-   "avg_peak_score": 170.8
+   "stories": 133,
+   "avg_peak_score": 169.6
   },
   {
    "posted_hour_utc": 9,
-   "stories": 142,
-   "avg_peak_score": 160.6
+   "stories": 143,
+   "avg_peak_score": 160.1
   },
   {
    "posted_hour_utc": 10,
    "stories": 159,
-   "avg_peak_score": 197.7
+   "avg_peak_score": 198.5
   },
   {
    "posted_hour_utc": 11,
-   "stories": 182,
-   "avg_peak_score": 209.7
+   "stories": 185,
+   "avg_peak_score": 210.0
   },
   {
    "posted_hour_utc": 12,
    "stories": 226,
-   "avg_peak_score": 252.4
+   "avg_peak_score": 252.5
   },
   {
    "posted_hour_utc": 13,
-   "stories": 276,
-   "avg_peak_score": 180.5
+   "stories": 278,
+   "avg_peak_score": 179.5
   },
   {
    "posted_hour_utc": 14,
-   "stories": 413,
-   "avg_peak_score": 185.7
+   "stories": 414,
+   "avg_peak_score": 189.1
   },
   {
    "posted_hour_utc": 15,
-   "stories": 441,
-   "avg_peak_score": 174.5
+   "stories": 443,
+   "avg_peak_score": 175.1
   },
   {
    "posted_hour_utc": 16,
-   "stories": 404,
-   "avg_peak_score": 169.8
+   "stories": 405,
+   "avg_peak_score": 171.5
   },
   {
    "posted_hour_utc": 17,
-   "stories": 440,
-   "avg_peak_score": 179.3
+   "stories": 445,
+   "avg_peak_score": 178.2
   },
   {
    "posted_hour_utc": 18,
-   "stories": 436,
-   "avg_peak_score": 192.5
+   "stories": 441,
+   "avg_peak_score": 192.4
   },
   {
    "posted_hour_utc": 19,
-   "stories": 394,
-   "avg_peak_score": 184.0
+   "stories": 399,
+   "avg_peak_score": 182.8
   },
   {
    "posted_hour_utc": 20,
-   "stories": 396,
-   "avg_peak_score": 139.8
+   "stories": 405,
+   "avg_peak_score": 139.2
   },
   {
    "posted_hour_utc": 21,
-   "stories": 379,
-   "avg_peak_score": 156.2
+   "stories": 384,
+   "avg_peak_score": 154.4
   },
   {
    "posted_hour_utc": 22,
-   "stories": 321,
-   "avg_peak_score": 116.8
+   "stories": 329,
+   "avg_peak_score": 114.7
   },
   {
    "posted_hour_utc": 23,
-   "stories": 270,
-   "avg_peak_score": 166.3
+   "stories": 271,
+   "avg_peak_score": 165.7
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51104011,
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "domain": "blog.google",
-   "score": 741,
-   "comments": 417,
-   "author": "acossta",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51109070,
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "domain": "wakefield.co",
+   "score": 537,
+   "comments": 193,
+   "author": "MrFinch",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 2,
-   "story_id": 51105330,
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "domain": "github.com",
-   "score": 126,
-   "comments": 36,
-   "author": "CostasSarantino",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51109767,
+   "title": "Ask HN: Best short but information dense books?",
+   "domain": "news.ycombinator.com",
+   "score": 191,
+   "comments": 144,
+   "author": "ex-aws-dude",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 3,
-   "story_id": 51102198,
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "domain": "notebookcheck.net",
-   "score": 495,
-   "comments": 264,
-   "author": "g0xA52A2A",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51110905,
+   "title": "Why is everyone making the same game?",
+   "domain": "hkattelu.com",
+   "score": 124,
+   "comments": 42,
+   "author": "chungusman",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 4,
-   "story_id": 51106023,
-   "title": "Building language models from scratch [video]",
-   "domain": "media.ccc.de",
-   "score": 25,
-   "comments": 3,
-   "author": "freelaptops",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51104011,
+   "title": "Unauthorized exfiltration from a testing environment",
+   "domain": "blog.google",
+   "score": 1458,
+   "comments": 739,
+   "author": "acossta",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 5,
-   "story_id": 51104266,
-   "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-   "domain": "kantiai.com",
-   "score": 109,
-   "comments": 52,
-   "author": "saretup",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 6,
-   "story_id": 51102377,
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "domain": "github.com",
-   "score": 158,
-   "comments": 108,
-   "author": "eab-",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 7,
-   "story_id": 51104148,
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "domain": "twitter.com",
-   "score": 369,
-   "comments": 173,
-   "author": "mudil",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 8,
-   "story_id": 51101836,
-   "title": "Times the US military tried to shoot down the planet Venus",
-   "domain": "news.txst.edu",
-   "score": 222,
-   "comments": 48,
-   "author": "vincengomes",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 9,
-   "story_id": 51063549,
-   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-   "domain": "thinkingmachines.ai",
-   "score": 121,
-   "comments": 18,
-   "author": "tosh",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 10,
-   "story_id": 51069843,
-   "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-   "domain": "github.com",
-   "score": 41,
-   "comments": 9,
-   "author": "thunderbong",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 11,
-   "story_id": 51097445,
-   "title": "Removing a fraud prevention test from Claude",
-   "domain": "support.claude.com",
-   "score": 1013,
-   "comments": 705,
-   "author": "matthieu_bl",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 12,
-   "story_id": 51097277,
-   "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
-   "domain": "hofstede.it",
-   "score": 16,
-   "comments": 1,
-   "author": "zdw",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 13,
-   "story_id": 51097527,
-   "title": "OpenRouter for Uncensored Models",
-   "domain": "openuncensored.com",
-   "score": 609,
-   "comments": 202,
-   "author": "mmh0000",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 14,
-   "story_id": 51101985,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "domain": "theverge.com",
-   "score": 416,
-   "comments": 155,
-   "author": "frabjoused",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 15,
-   "story_id": 51104927,
-   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-   "domain": "unixdigest.com",
-   "score": 116,
-   "comments": 87,
-   "author": "leephillips",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 16,
    "story_id": 51106419,
    "title": "Europe's Electricity, Live",
    "domain": "380kv.eu",
-   "score": 3,
-   "comments": 1,
+   "score": 529,
+   "comments": 221,
    "author": "plurby",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 17,
-   "story_id": 51064980,
-   "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
-   "domain": "nypost.com",
-   "score": 51,
-   "comments": 52,
-   "author": "bookofjoe",
-   "snapshot_at": "2026-12-29T17:18:29"
-  },
-  {
-   "rank": 18,
-   "story_id": 51104907,
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-   "domain": "reddit.com",
-   "score": 75,
+   "rank": 6,
+   "story_id": 51106581,
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "domain": "mainichi.jp",
+   "score": 107,
    "comments": 9,
-   "author": "isoprophlex",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "author": "giuliomagnifico",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 19,
-   "story_id": 51093131,
-   "title": "The Mind of a DeepSeek Engineer",
-   "domain": "fredgao.com",
-   "score": 831,
-   "comments": 397,
-   "author": "airhangerf15",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "rank": 7,
+   "story_id": 51109304,
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "domain": "openwall.com",
+   "score": 120,
+   "comments": 21,
+   "author": "agusnicco",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 20,
-   "story_id": 51086379,
-   "title": "Counting large numbers of events in small floating point registers",
-   "domain": "dotat.at",
+   "rank": 8,
+   "story_id": 51098506,
+   "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+   "domain": "shkspr.mobi",
+   "score": 41,
+   "comments": 8,
+   "author": "titusblair",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 9,
+   "story_id": 51108394,
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "domain": "media.ccc.de",
+   "score": 118,
+   "comments": 48,
+   "author": "layer8",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 10,
+   "story_id": 51110347,
+   "title": "String operations are evil, pick a better data structure instead",
+   "domain": "boppreh.com",
+   "score": 38,
+   "comments": 13,
+   "author": "BoppreH",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 11,
+   "story_id": 51105149,
+   "title": "The next wave of software innovation will come from removing layers",
+   "domain": "serce.me",
+   "score": 48,
+   "comments": 13,
+   "author": "theanonymousone",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 12,
+   "story_id": 51098273,
+   "title": "Using Merkle trees as a final line of defense and a challenge",
+   "domain": "blog.magnolia-ca.eu",
+   "score": 47,
+   "comments": 2,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 13,
+   "story_id": 51111927,
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "domain": "krebsonsecurity.com",
    "score": 6,
    "comments": 0,
-   "author": "surprisetalk",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "author": "notfried",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 21,
-   "story_id": 51046697,
-   "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+   "rank": 14,
+   "story_id": 51105330,
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "domain": "github.com",
-   "score": 88,
-   "comments": 35,
-   "author": "userbinator",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "score": 416,
+   "comments": 110,
+   "author": "CostasSarantino",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 22,
-   "story_id": 51092981,
-   "title": "What will enter the public domain in 2027?",
-   "domain": "publicdomainreview.org",
-   "score": 566,
-   "comments": 218,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "rank": 15,
+   "story_id": 51099258,
+   "title": "EWM \u2013 Emacs Wayland Manager",
+   "domain": "codeberg.org",
+   "score": 87,
+   "comments": 7,
+   "author": "long____cat",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
-   "rank": 23,
+   "rank": 16,
    "story_id": 51104263,
    "title": "1700 rave tapes uploaded to the Internet Archive",
    "domain": "boingboing.net",
-   "score": 69,
-   "comments": 18,
+   "score": 309,
+   "comments": 102,
    "author": "cainxinth",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 17,
+   "story_id": 51106701,
+   "title": "TexFont: A font that typesets LaTeX",
+   "domain": "theblazehen.github.io",
+   "score": 36,
+   "comments": 7,
+   "author": "behnamoh",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 18,
+   "story_id": 51108351,
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "domain": "pentester.ca",
+   "score": 64,
+   "comments": 15,
+   "author": "usdogu",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 19,
+   "story_id": 51102377,
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "domain": "github.com",
+   "score": 280,
+   "comments": 195,
+   "author": "eab-",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 20,
+   "story_id": 51109261,
+   "title": "5.4M Solar Panels",
+   "domain": "tech.marksblogg.com",
+   "score": 61,
+   "comments": 21,
+   "author": "marklit",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 21,
+   "story_id": 51106023,
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "domain": "media.ccc.de",
+   "score": 228,
+   "comments": 24,
+   "author": "freelaptops",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 22,
+   "story_id": 51102137,
+   "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+   "domain": "github.com",
+   "score": 26,
+   "comments": 4,
+   "author": "champike",
+   "snapshot_at": "2026-12-29T23:41:41"
+  },
+  {
+   "rank": 23,
+   "story_id": 51099219,
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "domain": "melb.now",
+   "score": 51,
+   "comments": 28,
+   "author": "imshuhao",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 24,
-   "story_id": 51105800,
-   "title": "F/OSS Comics #18: The Birth of 386BSD",
-   "domain": "fosscomics.com",
-   "score": 3,
-   "comments": 0,
-   "author": "so-cal-schemer",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51095675,
+   "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+   "domain": "missionlocal.org",
+   "score": 18,
+   "comments": 4,
+   "author": "appropriateask",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 25,
-   "story_id": 51098599,
-   "title": "Gratitude in the Time of Private Equity",
-   "domain": "zeldman.com",
-   "score": 188,
-   "comments": 83,
-   "author": "zdw",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51098743,
+   "title": "Scientists turned fish cells into lasers",
+   "domain": "arstechnica.com",
+   "score": 9,
+   "comments": 1,
+   "author": "santiagovela",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 26,
-   "story_id": 51095312,
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "domain": "stratosphereips.org",
-   "score": 342,
-   "comments": 67,
-   "author": "WaluigiBSOD",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51104864,
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "domain": "john-leitch.github.io",
+   "score": 30,
+   "comments": 6,
+   "author": "JohnLeitch",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 27,
-   "story_id": 51104172,
-   "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
-   "domain": "news.ycombinator.com",
-   "score": 37,
-   "comments": 39,
-   "author": "go_elmo",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51109285,
+   "title": "How Postgres Gets Developed",
+   "domain": "snowflake.com",
+   "score": 19,
+   "comments": 1,
+   "author": "craigkerstiens",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 28,
-   "story_id": 51085018,
-   "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-   "domain": "iamtechartist.com",
-   "score": 100,
-   "comments": 45,
-   "author": "Diraan",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51094921,
+   "title": "NTP Pool: Overserved and underserved countries",
+   "domain": "news.ntppool.org",
+   "score": 31,
+   "comments": 5,
+   "author": "geerlingguy",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 29,
-   "story_id": 51097400,
-   "title": "Humane",
-   "domain": "yanirnulman.com",
-   "score": 317,
-   "comments": 119,
-   "author": "jxmorris12",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51103200,
+   "title": "Building a Statically Typed Shell",
+   "domain": "crowdhailer.me",
+   "score": 17,
+   "comments": 1,
+   "author": "crowdhailer",
+   "snapshot_at": "2026-12-29T23:41:41"
   },
   {
    "rank": 30,
-   "story_id": 51093837,
-   "title": "Time to DeClaude",
-   "domain": "de-claude.net",
-   "score": 1979,
-   "comments": 489,
-   "author": "hdjY28",
-   "snapshot_at": "2026-12-29T17:18:29"
+   "story_id": 51107070,
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "domain": "github.com",
+   "score": 127,
+   "comments": 13,
+   "author": "kpdyer",
+   "snapshot_at": "2026-12-29T23:41:41"
   }
  ],
  "quality": {
@@ -966,10 +966,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 19833,
-   "fct_stories": 6431
+   "stg_snapshots": 19933,
+   "fct_stories": 6485
   },
-  "newest_snapshot_at": "2026-12-29T17:18:29+00:00",
+  "newest_snapshot_at": "2026-12-29T23:41:41+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
