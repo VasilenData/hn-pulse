@@ -74,16 +74,65 @@ class FakeGitHub:
         self.runs = list(runs)
         self.dispatch_status = dispatch_status
         self.list_status = list_status
+        self.calls = []
         self.dispatched = []
 
     def get(self, url, **kwargs):
         assert url.endswith("/actions/workflows/pipeline.yml/runs")
+        self.calls.append("get")
         return FakeResponse(self.list_status, {"workflow_runs": self.runs})
 
     def post(self, url, json=None, **kwargs):
         assert url.endswith("/actions/workflows/pipeline.yml/dispatches")
+        self.calls.append("post")
         self.dispatched.append(json)
         return FakeResponse(self.dispatch_status)
+
+
+@pytest.mark.parametrize(
+    ("data", "expected_status", "expected_calls"),
+    [
+        pytest.param(
+            payload("2026-11-08T10:00:00Z", "2026-11-08T10:00:00Z"),
+            "fresh",
+            [],
+            id="fresh-inside-window",
+        ),
+        pytest.param(
+            payload("2026-11-08T06:00:00Z", "2026-11-08T06:00:00Z"),
+            "fresh",
+            [],
+            id="exactly-at-six-hour-threshold",
+        ),
+        pytest.param(
+            payload("2026-11-08T05:59:59Z", "2026-11-08T05:59:59Z"),
+            "overdue",
+            ["get", "post"],
+            id="one-second-past-threshold",
+        ),
+        pytest.param(
+            {"generated_at": "2026-11-08T11:00:00Z", "quality": {}},
+            "unavailable",
+            [],
+            id="missing-source-timestamp",
+        ),
+        pytest.param(
+            payload("2026-11-08T11:00:00Z", "not-a-timestamp"),
+            "unavailable",
+            [],
+            id="unparseable-source-timestamp",
+        ),
+    ],
+)
+def test_catch_up_decision_uses_fixed_time_and_only_recovers_overdue(data, expected_status, expected_calls):
+    report = monitor.assess(data, now=NOW)
+    github = FakeGitHub()
+
+    report = monitor.recover(report, "owner/hn-pulse", "token", http=github)
+
+    assert report["status"] == expected_status
+    assert github.calls == expected_calls
+    assert len(github.dispatched) == (1 if expected_status == "overdue" else 0)
 
 
 def overdue_report(hours=8):
