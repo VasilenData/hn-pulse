@@ -20132,3 +20132,103 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2026-12-30T17:02:47+00:00,98,51118980,Ask HN: What do you think about machines that think?,,joddystreet,5,5,2026-12-30T14:00:48+00:00
 2026-12-30T17:02:47+00:00,99,51119188,Starlink Dish Hacked by Two Students Through an Ordinary Ethernet Cable,https://www.gadgetreview.com/starlink-dish-hacked-by-two-students-through-an-ordinary-ethernet-cable,jonbaer,7,1,2026-12-30T14:20:55+00:00
 2026-12-30T17:02:47+00:00,100,51093131,The Mind of a DeepSeek Engineer,https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer,airhangerf15,893,424,2026-12-28T19:51:59+00:00
+2026-12-30T19:12:51+00:00,1,51120999,Ladybird is now available for Windows,https://ladybird.org/posts/windows-alpha/,frabjoused,454,186,2026-12-30T16:50:14+00:00
+2026-12-30T19:12:51+00:00,2,51120884,"How LLMs work, an intuitive and visual guide",https://www.jonathanlhuang.com/llms/,jonathanhuang,286,43,2026-12-30T16:38:29+00:00
+2026-12-30T19:12:51+00:00,3,51121362,Embracing USB-C,https://chuck.is/usb-c/,speckx,136,60,2026-12-30T17:21:28+00:00
+2026-12-30T19:12:51+00:00,4,51090202,Ask HN: Is requiring Full Disk Access for a coding test normal now?,,amarlearning,944,652,2026-12-28T16:44:20+00:00
+2026-12-30T19:12:51+00:00,5,51120843,Shrooms.md – recreational drugs for your agent,https://github.com/xraymemory/shrooms.md,idempotent_,118,44,2026-12-30T16:34:35+00:00
+2026-12-30T19:12:51+00:00,6,51117176,Show HN: Websites that closed for the holidays for security reasons,https://www.adriankrebs.ch/blog/holiday-shutdowns/,hubraumhugo,317,192,2026-12-30T10:37:45+00:00
+2026-12-30T19:12:51+00:00,7,51076195,ARMing Java: digging into an obscure hardware JVM,https://fractalfir.github.io/generated_html/jazelle.html,mands,125,38,2026-12-27T17:39:29+00:00
+2026-12-30T19:12:51+00:00,8,51121682,Software Isn't Having a Comeback. Cybersecurity Is,https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/,speckx,42,32,2026-12-30T17:47:11+00:00
+2026-12-30T19:12:51+00:00,9,51121955,SpaceX covertly used Anthropic AI to train Grok,https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html,mraniki,49,18,2026-12-30T18:09:34+00:00
+2026-12-30T19:12:51+00:00,10,51118740,"Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color,ryan-c,139,38,2026-12-30T13:37:33+00:00
+2026-12-30T19:12:51+00:00,11,51121758,IBM ends U.S. visa sponsorship for most positions in its consulting division,https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline,duhast,141,71,2026-12-30T17:52:33+00:00
+2026-12-30T19:12:51+00:00,12,51121469,Withings' reverses banning GrapheneOS after pressure,https://support.withings.com/hc/en-us/community/posts/54581480694033,privacyishuman,63,15,2026-12-30T17:30:17+00:00
+2026-12-30T19:12:51+00:00,13,51109070,A 26-year-old glibc bug that gives you root without a password,https://wakefield.co/research/glibc-local-privilege-escalation,MrFinch,1369,604,2026-12-29T20:01:30+00:00
+2026-12-30T19:12:51+00:00,14,51121230,Show HN: Much Faster Rust Compiles,https://github.com/eisbaw/rustc-brr,eisbaw,12,5,2026-12-30T17:09:31+00:00
+2026-12-30T19:12:51+00:00,15,51077779,A rare portrait of the newsroom on the night the Titanic sank,https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html,bookofjoe,130,85,2026-12-27T20:21:44+00:00
+2026-12-30T19:12:51+00:00,16,51119124,"'I'd like to speak to a human.' In California, that will soon be a right",https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/,cainxinth,325,188,2026-12-30T14:15:09+00:00
+2026-12-30T19:12:51+00:00,17,51097614,Marjorie Rice’s Secret Pentagons (2017),https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/,nailer,8,0,2026-12-29T01:40:34+00:00
+2026-12-30T19:12:51+00:00,18,51104448,SectorC: A C Compiler that fits in the 512 byte boot sector,https://github.com/xorvoid/sectorc,gidellav,76,7,2026-12-29T14:48:19+00:00
+2026-12-30T19:12:51+00:00,19,51119713,Who Gets the Moon's Radio Spectrum?,https://spectrum.ieee.org/moon-radio-spectrum,pseudolus,54,12,2026-12-30T15:06:49+00:00
+2026-12-30T19:12:51+00:00,20,51076460,Spooky False Sharing at a Distance,https://orlp.net/blog/spooky-false-sharing/,todsacerdoti,20,0,2026-12-27T18:05:04+00:00
+2026-12-30T19:12:51+00:00,21,51121923,All Oru woodburning stove monitors recalled,https://www.getoru.com/recall#refund,0xWTF,11,6,2026-12-30T18:06:46+00:00
+2026-12-30T19:12:51+00:00,22,51109767,Ask HN: Best short but information dense books?,,ex-aws-dude,782,518,2026-12-29T20:50:58+00:00
+2026-12-30T19:12:51+00:00,23,51115249,Beating Neural Nets with Code,https://trinkle23897.github.io/beating-neural-nets/,piyh,276,90,2026-12-30T06:35:19+00:00
+2026-12-30T19:12:51+00:00,24,51121539,"'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",https://www.gq.com/story/artificial-movie-the-social-network,thm,42,30,2026-12-30T17:35:24+00:00
+2026-12-30T19:12:51+00:00,25,51115843,"A fast, formally verified, and trustworthy Wasm compiler",https://arxiv.org/abs/2612.42643,matt_d,182,59,2026-12-30T07:55:12+00:00
+2026-12-30T19:12:51+00:00,26,51091612,'I'd rather go to prison than let anyone buy my art' Theodore Major,https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master,worik,60,12,2026-12-28T18:11:00+00:00
+2026-12-30T19:12:51+00:00,27,51114459,Claude Opus 5.6 silently sabotaged project over its own ethical judgments,https://twitter.com/GeorgeLubaretsi/status/2138044288638337072,fireflysentinel,1255,535,2026-12-30T04:39:27+00:00
+2026-12-30T19:12:51+00:00,28,51106419,"Europe's Electricity, Live",https://380kv.eu/,plurby,873,401,2026-12-29T16:56:17+00:00
+2026-12-30T19:12:51+00:00,29,51119282,Debunking the cats vs. snakes response time myth,https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/,pombo,78,60,2026-12-30T14:28:52+00:00
+2026-12-30T19:12:51+00:00,30,51094394,1700 rave tapes from 1988-1995 uploaded to Internet Archive,https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to,882542F3884314B,335,224,2026-12-28T21:12:02+00:00
+2026-12-30T19:12:51+00:00,31,51111927,Happy 17th Birthday to Krebsonsecurity.com,https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/,notfried,371,32,2026-12-29T23:33:38+00:00
+2026-12-30T19:12:51+00:00,32,51096515,"Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",https://github.com/jjba23/anansi,jjba23,78,10,2026-12-28T23:45:55+00:00
+2026-12-30T19:12:51+00:00,33,51106581,Japan engineer behind QR code drew inspiration from Go board games with father,https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c,giuliomagnifico,390,65,2026-12-29T17:06:32+00:00
+2026-12-30T19:12:51+00:00,34,51120164,Spain arrests man suspected of AI-powered cyberattack on traffic authority,https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/,danirod,51,27,2026-12-30T15:42:51+00:00
+2026-12-30T19:12:51+00:00,35,51073518,Ttf.wtf – Lying with Ligatures,https://ttf.wtf/,beepp,125,49,2026-12-27T13:18:52+00:00
+2026-12-30T19:12:51+00:00,36,51105149,The next wave of software innovation will come from removing layers,https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers,theanonymousone,401,266,2026-12-29T15:33:56+00:00
+2026-12-30T19:12:51+00:00,37,51104011,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,acossta,1738,860,2026-12-29T14:16:35+00:00
+2026-12-30T19:12:51+00:00,38,51104864,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",https://john-leitch.github.io/win31.html,JohnLeitch,277,114,2026-12-29T15:16:26+00:00
+2026-12-30T19:12:51+00:00,39,51121298,A city on the Moon is an engineering problem,https://lunco.space/,pmcjones,3,0,2026-12-30T17:15:47+00:00
+2026-12-30T19:12:51+00:00,40,51110347,String operations are evil,https://boppreh.com/strings,BoppreH,262,141,2026-12-29T21:29:12+00:00
+2026-12-30T19:12:51+00:00,41,51119725,Ask HN: How has your attention span changed in 2026?,,sundar_p,23,24,2026-12-30T15:07:32+00:00
+2026-12-30T19:12:51+00:00,42,51105330,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,CostasSarantino,589,151,2026-12-29T15:45:09+00:00
+2026-12-30T19:12:51+00:00,43,51121498,"Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",,busymom0,9,1,2026-12-30T17:32:29+00:00
+2026-12-30T19:12:51+00:00,44,51108394,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,layer8,262,171,2026-12-29T19:14:09+00:00
+2026-12-30T19:12:51+00:00,45,51108351,"Troomi: “Military-grade security” for kids, zero-grade security in practice",https://pentester.ca/blog/troomi,usdogu,285,94,2026-12-29T19:11:52+00:00
+2026-12-30T19:12:51+00:00,46,51098506,A £6 radar motion sensor that detects people through a closed door,https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/,titusblair,198,49,2026-12-29T03:36:59+00:00
+2026-12-30T19:12:51+00:00,47,51109304,ConfusedTCP: Linux remote kernel memory corruption on default configuration,https://www.openwall.com/lists/oss-security/2026/12/29/9,agusnicco,277,52,2026-12-29T20:17:47+00:00
+2026-12-30T19:12:51+00:00,48,51121987,Linux 7.5 Shows Up to 4.2x Improvement from Scalability for Dentry Refcounts,https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts,Bender,10,0,2026-12-30T18:12:11+00:00
+2026-12-30T19:12:51+00:00,49,51122457,Restaurant bankruptcies hit record high in 2026,https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html,toddmorey,6,0,2026-12-30T18:48:02+00:00
+2026-12-30T19:12:51+00:00,50,51120890,Vegetables are now half as nutritious than 60 years ago,https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html,Tomte,32,4,2026-12-30T16:38:42+00:00
+2026-12-30T19:12:51+00:00,51,51121343,Meta AI boss apologises for using slur and calling humans 'stupid',https://www.bbc.com/news/articles/c6877pgrel7jo,saikatsg,18,5,2026-12-30T17:19:20+00:00
+2026-12-30T19:12:51+00:00,52,51091116,The Usefulness of Useless Knowledge (1939),https://www.ias.edu/ideas/usefulness-useless-knowledge,ferryth,85,19,2026-12-28T17:44:53+00:00
+2026-12-30T19:12:51+00:00,53,51121550,Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows',https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566,DeepLogin,19,5,2026-12-30T17:36:20+00:00
+2026-12-30T19:12:51+00:00,54,51102137,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,https://github.com/colombo-77/trapman,champike,176,47,2026-12-29T11:30:35+00:00
+2026-12-30T19:12:51+00:00,55,51106023,"Small, quirky, needy: building language models from scratch [video]",https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch,freelaptops,293,42,2026-12-29T16:30:26+00:00
+2026-12-30T19:12:51+00:00,56,51114644,Beating Super Mario Bros. In Under 1 Minute,https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/,33a,113,60,2026-12-30T05:06:33+00:00
+2026-12-30T19:12:51+00:00,57,51102346,Terry A. Davis,https://en.wikipedia.org/wiki/Terry_A._Davis,Purplestein,229,97,2026-12-29T11:56:16+00:00
+2026-12-30T19:12:51+00:00,58,51121094,Greek PM bans ministers from testifying in spyware case,https://www.politico.eu/article/greek-pm-kyriakos-mitsotakis-bans-his-ministers-from-testifying-in-spyware-trial/,miohtama,14,0,2026-12-30T16:59:31+00:00
+2026-12-30T19:12:51+00:00,59,51101836,Times the US military tried to shoot down the planet Venus,https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html,vincengomes,349,78,2026-12-29T10:54:19+00:00
+2026-12-30T19:12:51+00:00,60,51109261,5.4M Solar Panels,https://tech.marksblogg.com/american-solar-farms-v3.html,marklit,149,80,2026-12-29T20:13:52+00:00
+2026-12-30T19:12:51+00:00,61,51117896,Claude is refusing to do a ton of math now,https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now,ki4jgt,74,22,2026-12-30T12:10:02+00:00
+2026-12-30T19:12:51+00:00,62,51085018,"Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",https://iamtechartist.com/medical-imaging/,Diraan,155,57,2026-12-28T10:18:12+00:00
+2026-12-30T19:12:51+00:00,63,51046697,ReBIOS: Get legacy BIOS back on UEFI-only systems,https://github.com/ReBIOS-Project/ReBIOS,userbinator,135,83,2026-12-25T06:22:06+00:00
+2026-12-30T19:12:51+00:00,64,51110905,Why is everyone making the same game?,https://hkattelu.com/blog/why-is-everyone-making-the-same-game/,chungusman,667,469,2026-12-29T22:09:08+00:00
+2026-12-30T19:12:51+00:00,65,51119821,Prediction markets in 2026: We don't offer gambling. Judges: Yes you do,https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/,martaibanez,24,7,2026-12-30T15:14:17+00:00
+2026-12-30T19:12:51+00:00,66,51122268,Queensland pitch drop experiment reaches its 100th anniversary,https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html,bookofjoe,3,1,2026-12-30T18:34:43+00:00
+2026-12-30T19:12:51+00:00,67,51098444,A rare look inside the shuttered San Francisco Centre mall,https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/,MrEricSir,117,113,2026-12-29T03:28:32+00:00
+2026-12-30T19:12:51+00:00,68,51099688,An image diffusion model inside a font,https://glyphs.maxbridgland.com/,mortenjorck,56,8,2026-12-29T06:07:01+00:00
+2026-12-30T19:12:51+00:00,69,51079151,Show HN: gpucc – An experimental fully GPU-based C compiler,https://github.com/kklemon/gpucc,kklemon,130,67,2026-12-27T22:56:12+00:00
+2026-12-30T19:12:51+00:00,70,51106701,TexFont: A font that typesets LaTeX,https://theblazehen.github.io/texfont/,behnamoh,130,15,2026-12-29T17:13:12+00:00
+2026-12-30T19:12:51+00:00,71,51099219,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",https://melb.now/,imshuhao,135,60,2026-12-29T05:12:17+00:00
+2026-12-30T19:12:51+00:00,72,51103200,Building a Statically Typed Shell,https://crowdhailer.me/2026-12-29/statically-typed-shell/,crowdhailer,85,27,2026-12-29T13:15:33+00:00
+2026-12-30T19:12:51+00:00,73,51099258,EWM – Emacs Wayland Manager,https://codeberg.org/ezemtsov/ewm,long____cat,186,22,2026-12-29T05:16:12+00:00
+2026-12-30T19:12:51+00:00,74,51102019,Why is it so hard to buy things that work? (2022),https://danluu.com/nothing-works/,mitxela,143,131,2026-12-29T11:16:11+00:00
+2026-12-30T19:12:51+00:00,75,51104148,I'm starting to feel like I need a lawyer present when talking to Claude,https://twitter.com/dennisivy11/status/2137618379943084101,mudil,1004,438,2026-12-29T14:26:54+00:00
+2026-12-30T19:12:51+00:00,76,51117680,Upgrading SSH Keys,https://hugovk.dev/blog/2026/upgrading-ssh-keys/,lumpa,14,0,2026-12-30T11:44:08+00:00
+2026-12-30T19:12:51+00:00,77,51107070,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0,https://github.com/kpdyer/dualcoll,kpdyer,164,22,2026-12-29T17:38:47+00:00
+2026-12-30T19:12:51+00:00,78,51092945,Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf],https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf,rustoo,24,15,2026-12-28T19:37:21+00:00
+2026-12-30T19:12:51+00:00,79,51109285,How Postgres Gets Developed,https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/,craigkerstiens,80,16,2026-12-29T20:16:18+00:00
+2026-12-30T19:12:51+00:00,80,51098273,Using Merkle trees as a final line of defense and a challenge,https://blog.magnolia-ca.eu/signer/,todsacerdoti,111,8,2026-12-29T03:01:36+00:00
+2026-12-30T19:12:51+00:00,81,51102377,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,https://github.com/constantterm/gln,eab-,332,217,2026-12-29T11:58:22+00:00
+2026-12-30T19:12:51+00:00,82,51116563,I Love Julia,https://blog.ofdisorder.de/blogs/006.html,ndr,16,2,2026-12-30T09:22:20+00:00
+2026-12-30T19:12:51+00:00,83,51102198,Sony updates PlayStation privacy policy with AI rules users can't opt out of,https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html,g0xA52A2A,718,421,2026-12-29T11:37:46+00:00
+2026-12-30T19:12:51+00:00,84,51104266,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",https://kantiai.com/,saretup,244,88,2026-12-29T14:34:56+00:00
+2026-12-30T19:12:51+00:00,85,51113674,X sends cease and desist to open-source project XActions,https://github.com/nirholas/XActions,nlch,29,7,2026-12-30T02:53:44+00:00
+2026-12-30T19:12:51+00:00,86,51063549,Taming Reward Seeking in Inkling 2 Small and Mini,https://thinkingmachines.ai/blog/taming-reward-seeking/,tosh,170,28,2026-12-26T17:03:18+00:00
+2026-12-30T19:12:51+00:00,87,51107022,Google pranksters trick tourists into visiting 'puddle' in Manchester,https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester,hackerbeat,78,20,2026-12-29T17:35:56+00:00
+2026-12-30T19:12:51+00:00,88,51100388,Building a joyful and extensive font-testing machine,https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/,chantepierre,46,3,2026-12-29T07:39:35+00:00
+2026-12-30T19:12:51+00:00,89,51104172,"Ask HN: With cheap cracked LLMs – will jailbreaking ""freemium"" services bloom?",,go_elmo,85,73,2026-12-29T14:28:09+00:00
+2026-12-30T19:12:51+00:00,90,51097445,Removing a fraud prevention test from Claude,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,matthieu_bl,1113,775,2026-12-29T01:18:53+00:00
+2026-12-30T19:12:51+00:00,91,51112813,ChatGPT is not your friend,http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html,ykgoon,249,284,2026-12-30T01:09:28+00:00
+2026-12-30T19:12:51+00:00,92,51103021,Ask HN: Why Build a Software Factory?,,das_kraken,95,113,2026-12-29T13:01:28+00:00
+2026-12-30T19:12:51+00:00,93,51108037,Discovery of auroral radio emission from the exoplanet β Pictoris b,https://arxiv.org/abs/2609.16720,taubek,75,20,2026-12-29T18:48:53+00:00
+2026-12-30T19:12:51+00:00,94,51098599,Gratitude in the Time of Private Equity,https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/,zdw,233,123,2026-12-29T03:48:08+00:00
+2026-12-30T19:12:51+00:00,95,51120650,Wyoming governor deploys National Guard after string of cyberattacks,https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884,hdjY28,9,4,2026-12-30T16:19:42+00:00
+2026-12-30T19:12:51+00:00,96,51117741,I build dependencies for a living. AI is making me remove them,https://coreui.io/blog/ai-is-making-me-remove-dependencies/,mrholek,4,0,2026-12-30T11:52:05+00:00
+2026-12-30T19:12:51+00:00,97,51116555,Qwen-Image-3.5,https://qwen.ai/blog?id=qwen-image-3.5,acossta,16,2,2026-12-30T09:21:53+00:00
+2026-12-30T19:12:51+00:00,98,51098743,Scientists turned fish cells into lasers,https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/,santiagovela,39,6,2026-12-29T04:10:38+00:00
+2026-12-30T19:12:51+00:00,99,51101985,Anthropic removes Claude feature that silently scanned your devices,https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner,frabjoused,659,265,2026-12-29T11:12:53+00:00
+2026-12-30T19:12:51+00:00,100,51094921,NTP Pool: Overserved and underserved countries,https://news.ntppool.org/2026/12/country-capacity/,geerlingguy,59,12,2026-12-28T21:47:36+00:00

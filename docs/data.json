@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:02:53+00:00",
+ "generated_at": "2026-12-30T19:12:56+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -437,48 +437,48 @@
   },
   {
    "day": "2026-12-30",
-   "snapshots": 2,
-   "distinct_stories": 136,
-   "avg_score": 218.0,
-   "avg_comments": 98.7
+   "snapshots": 3,
+   "distinct_stories": 156,
+   "avg_score": 222.8,
+   "avg_comments": 101.8
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 533,
-   "avg_peak_score": 153.5,
-   "total_comments": 32119
+   "stories": 536,
+   "avg_peak_score": 153.2,
+   "total_comments": 32261
   },
   {
    "domain": "twitter.com",
    "stories": 152,
-   "avg_peak_score": 242.4,
-   "total_comments": 18945
+   "avg_peak_score": 243.4,
+   "total_comments": 18998
+  },
+  {
+   "domain": "nytimes.com",
+   "stories": 71,
+   "avg_peak_score": 159.7,
+   "total_comments": 5442
   },
   {
    "domain": "theguardian.com",
    "stories": 71,
-   "avg_peak_score": 99.1,
-   "total_comments": 4609
-  },
-  {
-   "domain": "nytimes.com",
-   "stories": 69,
-   "avg_peak_score": 163.1,
-   "total_comments": 5397
+   "avg_peak_score": 99.5,
+   "total_comments": 4616
   },
   {
    "domain": "reuters.com",
    "stories": 67,
-   "avg_peak_score": 123.6,
-   "total_comments": 7690
+   "avg_peak_score": 124.1,
+   "total_comments": 7707
   },
   {
    "domain": "arxiv.org",
    "stories": 64,
-   "avg_peak_score": 91.0,
-   "total_comments": 1951
+   "avg_peak_score": 91.4,
+   "total_comments": 1957
   },
   {
    "domain": "youtube.com",
@@ -489,20 +489,20 @@
   {
    "domain": "arstechnica.com",
    "stories": 48,
-   "avg_peak_score": 95.9,
-   "total_comments": 2891
+   "avg_peak_score": 96.2,
+   "total_comments": 2896
+  },
+  {
+   "domain": "bbc.com",
+   "stories": 37,
+   "avg_peak_score": 65.5,
+   "total_comments": 2223
   },
   {
    "domain": "openai.com",
    "stories": 36,
    "avg_peak_score": 349.2,
    "total_comments": 9041
-  },
-  {
-   "domain": "bbc.com",
-   "stories": 36,
-   "avg_peak_score": 66.8,
-   "total_comments": 2218
   },
   {
    "domain": "theregister.com",
@@ -519,14 +519,14 @@
   {
    "domain": "en.wikipedia.org",
    "stories": 34,
-   "avg_peak_score": 37.0,
-   "total_comments": 408
+   "avg_peak_score": 37.3,
+   "total_comments": 411
   },
   {
    "domain": "reddit.com",
    "stories": 33,
-   "avg_peak_score": 214.1,
-   "total_comments": 3496
+   "avg_peak_score": 215.3,
+   "total_comments": 3508
   },
   {
    "domain": "ft.com",
@@ -543,8 +543,8 @@
   },
   {
    "posted_hour_utc": 1,
-   "stories": 203,
-   "avg_peak_score": 141.4
+   "stories": 204,
+   "avg_peak_score": 140.8
   },
   {
    "posted_hour_utc": 2,
@@ -554,27 +554,27 @@
   {
    "posted_hour_utc": 3,
    "stories": 200,
-   "avg_peak_score": 122.7
+   "avg_peak_score": 122.8
   },
   {
    "posted_hour_utc": 4,
    "stories": 178,
-   "avg_peak_score": 123.4
+   "avg_peak_score": 124.3
   },
   {
    "posted_hour_utc": 5,
    "stories": 173,
-   "avg_peak_score": 118.2
+   "avg_peak_score": 118.3
   },
   {
    "posted_hour_utc": 6,
    "stories": 117,
-   "avg_peak_score": 159.2
+   "avg_peak_score": 159.5
   },
   {
    "posted_hour_utc": 7,
    "stories": 133,
-   "avg_peak_score": 176.2
+   "avg_peak_score": 176.4
   },
   {
    "posted_hour_utc": 8,
@@ -583,78 +583,78 @@
   },
   {
    "posted_hour_utc": 9,
-   "stories": 144,
-   "avg_peak_score": 159.2
+   "stories": 145,
+   "avg_peak_score": 158.2
   },
   {
    "posted_hour_utc": 10,
    "stories": 160,
-   "avg_peak_score": 199.2
+   "avg_peak_score": 199.6
   },
   {
    "posted_hour_utc": 11,
    "stories": 189,
-   "avg_peak_score": 208.6
+   "avg_peak_score": 208.8
   },
   {
    "posted_hour_utc": 12,
    "stories": 228,
-   "avg_peak_score": 250.6
+   "avg_peak_score": 250.7
   },
   {
    "posted_hour_utc": 13,
    "stories": 280,
-   "avg_peak_score": 179.3
+   "avg_peak_score": 179.6
   },
   {
    "posted_hour_utc": 14,
    "stories": 419,
-   "avg_peak_score": 188.5
+   "avg_peak_score": 189.1
   },
   {
    "posted_hour_utc": 15,
    "stories": 450,
-   "avg_peak_score": 174.3
+   "avg_peak_score": 174.6
   },
   {
    "posted_hour_utc": 16,
-   "stories": 410,
-   "avg_peak_score": 172.7
+   "stories": 412,
+   "avg_peak_score": 174.1
   },
   {
    "posted_hour_utc": 17,
-   "stories": 447,
-   "avg_peak_score": 178.8
+   "stories": 457,
+   "avg_peak_score": 176.1
   },
   {
    "posted_hour_utc": 18,
-   "stories": 443,
-   "avg_peak_score": 192.1
+   "stories": 449,
+   "avg_peak_score": 189.8
   },
   {
    "posted_hour_utc": 19,
    "stories": 401,
-   "avg_peak_score": 183.0
+   "avg_peak_score": 183.1
   },
   {
    "posted_hour_utc": 20,
    "stories": 407,
-   "avg_peak_score": 142.8
+   "avg_peak_score": 143.1
   },
   {
    "posted_hour_utc": 21,
    "stories": 384,
-   "avg_peak_score": 155.7
+   "avg_peak_score": 155.9
   },
   {
    "posted_hour_utc": 22,
    "stories": 330,
-   "avg_peak_score": 116.1
+   "avg_peak_score": 116.2
   },
   {
    "posted_hour_utc": 23,
    "stories": 272,
-   "avg_peak_score": 166.6
+   "avg_peak_score": 166.7
   }
  ],
  "mart_front_page_now": [
@@ -663,300 +663,300 @@
    "story_id": 51120999,
    "title": "Ladybird is now available for Windows",
    "domain": "ladybird.org",
-   "score": 58,
-   "comments": 2,
+   "score": 454,
+   "comments": 186,
    "author": "frabjoused",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 2,
-   "story_id": 51090202,
-   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "domain": "news.ycombinator.com",
-   "score": 854,
-   "comments": 567,
-   "author": "amarlearning",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 3,
-   "story_id": 51117176,
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
-   "domain": "adriankrebs.ch",
-   "score": 262,
-   "comments": 159,
-   "author": "hubraumhugo",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 4,
-   "story_id": 51119282,
-   "title": "Debunking the cats vs. snakes response time myth",
-   "domain": "reptilis.net",
-   "score": 54,
-   "comments": 35,
-   "author": "pombo",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 5,
-   "story_id": 51118740,
-   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-   "domain": "media.ccc.de",
-   "score": 94,
-   "comments": 27,
-   "author": "ryan-c",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 6,
-   "story_id": 51119713,
-   "title": "Who Gets the Moon's Radio Spectrum?",
-   "domain": "spectrum.ieee.org",
-   "score": 32,
-   "comments": 2,
-   "author": "pseudolus",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 7,
-   "story_id": 51077779,
-   "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-   "domain": "nytimes.com",
-   "score": 100,
-   "comments": 59,
-   "author": "bookofjoe",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 8,
-   "story_id": 51109070,
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "domain": "wakefield.co",
-   "score": 1324,
-   "comments": 584,
-   "author": "MrFinch",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 9,
-   "story_id": 51104448,
-   "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-   "domain": "github.com",
-   "score": 49,
-   "comments": 4,
-   "author": "gidellav",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 10,
-   "story_id": 51119124,
-   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-   "domain": "washingtonpost.com",
-   "score": 156,
-   "comments": 80,
-   "author": "cainxinth",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 11,
    "story_id": 51120884,
    "title": "How LLMs work, an intuitive and visual guide",
    "domain": "jonathanlhuang.com",
-   "score": 5,
-   "comments": 0,
+   "score": 286,
+   "comments": 43,
    "author": "jonathanhuang",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
-   "rank": 12,
-   "story_id": 51109767,
-   "title": "Ask HN: Best short but information dense books?",
+   "rank": 3,
+   "story_id": 51121362,
+   "title": "Embracing USB-C",
+   "domain": "chuck.is",
+   "score": 136,
+   "comments": 60,
+   "author": "speckx",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 4,
+   "story_id": 51090202,
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "domain": "news.ycombinator.com",
-   "score": 738,
-   "comments": 491,
-   "author": "ex-aws-dude",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "score": 944,
+   "comments": 652,
+   "author": "amarlearning",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
-   "rank": 13,
-   "story_id": 51115843,
-   "title": "A fast, formally verified, and trustworthy Wasm compiler",
-   "domain": "arxiv.org",
-   "score": 159,
-   "comments": 53,
-   "author": "matt_d",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "rank": 5,
+   "story_id": 51120843,
+   "title": "Shrooms.md \u2013 recreational drugs for your agent",
+   "domain": "github.com",
+   "score": 118,
+   "comments": 44,
+   "author": "idempotent_",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
-   "rank": 14,
-   "story_id": 51115249,
-   "title": "Beating Neural Nets with Code",
-   "domain": "trinkle23897.github.io",
-   "score": 244,
-   "comments": 84,
-   "author": "piyh",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "rank": 6,
+   "story_id": 51117176,
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "domain": "adriankrebs.ch",
+   "score": 317,
+   "comments": 192,
+   "author": "hubraumhugo",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
-   "rank": 15,
-   "story_id": 51114459,
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "domain": "twitter.com",
-   "score": 1105,
-   "comments": 482,
-   "author": "fireflysentinel",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 16,
-   "story_id": 51106419,
-   "title": "Europe's Electricity, Live",
-   "domain": "380kv.eu",
-   "score": 852,
-   "comments": 395,
-   "author": "plurby",
-   "snapshot_at": "2026-12-30T17:02:47"
-  },
-  {
-   "rank": 17,
+   "rank": 7,
    "story_id": 51076195,
    "title": "ARMing Java: digging into an obscure hardware JVM",
    "domain": "fractalfir.github.io",
-   "score": 96,
-   "comments": 23,
+   "score": 125,
+   "comments": 38,
    "author": "mands",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 8,
+   "story_id": 51121682,
+   "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+   "domain": "money.bearblog.dev",
+   "score": 42,
+   "comments": 32,
+   "author": "speckx",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 9,
+   "story_id": 51121955,
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "domain": "nytimes.com",
+   "score": 49,
+   "comments": 18,
+   "author": "mraniki",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 10,
+   "story_id": 51118740,
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "domain": "media.ccc.de",
+   "score": 139,
+   "comments": 38,
+   "author": "ryan-c",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 11,
+   "story_id": 51121758,
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "domain": "lawcommentary.com",
+   "score": 141,
+   "comments": 71,
+   "author": "duhast",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 12,
+   "story_id": 51121469,
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "domain": "support.withings.com",
+   "score": 63,
+   "comments": 15,
+   "author": "privacyishuman",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 13,
+   "story_id": 51109070,
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "domain": "wakefield.co",
+   "score": 1369,
+   "comments": 604,
+   "author": "MrFinch",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 14,
+   "story_id": 51121230,
+   "title": "Show HN: Much Faster Rust Compiles",
+   "domain": "github.com",
+   "score": 12,
+   "comments": 5,
+   "author": "eisbaw",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 15,
+   "story_id": 51077779,
+   "title": "A rare portrait of the newsroom on the night the Titanic sank",
+   "domain": "nytimes.com",
+   "score": 130,
+   "comments": 85,
+   "author": "bookofjoe",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 16,
+   "story_id": 51119124,
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "domain": "washingtonpost.com",
+   "score": 325,
+   "comments": 188,
+   "author": "cainxinth",
+   "snapshot_at": "2026-12-30T19:12:51"
+  },
+  {
+   "rank": 17,
+   "story_id": 51097614,
+   "title": "Marjorie Rice\u2019s Secret Pentagons (2017)",
+   "domain": "quantamagazine.org",
+   "score": 8,
+   "comments": 0,
+   "author": "nailer",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 18,
-   "story_id": 51111927,
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "domain": "krebsonsecurity.com",
-   "score": 353,
-   "comments": 31,
-   "author": "notfried",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51104448,
+   "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+   "domain": "github.com",
+   "score": 76,
+   "comments": 7,
+   "author": "gidellav",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 19,
-   "story_id": 51094394,
-   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-   "domain": "reddit.com",
-   "score": 296,
-   "comments": 212,
-   "author": "882542F3884314B",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51119713,
+   "title": "Who Gets the Moon's Radio Spectrum?",
+   "domain": "spectrum.ieee.org",
+   "score": 54,
+   "comments": 12,
+   "author": "pseudolus",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 20,
-   "story_id": 51091612,
-   "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
-   "domain": "theguardian.com",
-   "score": 32,
-   "comments": 8,
-   "author": "worik",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51076460,
+   "title": "Spooky False Sharing at a Distance",
+   "domain": "orlp.net",
+   "score": 20,
+   "comments": 0,
+   "author": "todsacerdoti",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 21,
-   "story_id": 51120164,
-   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "domain": "reuters.com",
-   "score": 22,
-   "comments": 10,
-   "author": "danirod",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51121923,
+   "title": "All Oru woodburning stove monitors recalled",
+   "domain": "getoru.com",
+   "score": 11,
+   "comments": 6,
+   "author": "0xWTF",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 22,
-   "story_id": 51073518,
-   "title": "Ttf.wtf \u2013 Lying with Ligatures",
-   "domain": "ttf.wtf",
-   "score": 106,
-   "comments": 46,
-   "author": "beepp",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51109767,
+   "title": "Ask HN: Best short but information dense books?",
+   "domain": "news.ycombinator.com",
+   "score": 782,
+   "comments": 518,
+   "author": "ex-aws-dude",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 23,
-   "story_id": 51106581,
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "domain": "mainichi.jp",
-   "score": 380,
-   "comments": 61,
-   "author": "giuliomagnifico",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51115249,
+   "title": "Beating Neural Nets with Code",
+   "domain": "trinkle23897.github.io",
+   "score": 276,
+   "comments": 90,
+   "author": "piyh",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 24,
-   "story_id": 51090634,
-   "title": "Finding the Cattle Queen",
-   "domain": "nplusonemag.com",
-   "score": 7,
-   "comments": 0,
-   "author": "NaOH",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51121539,
+   "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+   "domain": "gq.com",
+   "score": 42,
+   "comments": 30,
+   "author": "thm",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 25,
-   "story_id": 51105149,
-   "title": "The next wave of software innovation will come from removing layers",
-   "domain": "serce.me",
-   "score": 382,
-   "comments": 255,
-   "author": "theanonymousone",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51115843,
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "domain": "arxiv.org",
+   "score": 182,
+   "comments": 59,
+   "author": "matt_d",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 26,
-   "story_id": 51119693,
-   "title": "Anthropic is building a program to get right wing medias on board",
-   "domain": "reddit.com",
-   "score": 28,
-   "comments": 7,
-   "author": "amarcheschi",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51091612,
+   "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+   "domain": "theguardian.com",
+   "score": 60,
+   "comments": 12,
+   "author": "worik",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 27,
-   "story_id": 51104011,
-   "title": "Unauthorized exfiltration from a testing environment",
-   "domain": "blog.google",
-   "score": 1728,
-   "comments": 858,
-   "author": "acossta",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51114459,
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "domain": "twitter.com",
+   "score": 1255,
+   "comments": 535,
+   "author": "fireflysentinel",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 28,
-   "story_id": 51096515,
-   "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
-   "domain": "github.com",
-   "score": 62,
-   "comments": 9,
-   "author": "jjba23",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51106419,
+   "title": "Europe's Electricity, Live",
+   "domain": "380kv.eu",
+   "score": 873,
+   "comments": 401,
+   "author": "plurby",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 29,
-   "story_id": 51104864,
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "domain": "john-leitch.github.io",
-   "score": 260,
-   "comments": 112,
-   "author": "JohnLeitch",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51119282,
+   "title": "Debunking the cats vs. snakes response time myth",
+   "domain": "reptilis.net",
+   "score": 78,
+   "comments": 60,
+   "author": "pombo",
+   "snapshot_at": "2026-12-30T19:12:51"
   },
   {
    "rank": 30,
-   "story_id": 51110347,
-   "title": "String operations are evil",
-   "domain": "boppreh.com",
-   "score": 247,
-   "comments": 127,
-   "author": "BoppreH",
-   "snapshot_at": "2026-12-30T17:02:47"
+   "story_id": 51094394,
+   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "domain": "reddit.com",
+   "score": 335,
+   "comments": 224,
+   "author": "882542F3884314B",
+   "snapshot_at": "2026-12-30T19:12:51"
   }
  ],
  "quality": {
@@ -973,10 +973,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 20133,
-   "fct_stories": 6540
+   "stg_snapshots": 20233,
+   "fct_stories": 6560
   },
-  "newest_snapshot_at": "2026-12-30T17:02:47+00:00",
+  "newest_snapshot_at": "2026-12-30T19:12:51+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
