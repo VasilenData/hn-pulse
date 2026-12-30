@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:41:49+00:00",
+ "generated_at": "2026-12-30T06:34:59+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -434,32 +434,39 @@
    "distinct_stories": 218,
    "avg_score": 256.2,
    "avg_comments": 112.1
+  },
+  {
+   "day": "2026-12-30",
+   "snapshots": 1,
+   "distinct_stories": 100,
+   "avg_score": 198.6,
+   "avg_comments": 88.4
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 529,
-   "avg_peak_score": 153.7,
-   "total_comments": 32052
+   "stories": 533,
+   "avg_peak_score": 153.1,
+   "total_comments": 32108
   },
   {
    "domain": "twitter.com",
-   "stories": 151,
-   "avg_peak_score": 235.8,
-   "total_comments": 18405
+   "stories": 153,
+   "avg_peak_score": 237.5,
+   "total_comments": 19253
   },
   {
    "domain": "theguardian.com",
    "stories": 70,
-   "avg_peak_score": 99.5,
-   "total_comments": 4590
+   "avg_peak_score": 99.7,
+   "total_comments": 4597
   },
   {
    "domain": "nytimes.com",
-   "stories": 68,
-   "avg_peak_score": 164.0,
-   "total_comments": 5338
+   "stories": 67,
+   "avg_peak_score": 160.1,
+   "total_comments": 4941
   },
   {
    "domain": "reuters.com",
@@ -470,7 +477,7 @@
   {
    "domain": "arxiv.org",
    "stories": 63,
-   "avg_peak_score": 89.7,
+   "avg_peak_score": 89.8,
    "total_comments": 1897
   },
   {
@@ -482,8 +489,8 @@
   {
    "domain": "arstechnica.com",
    "stories": 47,
-   "avg_peak_score": 97.1,
-   "total_comments": 2884
+   "avg_peak_score": 97.6,
+   "total_comments": 2887
   },
   {
    "domain": "openai.com",
@@ -512,14 +519,14 @@
   {
    "domain": "en.wikipedia.org",
    "stories": 34,
-   "avg_peak_score": 33.6,
-   "total_comments": 361
+   "avg_peak_score": 35.8,
+   "total_comments": 383
   },
   {
    "domain": "reddit.com",
    "stories": 32,
-   "avg_peak_score": 211.1,
-   "total_comments": 3279
+   "avg_peak_score": 212.5,
+   "total_comments": 3420
   },
   {
    "domain": "ft.com",
@@ -531,123 +538,123 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 248,
-   "avg_peak_score": 136.4
+   "stories": 249,
+   "avg_peak_score": 136.0
   },
   {
    "posted_hour_utc": 1,
-   "stories": 202,
-   "avg_peak_score": 140.6
+   "stories": 203,
+   "avg_peak_score": 140.8
   },
   {
    "posted_hour_utc": 2,
-   "stories": 187,
-   "avg_peak_score": 158.6
+   "stories": 190,
+   "avg_peak_score": 156.6
   },
   {
    "posted_hour_utc": 3,
-   "stories": 199,
-   "avg_peak_score": 122.0
+   "stories": 200,
+   "avg_peak_score": 122.2
   },
   {
    "posted_hour_utc": 4,
-   "stories": 172,
-   "avg_peak_score": 119.9
+   "stories": 178,
+   "avg_peak_score": 117.4
   },
   {
    "posted_hour_utc": 5,
-   "stories": 171,
-   "avg_peak_score": 117.9
+   "stories": 172,
+   "avg_peak_score": 118.0
   },
   {
    "posted_hour_utc": 6,
-   "stories": 115,
-   "avg_peak_score": 159.2
+   "stories": 116,
+   "avg_peak_score": 158.1
   },
   {
    "posted_hour_utc": 7,
    "stories": 131,
-   "avg_peak_score": 177.4
+   "avg_peak_score": 177.6
   },
   {
    "posted_hour_utc": 8,
    "stories": 133,
-   "avg_peak_score": 169.6
+   "avg_peak_score": 169.7
   },
   {
    "posted_hour_utc": 9,
    "stories": 143,
-   "avg_peak_score": 160.1
+   "avg_peak_score": 160.2
   },
   {
    "posted_hour_utc": 10,
    "stories": 159,
-   "avg_peak_score": 198.5
+   "avg_peak_score": 198.6
   },
   {
    "posted_hour_utc": 11,
    "stories": 185,
-   "avg_peak_score": 210.0
+   "avg_peak_score": 211.3
   },
   {
    "posted_hour_utc": 12,
    "stories": 226,
-   "avg_peak_score": 252.5
+   "avg_peak_score": 252.6
   },
   {
    "posted_hour_utc": 13,
    "stories": 278,
-   "avg_peak_score": 179.5
+   "avg_peak_score": 179.7
   },
   {
    "posted_hour_utc": 14,
    "stories": 414,
-   "avg_peak_score": 189.1
+   "avg_peak_score": 189.7
   },
   {
    "posted_hour_utc": 15,
-   "stories": 443,
-   "avg_peak_score": 175.1
+   "stories": 444,
+   "avg_peak_score": 175.6
   },
   {
    "posted_hour_utc": 16,
    "stories": 405,
-   "avg_peak_score": 171.5
+   "avg_peak_score": 171.9
   },
   {
    "posted_hour_utc": 17,
-   "stories": 445,
-   "avg_peak_score": 178.2
+   "stories": 446,
+   "avg_peak_score": 178.4
   },
   {
    "posted_hour_utc": 18,
-   "stories": 441,
-   "avg_peak_score": 192.4
+   "stories": 442,
+   "avg_peak_score": 192.3
   },
   {
    "posted_hour_utc": 19,
-   "stories": 399,
-   "avg_peak_score": 182.8
+   "stories": 400,
+   "avg_peak_score": 182.9
   },
   {
    "posted_hour_utc": 20,
    "stories": 405,
-   "avg_peak_score": 139.2
+   "avg_peak_score": 141.4
   },
   {
    "posted_hour_utc": 21,
    "stories": 384,
-   "avg_peak_score": 154.4
+   "avg_peak_score": 154.8
   },
   {
    "posted_hour_utc": 22,
-   "stories": 329,
-   "avg_peak_score": 114.7
+   "stories": 330,
+   "avg_peak_score": 115.5
   },
   {
    "posted_hour_utc": 23,
-   "stories": 271,
-   "avg_peak_score": 165.7
+   "stories": 272,
+   "avg_peak_score": 166.1
   }
  ],
  "mart_front_page_now": [
@@ -656,300 +663,300 @@
    "story_id": 51109070,
    "title": "A 26-year-old glibc bug that gives you root without a password",
    "domain": "wakefield.co",
-   "score": 537,
-   "comments": 193,
+   "score": 970,
+   "comments": 396,
    "author": "MrFinch",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 2,
-   "story_id": 51109767,
-   "title": "Ask HN: Best short but information dense books?",
-   "domain": "news.ycombinator.com",
-   "score": 191,
-   "comments": 144,
-   "author": "ex-aws-dude",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51114179,
+   "title": "France's National Assembly website defaced",
+   "domain": "assemblee-nationale.fr",
+   "score": 85,
+   "comments": 16,
+   "author": "LelouBil",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 3,
-   "story_id": 51110905,
-   "title": "Why is everyone making the same game?",
-   "domain": "hkattelu.com",
-   "score": 124,
-   "comments": 42,
-   "author": "chungusman",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51109767,
+   "title": "Ask HN: Best short but information dense books?",
+   "domain": "news.ycombinator.com",
+   "score": 471,
+   "comments": 339,
+   "author": "ex-aws-dude",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 4,
-   "story_id": 51104011,
-   "title": "Unauthorized exfiltration from a testing environment",
-   "domain": "blog.google",
-   "score": 1458,
-   "comments": 739,
-   "author": "acossta",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51111927,
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "domain": "krebsonsecurity.com",
+   "score": 229,
+   "comments": 21,
+   "author": "notfried",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 5,
    "story_id": 51106419,
    "title": "Europe's Electricity, Live",
    "domain": "380kv.eu",
-   "score": 529,
-   "comments": 221,
+   "score": 655,
+   "comments": 275,
    "author": "plurby",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 6,
    "story_id": 51106581,
    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
    "domain": "mainichi.jp",
-   "score": 107,
-   "comments": 9,
+   "score": 261,
+   "comments": 33,
    "author": "giuliomagnifico",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 7,
-   "story_id": 51109304,
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "domain": "openwall.com",
-   "score": 120,
-   "comments": 21,
-   "author": "agusnicco",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 8,
-   "story_id": 51098506,
-   "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-   "domain": "shkspr.mobi",
-   "score": 41,
-   "comments": 8,
-   "author": "titusblair",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 9,
-   "story_id": 51108394,
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "domain": "media.ccc.de",
-   "score": 118,
-   "comments": 48,
-   "author": "layer8",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 10,
-   "story_id": 51110347,
-   "title": "String operations are evil, pick a better data structure instead",
-   "domain": "boppreh.com",
-   "score": 38,
-   "comments": 13,
-   "author": "BoppreH",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 11,
    "story_id": 51105149,
    "title": "The next wave of software innovation will come from removing layers",
    "domain": "serce.me",
-   "score": 48,
-   "comments": 13,
+   "score": 212,
+   "comments": 109,
    "author": "theanonymousone",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 8,
+   "story_id": 51114459,
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "domain": "twitter.com",
+   "score": 106,
+   "comments": 43,
+   "author": "fireflysentinel",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 9,
+   "story_id": 51109304,
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "domain": "openwall.com",
+   "score": 211,
+   "comments": 34,
+   "author": "agusnicco",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 10,
+   "story_id": 51098506,
+   "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+   "domain": "shkspr.mobi",
+   "score": 127,
+   "comments": 23,
+   "author": "titusblair",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 11,
+   "story_id": 51110905,
+   "title": "Why is everyone making the same game?",
+   "domain": "hkattelu.com",
+   "score": 459,
+   "comments": 325,
+   "author": "chungusman",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 12,
-   "story_id": 51098273,
-   "title": "Using Merkle trees as a final line of defense and a challenge",
-   "domain": "blog.magnolia-ca.eu",
-   "score": 47,
-   "comments": 2,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51104011,
+   "title": "Unauthorized exfiltration from a testing environment",
+   "domain": "blog.google",
+   "score": 1622,
+   "comments": 813,
+   "author": "acossta",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 13,
-   "story_id": 51111927,
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "domain": "krebsonsecurity.com",
-   "score": 6,
-   "comments": 0,
-   "author": "notfried",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51108394,
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "domain": "media.ccc.de",
+   "score": 192,
+   "comments": 100,
+   "author": "layer8",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 14,
    "story_id": 51105330,
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "domain": "github.com",
-   "score": 416,
-   "comments": 110,
+   "score": 496,
+   "comments": 124,
    "author": "CostasSarantino",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 15,
-   "story_id": 51099258,
-   "title": "EWM \u2013 Emacs Wayland Manager",
-   "domain": "codeberg.org",
-   "score": 87,
-   "comments": 7,
-   "author": "long____cat",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51110347,
+   "title": "String operations are evil",
+   "domain": "boppreh.com",
+   "score": 140,
+   "comments": 66,
+   "author": "BoppreH",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 16,
-   "story_id": 51104263,
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "domain": "boingboing.net",
-   "score": 309,
-   "comments": 102,
-   "author": "cainxinth",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51104864,
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "domain": "john-leitch.github.io",
+   "score": 142,
+   "comments": 69,
+   "author": "JohnLeitch",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 17,
-   "story_id": 51106701,
-   "title": "TexFont: A font that typesets LaTeX",
-   "domain": "theblazehen.github.io",
-   "score": 36,
-   "comments": 7,
-   "author": "behnamoh",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51094394,
+   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "domain": "reddit.com",
+   "score": 76,
+   "comments": 143,
+   "author": "882542F3884314B",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 18,
    "story_id": 51108351,
-   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "title": "Troomi: \u201cMilitary-grade security\u201d for kids, zero-grade security in practice",
    "domain": "pentester.ca",
-   "score": 64,
-   "comments": 15,
+   "score": 156,
+   "comments": 56,
    "author": "usdogu",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 19,
-   "story_id": 51102377,
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "domain": "github.com",
-   "score": 280,
-   "comments": 195,
-   "author": "eab-",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 20,
-   "story_id": 51109261,
-   "title": "5.4M Solar Panels",
-   "domain": "tech.marksblogg.com",
-   "score": 61,
-   "comments": 21,
-   "author": "marklit",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 21,
    "story_id": 51106023,
    "title": "Small, quirky, needy: building language models from scratch [video]",
    "domain": "media.ccc.de",
-   "score": 228,
-   "comments": 24,
+   "score": 256,
+   "comments": 32,
    "author": "freelaptops",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 20,
+   "story_id": 51099688,
+   "title": "An image diffusion model inside a font",
+   "domain": "glyphs.maxbridgland.com",
+   "score": 19,
+   "comments": 3,
+   "author": "mortenjorck",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 21,
+   "story_id": 51106701,
+   "title": "TexFont: A font that typesets LaTeX",
+   "domain": "theblazehen.github.io",
+   "score": 94,
+   "comments": 13,
+   "author": "behnamoh",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 22,
-   "story_id": 51102137,
-   "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-   "domain": "github.com",
-   "score": 26,
-   "comments": 4,
-   "author": "champike",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 23,
-   "story_id": 51099219,
-   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-   "domain": "melb.now",
-   "score": 51,
-   "comments": 28,
-   "author": "imshuhao",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 24,
-   "story_id": 51095675,
-   "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
-   "domain": "missionlocal.org",
-   "score": 18,
-   "comments": 4,
-   "author": "appropriateask",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 25,
-   "story_id": 51098743,
-   "title": "Scientists turned fish cells into lasers",
-   "domain": "arstechnica.com",
-   "score": 9,
-   "comments": 1,
-   "author": "santiagovela",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 26,
-   "story_id": 51104864,
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "domain": "john-leitch.github.io",
-   "score": 30,
-   "comments": 6,
-   "author": "JohnLeitch",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 27,
-   "story_id": 51109285,
-   "title": "How Postgres Gets Developed",
-   "domain": "snowflake.com",
-   "score": 19,
-   "comments": 1,
-   "author": "craigkerstiens",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 28,
-   "story_id": 51094921,
-   "title": "NTP Pool: Overserved and underserved countries",
-   "domain": "news.ntppool.org",
-   "score": 31,
-   "comments": 5,
-   "author": "geerlingguy",
-   "snapshot_at": "2026-12-29T23:41:41"
-  },
-  {
-   "rank": 29,
    "story_id": 51103200,
    "title": "Building a Statically Typed Shell",
    "domain": "crowdhailer.me",
-   "score": 17,
-   "comments": 1,
+   "score": 54,
+   "comments": 12,
    "author": "crowdhailer",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 23,
+   "story_id": 51091116,
+   "title": "The Usefulness of Useless Knowledge",
+   "domain": "ias.edu",
+   "score": 4,
+   "comments": 1,
+   "author": "ferryth",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 24,
+   "story_id": 51109261,
+   "title": "5.4M Solar Panels",
+   "domain": "tech.marksblogg.com",
+   "score": 102,
+   "comments": 47,
+   "author": "marklit",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 25,
+   "story_id": 51102137,
+   "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+   "domain": "github.com",
+   "score": 91,
+   "comments": 12,
+   "author": "champike",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 26,
+   "story_id": 51100388,
+   "title": "Building a joyful and extensive font-testing machine",
+   "domain": "lucassifoni.info",
+   "score": 41,
+   "comments": 3,
+   "author": "chantepierre",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 27,
+   "story_id": 51074882,
+   "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
+   "domain": "altchan.org",
+   "score": 6,
+   "comments": 2,
+   "author": "Bender",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 28,
+   "story_id": 51112813,
+   "title": "ChatGPT is not your friend",
+   "domain": "schwitzsplinters.blogspot.com",
+   "score": 164,
+   "comments": 177,
+   "author": "ykgoon",
+   "snapshot_at": "2026-12-30T06:34:53"
+  },
+  {
+   "rank": 29,
+   "story_id": 51099258,
+   "title": "EWM \u2013 Emacs Wayland Manager",
+   "domain": "codeberg.org",
+   "score": 157,
+   "comments": 17,
+   "author": "long____cat",
+   "snapshot_at": "2026-12-30T06:34:53"
   },
   {
    "rank": 30,
-   "story_id": 51107070,
-   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-   "domain": "github.com",
-   "score": 127,
-   "comments": 13,
-   "author": "kpdyer",
-   "snapshot_at": "2026-12-29T23:41:41"
+   "story_id": 51099219,
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "domain": "melb.now",
+   "score": 107,
+   "comments": 45,
+   "author": "imshuhao",
+   "snapshot_at": "2026-12-30T06:34:53"
   }
  ],
  "quality": {
@@ -966,10 +973,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 19933,
-   "fct_stories": 6485
+   "stg_snapshots": 20033,
+   "fct_stories": 6505
   },
-  "newest_snapshot_at": "2026-12-29T23:41:41+00:00",
+  "newest_snapshot_at": "2026-12-30T06:34:53+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
