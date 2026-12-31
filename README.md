@@ -24,7 +24,7 @@ flowchart LR
     E --> F{30 dbt tests pass?}
     F -->|Yes| G[JSON export]
     G --> H[GitHub Pages dashboard]
-    I[Railway cron] --> J[SQLite incidents and outbox]
+    I["Railway cron (stopped 12 Dec 2026)"] --> J[SQLite incidents and outbox]
     J --> K[Resend alerts]
 ```
 
@@ -54,6 +54,6 @@ python run_pipeline.py
 
 More: [dated monitor limits](docs/INDEPENDENT_MONITOR.md) · [generated lineage](LINEAGE.md) · [current JSON export](docs/data.json)
 
-**Stack:** Python · DuckDB · dbt · GitHub Actions · GitHub Pages · Railway · SQLite · Resend. Apache Airflow is an optional local orchestration example.
+**Stack:** Python · DuckDB · dbt · GitHub Actions · GitHub Pages · Railway (until 12 Dec 2026) · SQLite · Resend. Apache Airflow is an optional local orchestration example.
 
 [Vasilen Kanchev](https://vasilendata.github.io) · [LinkedIn](https://www.linkedin.com/in/vasilenkanchev/) · Code: [MIT](LICENSE).
