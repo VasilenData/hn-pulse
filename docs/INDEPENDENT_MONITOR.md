@@ -1,9 +1,13 @@
 # Independent publication monitoring
 
 The existing hourly GitHub workflow remains useful as an observation history. The
-worker runs on Railway and notifies the owner through Resend when the public
-export becomes overdue, malformed or unavailable. It does not extract data, run
+worker ran on Railway and notified the owner through Resend when the public
+export became overdue, malformed or unavailable. It does not extract data, run
 dbt, write to GitHub or modify the live dashboard.
+
+Status: Railway's free trial expired on 12 December 2026, so the hosted worker
+is no longer running. The code, tests and dated evidence below remain, and the
+GitHub publication monitor still checks the export and dispatches catch-up runs.
 
 ## Evidence and current scope
 
