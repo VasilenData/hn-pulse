@@ -10,9 +10,9 @@ An end-to-end data engineering project: a scheduled pipeline snapshots the Hacke
 
 **Live dashboard: https://vasilendata.github.io/hn-pulse/**
 
-**Stack:** Python · DuckDB · dbt · GitHub Actions · GitHub Pages · Railway · SQLite · Resend. Apache Airflow is an optional local orchestration example.
+**Stack:** Python · DuckDB · dbt · GitHub Actions · GitHub Pages · Railway (until 12 Dec 2026) · SQLite · Resend. Apache Airflow is an optional local orchestration example.
 
-**Operating status:** GitHub Actions is scheduled to run the public pipeline every three hours; actual starts can be delayed. GitHub Pages serves the dashboard. A separate Railway cron checks the public export twice hourly and sends incident/recovery emails through Resend. The Airflow DAG runs locally and is not the scheduler for the live site.
+**Operating status:** GitHub Actions is scheduled to run the public pipeline every three hours; actual starts can be delayed. GitHub Pages serves the dashboard. A separate Railway cron checked the public export twice hourly and sent incident/recovery emails through Resend until Railway's free trial expired on 12 December 2026; the GitHub publication monitor still runs. The Airflow DAG runs locally and is not the scheduler for the live site.
 
 **Operating evidence:** The [12 November 2026 review](operations-review-2026-11-12.md) records an independently detected 6.38-hour stale export, restored publication, durable alert/recovery delivery across hosted restarts, and an email drill with verified inbox receipt. The earlier [8 November review](operations-review-2026-11-08.md) covers 50 successful runs out of 52 completed pipeline runs. These are dated observations, not uptime or detection-time guarantees.
 
@@ -29,7 +29,7 @@ flowchart TD
     J --> D{"30 dbt tests pass?"}
     D -->|Yes| E["JSON export and quality report"]
     E --> F["GitHub Pages dashboard"]
-    K["Railway cron: independent scheduler"] --> L["Public export contract and freshness"]
+    K["Railway cron: independent scheduler (stopped 12 Dec 2026)"] --> L["Public export contract and freshness"]
     F --> L
     L --> M["SQLite incidents and durable outbox"]
     M --> N["Resend alert and recovery emails"]
