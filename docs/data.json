@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:59:12+00:00",
+ "generated_at": "2027-01-01T17:28:34+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -451,36 +451,36 @@
   },
   {
    "day": "2027-01-01",
-   "snapshots": 1,
-   "distinct_stories": 100,
-   "avg_score": 171.3,
-   "avg_comments": 82.3
+   "snapshots": 2,
+   "distinct_stories": 144,
+   "avg_score": 180.7,
+   "avg_comments": 84.1
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 551,
-   "avg_peak_score": 153.6,
-   "total_comments": 33066
+   "stories": 557,
+   "avg_peak_score": 154.1,
+   "total_comments": 33364
   },
   {
    "domain": "twitter.com",
    "stories": 160,
-   "avg_peak_score": 237.1,
-   "total_comments": 19354
+   "avg_peak_score": 237.2,
+   "total_comments": 19356
   },
   {
    "domain": "theguardian.com",
    "stories": 75,
-   "avg_peak_score": 96.8,
-   "total_comments": 4668
+   "avg_peak_score": 97.3,
+   "total_comments": 4679
   },
   {
    "domain": "nytimes.com",
    "stories": 74,
-   "avg_peak_score": 161.5,
-   "total_comments": 5921
+   "avg_peak_score": 161.7,
+   "total_comments": 5923
   },
   {
    "domain": "reuters.com",
@@ -490,15 +490,15 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 66,
-   "avg_peak_score": 91.4,
-   "total_comments": 2017
+   "stories": 67,
+   "avg_peak_score": 90.4,
+   "total_comments": 2022
   },
   {
    "domain": "youtube.com",
-   "stories": 63,
-   "avg_peak_score": 84.2,
-   "total_comments": 2668
+   "stories": 64,
+   "avg_peak_score": 85.8,
+   "total_comments": 2980
   },
   {
    "domain": "arstechnica.com",
@@ -519,28 +519,28 @@
    "total_comments": 9041
   },
   {
+   "domain": "en.wikipedia.org",
+   "stories": 36,
+   "avg_peak_score": 35.9,
+   "total_comments": 423
+  },
+  {
    "domain": "reddit.com",
    "stories": 35,
    "avg_peak_score": 222.8,
    "total_comments": 3690
   },
   {
+   "domain": "theregister.com",
+   "stories": 35,
+   "avg_peak_score": 100.3,
+   "total_comments": 1933
+  },
+  {
    "domain": "wsj.com",
    "stories": 35,
    "avg_peak_score": 90.9,
    "total_comments": 3023
-  },
-  {
-   "domain": "en.wikipedia.org",
-   "stories": 35,
-   "avg_peak_score": 36.7,
-   "total_comments": 423
-  },
-  {
-   "domain": "theregister.com",
-   "stories": 34,
-   "avg_peak_score": 103.0,
-   "total_comments": 1933
   },
   {
    "domain": "ft.com",
@@ -553,12 +553,12 @@
   {
    "posted_hour_utc": 0,
    "stories": 255,
-   "avg_peak_score": 133.9
+   "avg_peak_score": 134.0
   },
   {
    "posted_hour_utc": 1,
    "stories": 216,
-   "avg_peak_score": 138.6
+   "avg_peak_score": 139.3
   },
   {
    "posted_hour_utc": 2,
@@ -568,32 +568,32 @@
   {
    "posted_hour_utc": 3,
    "stories": 202,
-   "avg_peak_score": 121.7
+   "avg_peak_score": 121.9
   },
   {
    "posted_hour_utc": 4,
    "stories": 187,
-   "avg_peak_score": 121.9
+   "avg_peak_score": 123.2
   },
   {
    "posted_hour_utc": 5,
-   "stories": 180,
-   "avg_peak_score": 115.0
+   "stories": 184,
+   "avg_peak_score": 116.5
   },
   {
    "posted_hour_utc": 6,
    "stories": 121,
-   "avg_peak_score": 159.0
+   "avg_peak_score": 159.6
   },
   {
    "posted_hour_utc": 7,
-   "stories": 138,
-   "avg_peak_score": 175.7
+   "stories": 139,
+   "avg_peak_score": 181.5
   },
   {
    "posted_hour_utc": 8,
-   "stories": 137,
-   "avg_peak_score": 174.4
+   "stories": 139,
+   "avg_peak_score": 174.3
   },
   {
    "posted_hour_utc": 9,
@@ -602,375 +602,375 @@
   },
   {
    "posted_hour_utc": 10,
-   "stories": 163,
-   "avg_peak_score": 201.3
+   "stories": 164,
+   "avg_peak_score": 200.5
   },
   {
    "posted_hour_utc": 11,
    "stories": 192,
-   "avg_peak_score": 207.1
+   "avg_peak_score": 207.2
   },
   {
    "posted_hour_utc": 12,
-   "stories": 236,
-   "avg_peak_score": 247.0
+   "stories": 243,
+   "avg_peak_score": 244.3
   },
   {
    "posted_hour_utc": 13,
-   "stories": 287,
-   "avg_peak_score": 178.4
+   "stories": 289,
+   "avg_peak_score": 177.4
   },
   {
    "posted_hour_utc": 14,
-   "stories": 435,
+   "stories": 436,
    "avg_peak_score": 186.6
   },
   {
    "posted_hour_utc": 15,
-   "stories": 463,
-   "avg_peak_score": 174.2
+   "stories": 473,
+   "avg_peak_score": 172.2
   },
   {
    "posted_hour_utc": 16,
-   "stories": 419,
-   "avg_peak_score": 180.9
+   "stories": 429,
+   "avg_peak_score": 177.4
   },
   {
    "posted_hour_utc": 17,
-   "stories": 460,
-   "avg_peak_score": 178.2
+   "stories": 463,
+   "avg_peak_score": 177.1
   },
   {
    "posted_hour_utc": 18,
    "stories": 458,
-   "avg_peak_score": 190.6
+   "avg_peak_score": 191.4
   },
   {
    "posted_hour_utc": 19,
-   "stories": 418,
-   "avg_peak_score": 179.5
+   "stories": 419,
+   "avg_peak_score": 181.4
   },
   {
    "posted_hour_utc": 20,
    "stories": 420,
-   "avg_peak_score": 143.5
+   "avg_peak_score": 144.3
   },
   {
    "posted_hour_utc": 21,
    "stories": 397,
-   "avg_peak_score": 153.7
+   "avg_peak_score": 154.1
   },
   {
    "posted_hour_utc": 22,
    "stories": 352,
-   "avg_peak_score": 117.1
+   "avg_peak_score": 119.2
   },
   {
    "posted_hour_utc": 23,
-   "stories": 282,
-   "avg_peak_score": 163.4
+   "stories": 283,
+   "avg_peak_score": 163.1
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51137492,
-   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-   "domain": "thelastshelf.org",
-   "score": 244,
-   "comments": 46,
-   "author": "rzk",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147543,
+   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "domain": "thereader.mitpress.mit.edu",
+   "score": 252,
+   "comments": 153,
+   "author": "kordlessagain",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 2,
-   "story_id": 51136885,
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "domain": "river.ai",
-   "score": 774,
-   "comments": 186,
-   "author": "jasondavies",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147905,
+   "title": "The frustrations of Show HN in the AI age",
+   "domain": "timjansen.id",
+   "score": 128,
+   "comments": 74,
+   "author": "tjansen",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 3,
-   "story_id": 51139122,
-   "title": "Squid reveal a different evolutionary route to complex nervous systems",
-   "domain": "scitechdaily.com",
-   "score": 53,
-   "comments": 0,
-   "author": "momentmaker",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51146184,
+   "title": "localhost has automatic subdomains",
+   "domain": "charemza.name",
+   "score": 513,
+   "comments": 113,
+   "author": "michalc",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 4,
-   "story_id": 51136895,
-   "title": "Bliss lies on the other side of boredom",
-   "domain": "henrikkarlsson.xyz",
-   "score": 56,
-   "comments": 4,
-   "author": "saikatsg",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51143884,
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "domain": "github.com",
+   "score": 949,
+   "comments": 237,
+   "author": "aiunpacks",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 5,
-   "story_id": 51134890,
-   "title": "Claude Sift Beacon Evidence",
-   "domain": "github.com",
-   "score": 815,
-   "comments": 601,
-   "author": "saaaaaam",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148479,
+   "title": "Chongqing on Cyberpunk 35mm",
+   "domain": "shellzine.net",
+   "score": 38,
+   "comments": 10,
+   "author": "zdw",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 6,
-   "story_id": 51143447,
-   "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
-   "domain": "henrygetz.github.io",
-   "score": 12,
-   "comments": 0,
-   "author": "photofold3d",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148915,
+   "title": "TRELLIS.3",
+   "domain": "microsoft.github.io",
+   "score": 17,
+   "comments": 2,
+   "author": "lasajar",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 7,
-   "story_id": 51133319,
-   "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-   "domain": "sciencealert.com",
-   "score": 60,
-   "comments": 24,
-   "author": "downbad_",
-   "snapshot_at": "2027-01-01T06:59:05"
-  },
-  {
-   "rank": 8,
-   "story_id": 51142878,
-   "title": "The Joy of Kintsugi",
-   "domain": "autodidacts.io",
-   "score": 36,
-   "comments": 5,
-   "author": "Curiositry",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147592,
+   "title": "Public Domain Day 2027 in Literature",
+   "domain": "standardebooks.org",
+   "score": 75,
+   "comments": 12,
+   "author": "contact9879",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 9,
-   "story_id": 51137210,
-   "title": "Optimus Gen 3 plays soccer [video]",
-   "domain": "youtube.com",
-   "score": 76,
-   "comments": 57,
-   "author": "holler",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147917,
+   "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+   "domain": "codemanship.wordpress.com",
+   "score": 42,
+   "comments": 27,
+   "author": "lokicik",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 10,
-   "story_id": 51124141,
-   "title": "TinyGo on a Macintosh Plus",
-   "domain": "dave.cheney.net",
-   "score": 22,
-   "comments": 3,
-   "author": "davecheney",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148392,
+   "title": "Crusader Kings III and AI Use",
+   "domain": "forum.paradoxplaza.com",
+   "score": 29,
+   "comments": 5,
+   "author": "atom058",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 11,
-   "story_id": 51114427,
-   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-   "domain": "apnews.com",
-   "score": 18,
-   "comments": 0,
-   "author": "1659447091",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51137492,
+   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+   "domain": "thelastshelf.org",
+   "score": 921,
+   "comments": 203,
+   "author": "rzk",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 12,
-   "story_id": 51139625,
-   "title": "Open Problems in History",
-   "domain": "historyproblems.com",
-   "score": 148,
-   "comments": 44,
-   "author": "whythismatters",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148099,
+   "title": "Functor, Applicative, Monad",
+   "domain": "vitez.me",
+   "score": 34,
+   "comments": 14,
+   "author": "todsacerdoti",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 13,
-   "story_id": 51138528,
-   "title": "Grok 5",
-   "domain": "spacexsi.com",
-   "score": 897,
-   "comments": 638,
-   "author": "jdoliner",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51143406,
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "domain": "floodlightnews.org",
+   "score": 469,
+   "comments": 155,
+   "author": "Jimmc414",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 14,
-   "story_id": 51139671,
-   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "story_id": 51145835,
+   "title": "Tell HN: You can't ever change your Anthropic email",
    "domain": "news.ycombinator.com",
-   "score": 468,
-   "comments": 346,
-   "author": "matt3210",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "score": 325,
+   "comments": 211,
+   "author": "azalemeth",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 15,
-   "story_id": 51130173,
-   "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-   "domain": "faroutmagazine.co.uk",
-   "score": 31,
-   "comments": 0,
-   "author": "thunderbong",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51144190,
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "domain": "aaddrick.com",
+   "score": 258,
+   "comments": 87,
+   "author": "felineflock",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 16,
-   "story_id": 51132961,
-   "title": "FreeBSD Is Ready for 2038",
-   "domain": "vivianvoss.net",
-   "score": 31,
-   "comments": 20,
-   "author": "Brajeshwar",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51136885,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "domain": "river.ai",
+   "score": 1003,
+   "comments": 253,
+   "author": "jasondavies",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 17,
-   "story_id": 51141224,
-   "title": "Keeping SSH keys off my laptop",
-   "domain": "gavin.carothers.name",
-   "score": 64,
-   "comments": 16,
-   "author": "taubek",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51139671,
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "domain": "news.ycombinator.com",
+   "score": 860,
+   "comments": 600,
+   "author": "matt3210",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 18,
-   "story_id": 51128948,
-   "title": "Espix: A small Unix-like operating system for the ESP32",
-   "domain": "github.com",
-   "score": 30,
-   "comments": 6,
-   "author": "sohkamyung",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51146010,
+   "title": "How not to release historic source code (2024)",
+   "domain": "os2museum.com",
+   "score": 86,
+   "comments": 18,
+   "author": "michalpleban",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 19,
-   "story_id": 51140829,
-   "title": "The $25B Eigenvector (2006) [pdf]",
-   "domain": "rose-hulman.edu",
-   "score": 85,
-   "comments": 31,
-   "author": "jxmorris12",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147927,
+   "title": "Alternative Firmware for Oasis Mini Sand Tables",
+   "domain": "thrl.ing",
+   "score": 18,
+   "comments": 1,
+   "author": "igneo676",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 20,
-   "story_id": 51104900,
-   "title": "Nice Plaintext Formats",
-   "domain": "aartaka.me",
-   "score": 111,
-   "comments": 61,
-   "author": "zdw",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147777,
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "domain": "github.com",
+   "score": 15,
+   "comments": 2,
+   "author": "reqo",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 21,
-   "story_id": 51139415,
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "domain": "science.org",
-   "score": 177,
-   "comments": 126,
-   "author": "EA-3167",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51118325,
+   "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+   "domain": "tinycomputers.io",
+   "score": 31,
+   "comments": 9,
+   "author": "frostbyte7",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 22,
-   "story_id": 51137603,
-   "title": "Humans will walk on the moon again before HS2 is finished",
-   "domain": "keithbradnam.com",
-   "score": 80,
-   "comments": 89,
-   "author": "speckx",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51114742,
+   "title": "Lisp Interpreter in SQL (2025)",
+   "domain": "explainextended.com",
+   "score": 53,
+   "comments": 0,
+   "author": "turtleyacht",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 23,
-   "story_id": 51130998,
-   "title": "The Art of Spying",
-   "domain": "engelsbergideas.com",
-   "score": 21,
-   "comments": 0,
-   "author": "jger15",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51147603,
+   "title": "We exposed customer account details on December 30",
+   "domain": "37signals.com",
+   "score": 77,
+   "comments": 25,
+   "author": "tortilla",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 24,
-   "story_id": 51141353,
-   "title": "The Rest Is Noise",
-   "domain": "blog.coredump.cx",
-   "score": 22,
-   "comments": 3,
-   "author": "todsacerdoti",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51145206,
+   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "domain": "github.com",
+   "score": 73,
+   "comments": 26,
+   "author": "anchit555",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 25,
-   "story_id": 51081370,
-   "title": "1950s television \u2013 6 channels, live streaming",
-   "domain": "1950stelevision.com",
-   "score": 24,
-   "comments": 7,
-   "author": "ggm",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148597,
+   "title": "Rambling About Solar Flux Cycles",
+   "domain": "doctorsensei.com",
+   "score": 3,
+   "comments": 0,
+   "author": "tsumnia",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 26,
-   "story_id": 51139409,
-   "title": "Ask HN: Good alternatives to Claude?",
-   "domain": "news.ycombinator.com",
-   "score": 274,
-   "comments": 169,
-   "author": "Michelangelo11",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148557,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "domain": "lesswrong.com",
+   "score": 4,
+   "comments": 1,
+   "author": "ModelForge",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 27,
-   "story_id": 51133521,
-   "title": "Home Assistant, beyond the light switch",
-   "domain": "dr-knz.net",
-   "score": 152,
-   "comments": 82,
-   "author": "knz42",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51114427,
+   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+   "domain": "apnews.com",
+   "score": 154,
+   "comments": 67,
+   "author": "1659447091",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 28,
-   "story_id": 51139410,
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-   "domain": "jonglage.net",
-   "score": 46,
-   "comments": 11,
-   "author": "gregsadetsky",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51148908,
+   "title": "A list of disposable email domains",
+   "domain": "github.com",
+   "score": 6,
+   "comments": 2,
+   "author": "alimoezzi",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 29,
-   "story_id": 51129161,
-   "title": "A new generation of futexes",
-   "domain": "lwn.net",
-   "score": 23,
-   "comments": 0,
-   "author": "Georgelemental",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51139122,
+   "title": "Squid reveal a different evolutionary route to complex nervous systems",
+   "domain": "scitechdaily.com",
+   "score": 162,
+   "comments": 26,
+   "author": "momentmaker",
+   "snapshot_at": "2027-01-01T17:28:26"
   },
   {
    "rank": 30,
-   "story_id": 51139180,
-   "title": "Fil-C Forks",
-   "domain": "fil-c.org",
-   "score": 122,
-   "comments": 4,
-   "author": "pizlonator",
-   "snapshot_at": "2027-01-01T06:59:05"
+   "story_id": 51136895,
+   "title": "Bliss lies on the other side of boredom",
+   "domain": "henrikkarlsson.xyz",
+   "score": 217,
+   "comments": 49,
+   "author": "saikatsg",
+   "snapshot_at": "2027-01-01T17:28:26"
+  },
+  {
+   "rank": 31,
+   "story_id": 51096376,
+   "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+   "domain": "media.ccc.de",
+   "score": 21,
+   "comments": 7,
+   "author": "sxzygz",
+   "snapshot_at": "2027-01-01T17:28:26"
   }
  ],
  "quality": {
@@ -987,10 +987,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 20933,
-   "fct_stories": 6760
+   "stg_snapshots": 21032,
+   "fct_stories": 6803
   },
-  "newest_snapshot_at": "2027-01-01T06:59:05+00:00",
+  "newest_snapshot_at": "2027-01-01T17:28:26+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
