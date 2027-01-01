@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:39:33+00:00",
+ "generated_at": "2027-01-01T06:59:12+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -448,32 +448,39 @@
    "distinct_stories": 200,
    "avg_score": 231.8,
    "avg_comments": 112.4
+  },
+  {
+   "day": "2027-01-01",
+   "snapshots": 1,
+   "distinct_stories": 100,
+   "avg_score": 171.3,
+   "avg_comments": 82.3
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 548,
-   "avg_peak_score": 155.3,
-   "total_comments": 33575
+   "stories": 551,
+   "avg_peak_score": 153.6,
+   "total_comments": 33066
   },
   {
    "domain": "twitter.com",
    "stories": 160,
-   "avg_peak_score": 239.6,
-   "total_comments": 20076
+   "avg_peak_score": 237.1,
+   "total_comments": 19354
   },
   {
    "domain": "theguardian.com",
-   "stories": 74,
-   "avg_peak_score": 97.9,
+   "stories": 75,
+   "avg_peak_score": 96.8,
    "total_comments": 4668
   },
   {
    "domain": "nytimes.com",
-   "stories": 71,
-   "avg_peak_score": 162.0,
-   "total_comments": 5521
+   "stories": 74,
+   "avg_peak_score": 161.5,
+   "total_comments": 5921
   },
   {
    "domain": "reuters.com",
@@ -489,9 +496,9 @@
   },
   {
    "domain": "youtube.com",
-   "stories": 62,
-   "avg_peak_score": 84.3,
-   "total_comments": 2611
+   "stories": 63,
+   "avg_peak_score": 84.2,
+   "total_comments": 2668
   },
   {
    "domain": "arstechnica.com",
@@ -545,58 +552,58 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 251,
-   "avg_peak_score": 135.5
+   "stories": 255,
+   "avg_peak_score": 133.9
   },
   {
    "posted_hour_utc": 1,
-   "stories": 207,
-   "avg_peak_score": 143.7
+   "stories": 216,
+   "avg_peak_score": 138.6
   },
   {
    "posted_hour_utc": 2,
-   "stories": 191,
-   "avg_peak_score": 156.0
+   "stories": 193,
+   "avg_peak_score": 155.0
   },
   {
    "posted_hour_utc": 3,
-   "stories": 200,
-   "avg_peak_score": 122.8
+   "stories": 202,
+   "avg_peak_score": 121.7
   },
   {
    "posted_hour_utc": 4,
-   "stories": 183,
-   "avg_peak_score": 124.1
+   "stories": 187,
+   "avg_peak_score": 121.9
   },
   {
    "posted_hour_utc": 5,
-   "stories": 177,
-   "avg_peak_score": 116.6
+   "stories": 180,
+   "avg_peak_score": 115.0
   },
   {
    "posted_hour_utc": 6,
-   "stories": 119,
-   "avg_peak_score": 161.5
+   "stories": 121,
+   "avg_peak_score": 159.0
   },
   {
    "posted_hour_utc": 7,
    "stories": 138,
-   "avg_peak_score": 175.4
+   "avg_peak_score": 175.7
   },
   {
    "posted_hour_utc": 8,
-   "stories": 136,
-   "avg_peak_score": 175.5
+   "stories": 137,
+   "avg_peak_score": 174.4
   },
   {
    "posted_hour_utc": 9,
-   "stories": 148,
-   "avg_peak_score": 161.5
+   "stories": 149,
+   "avg_peak_score": 160.7
   },
   {
    "posted_hour_utc": 10,
-   "stories": 162,
-   "avg_peak_score": 202.0
+   "stories": 163,
+   "avg_peak_score": 201.3
   },
   {
    "posted_hour_utc": 11,
@@ -606,27 +613,27 @@
   {
    "posted_hour_utc": 12,
    "stories": 236,
-   "avg_peak_score": 246.8
+   "avg_peak_score": 247.0
   },
   {
    "posted_hour_utc": 13,
-   "stories": 286,
-   "avg_peak_score": 178.9
+   "stories": 287,
+   "avg_peak_score": 178.4
   },
   {
    "posted_hour_utc": 14,
-   "stories": 434,
-   "avg_peak_score": 186.5
+   "stories": 435,
+   "avg_peak_score": 186.6
   },
   {
    "posted_hour_utc": 15,
-   "stories": 461,
-   "avg_peak_score": 174.5
+   "stories": 463,
+   "avg_peak_score": 174.2
   },
   {
    "posted_hour_utc": 16,
    "stories": 419,
-   "avg_peak_score": 180.1
+   "avg_peak_score": 180.9
   },
   {
    "posted_hour_utc": 17,
@@ -636,334 +643,334 @@
   {
    "posted_hour_utc": 18,
    "stories": 458,
-   "avg_peak_score": 189.7
+   "avg_peak_score": 190.6
   },
   {
    "posted_hour_utc": 19,
-   "stories": 416,
+   "stories": 418,
    "avg_peak_score": 179.5
   },
   {
    "posted_hour_utc": 20,
-   "stories": 417,
+   "stories": 420,
    "avg_peak_score": 143.5
   },
   {
    "posted_hour_utc": 21,
-   "stories": 394,
-   "avg_peak_score": 153.5
+   "stories": 397,
+   "avg_peak_score": 153.7
   },
   {
    "posted_hour_utc": 22,
    "stories": 352,
-   "avg_peak_score": 114.3
+   "avg_peak_score": 117.1
   },
   {
    "posted_hour_utc": 23,
-   "stories": 276,
-   "avg_peak_score": 164.9
+   "stories": 282,
+   "avg_peak_score": 163.4
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51136885,
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "domain": "river.ai",
-   "score": 440,
-   "comments": 101,
-   "author": "jasondavies",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51137492,
+   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+   "domain": "thelastshelf.org",
+   "score": 244,
+   "comments": 46,
+   "author": "rzk",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 2,
-   "story_id": 51139415,
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "domain": "science.org",
-   "score": 63,
-   "comments": 33,
-   "author": "EA-3167",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51136885,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "domain": "river.ai",
+   "score": 774,
+   "comments": 186,
+   "author": "jasondavies",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 3,
-   "story_id": 51134890,
-   "title": "Claude Sift Beacon Evidence",
-   "domain": "github.com",
-   "score": 565,
-   "comments": 523,
-   "author": "saaaaaam",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139122,
+   "title": "Squid reveal a different evolutionary route to complex nervous systems",
+   "domain": "scitechdaily.com",
+   "score": 53,
+   "comments": 0,
+   "author": "momentmaker",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 4,
-   "story_id": 51139625,
-   "title": "Open Problems in History",
-   "domain": "historyproblems.com",
-   "score": 34,
-   "comments": 9,
-   "author": "whythismatters",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51136895,
+   "title": "Bliss lies on the other side of boredom",
+   "domain": "henrikkarlsson.xyz",
+   "score": 56,
+   "comments": 4,
+   "author": "saikatsg",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 5,
-   "story_id": 51138528,
-   "title": "Grok 5",
-   "domain": "spacexsi.com",
-   "score": 519,
-   "comments": 374,
-   "author": "jdoliner",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51134890,
+   "title": "Claude Sift Beacon Evidence",
+   "domain": "github.com",
+   "score": 815,
+   "comments": 601,
+   "author": "saaaaaam",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 6,
-   "story_id": 51139671,
-   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-   "domain": "news.ycombinator.com",
-   "score": 70,
-   "comments": 40,
-   "author": "matt3210",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51143447,
+   "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
+   "domain": "henrygetz.github.io",
+   "score": 12,
+   "comments": 0,
+   "author": "photofold3d",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 7,
-   "story_id": 51133672,
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "domain": "mooth.ai",
-   "score": 1249,
-   "comments": 447,
-   "author": "ff00rr",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51133319,
+   "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+   "domain": "sciencealert.com",
+   "score": 60,
+   "comments": 24,
+   "author": "downbad_",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 8,
-   "story_id": 51105134,
-   "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
-   "domain": "atlasobscura.com",
-   "score": 28,
-   "comments": 8,
-   "author": "speckx",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51142878,
+   "title": "The Joy of Kintsugi",
+   "domain": "autodidacts.io",
+   "score": 36,
+   "comments": 5,
+   "author": "Curiositry",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 9,
-   "story_id": 51139180,
-   "title": "Fil-C Forks",
-   "domain": "fil-c.org",
-   "score": 28,
-   "comments": 1,
-   "author": "pizlonator",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51137210,
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "domain": "youtube.com",
+   "score": 76,
+   "comments": 57,
+   "author": "holler",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 10,
-   "story_id": 51138850,
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "domain": "twitter.com",
-   "score": 246,
-   "comments": 105,
-   "author": "babelfish",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51124141,
+   "title": "TinyGo on a Macintosh Plus",
+   "domain": "dave.cheney.net",
+   "score": 22,
+   "comments": 3,
+   "author": "davecheney",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 11,
-   "story_id": 51138194,
-   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-   "domain": "csb.gov",
-   "score": 44,
-   "comments": 9,
-   "author": "Jimmc414",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51114427,
+   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+   "domain": "apnews.com",
+   "score": 18,
+   "comments": 0,
+   "author": "1659447091",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 12,
-   "story_id": 51134572,
-   "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-   "domain": "alexalejandre.com",
-   "score": 17,
-   "comments": 1,
-   "author": "todsacerdoti",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139625,
+   "title": "Open Problems in History",
+   "domain": "historyproblems.com",
+   "score": 148,
+   "comments": 44,
+   "author": "whythismatters",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 13,
-   "story_id": 51135159,
-   "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-   "domain": "nimony.org",
-   "score": 137,
-   "comments": 38,
-   "author": "SJMG",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51138528,
+   "title": "Grok 5",
+   "domain": "spacexsi.com",
+   "score": 897,
+   "comments": 638,
+   "author": "jdoliner",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 14,
-   "story_id": 51132881,
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "domain": "wwws.nightwatchcybersecurity.com",
-   "score": 236,
-   "comments": 144,
-   "author": "nwcs",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139671,
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "domain": "news.ycombinator.com",
+   "score": 468,
+   "comments": 346,
+   "author": "matt3210",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 15,
-   "story_id": 51137522,
-   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-   "domain": "orlp.net",
-   "score": 80,
-   "comments": 15,
-   "author": "frabjoused",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51130173,
+   "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+   "domain": "faroutmagazine.co.uk",
+   "score": 31,
+   "comments": 0,
+   "author": "thunderbong",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 16,
-   "story_id": 51138678,
-   "title": "No One Knows What's Coming",
-   "domain": "journal.stuffwithstuff.com",
-   "score": 20,
-   "comments": 7,
-   "author": "ingve",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51132961,
+   "title": "FreeBSD Is Ready for 2038",
+   "domain": "vivianvoss.net",
+   "score": 31,
+   "comments": 20,
+   "author": "Brajeshwar",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 17,
-   "story_id": 51139488,
-   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-   "domain": "bitslog.com",
-   "score": 11,
-   "comments": 0,
-   "author": "leonidasv",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51141224,
+   "title": "Keeping SSH keys off my laptop",
+   "domain": "gavin.carothers.name",
+   "score": 64,
+   "comments": 16,
+   "author": "taubek",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 18,
-   "story_id": 51131787,
-   "title": "Performance Prompts",
-   "domain": "brendangregg.com",
-   "score": 292,
-   "comments": 51,
-   "author": "mfrw",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51128948,
+   "title": "Espix: A small Unix-like operating system for the ESP32",
+   "domain": "github.com",
+   "score": 30,
+   "comments": 6,
+   "author": "sohkamyung",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 19,
-   "story_id": 51139409,
-   "title": "Ask HN: Good Alternatives to Claude?",
-   "domain": "news.ycombinator.com",
-   "score": 40,
-   "comments": 16,
-   "author": "Michelangelo11",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51140829,
+   "title": "The $25B Eigenvector (2006) [pdf]",
+   "domain": "rose-hulman.edu",
+   "score": 85,
+   "comments": 31,
+   "author": "jxmorris12",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 20,
-   "story_id": 51133629,
-   "title": "Niri 26.12 Released",
-   "domain": "lwn.net",
-   "score": 167,
-   "comments": 77,
-   "author": "ndr",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51104900,
+   "title": "Nice Plaintext Formats",
+   "domain": "aartaka.me",
+   "score": 111,
+   "comments": 61,
+   "author": "zdw",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 21,
-   "story_id": 51139410,
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-   "domain": "jonglage.net",
-   "score": 9,
-   "comments": 0,
-   "author": "gregsadetsky",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139415,
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "domain": "science.org",
+   "score": 177,
+   "comments": 126,
+   "author": "EA-3167",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 22,
-   "story_id": 51130763,
-   "title": "Tell HN: Happy New Year",
-   "domain": "news.ycombinator.com",
-   "score": 677,
-   "comments": 241,
-   "author": "pranshuchittora",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51137603,
+   "title": "Humans will walk on the moon again before HS2 is finished",
+   "domain": "keithbradnam.com",
+   "score": 80,
+   "comments": 89,
+   "author": "speckx",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 23,
-   "story_id": 51103500,
-   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-   "domain": "petapixel.com",
-   "score": 126,
-   "comments": 91,
-   "author": "bookofjoe",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51130998,
+   "title": "The Art of Spying",
+   "domain": "engelsbergideas.com",
+   "score": 21,
+   "comments": 0,
+   "author": "jger15",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 24,
-   "story_id": 51088569,
-   "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-   "domain": "media.ccc.de",
-   "score": 119,
-   "comments": 30,
-   "author": "dverlaeckt80",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51141353,
+   "title": "The Rest Is Noise",
+   "domain": "blog.coredump.cx",
+   "score": 22,
+   "comments": 3,
+   "author": "todsacerdoti",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 25,
-   "story_id": 51102844,
-   "title": "Eliminating Dead Code: Strategies and Risks",
-   "domain": "sei.cmu.edu",
-   "score": 7,
-   "comments": 1,
-   "author": "jruohonen",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51081370,
+   "title": "1950s television \u2013 6 channels, live streaming",
+   "domain": "1950stelevision.com",
+   "score": 24,
+   "comments": 7,
+   "author": "ggm",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 26,
-   "story_id": 51129807,
-   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-   "domain": "f-droid.org",
-   "score": 259,
-   "comments": 80,
-   "author": "_ZeD_",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139409,
+   "title": "Ask HN: Good alternatives to Claude?",
+   "domain": "news.ycombinator.com",
+   "score": 274,
+   "comments": 169,
+   "author": "Michelangelo11",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 27,
-   "story_id": 51133483,
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "domain": "finance.yahoo.com",
-   "score": 393,
-   "comments": 252,
-   "author": "cainxinth",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51133521,
+   "title": "Home Assistant, beyond the light switch",
+   "domain": "dr-knz.net",
+   "score": 152,
+   "comments": 82,
+   "author": "knz42",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 28,
-   "story_id": 51099077,
-   "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
-   "domain": "modpagespeed.com",
-   "score": 13,
-   "comments": 1,
-   "author": "subaelyo",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139410,
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "domain": "jonglage.net",
+   "score": 46,
+   "comments": 11,
+   "author": "gregsadetsky",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 29,
-   "story_id": 51132740,
-   "title": "9,502 programming languages in one self-reproducing loop",
-   "domain": "ghuntley.com",
-   "score": 154,
-   "comments": 100,
-   "author": "ghuntley",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51129161,
+   "title": "A new generation of futexes",
+   "domain": "lwn.net",
+   "score": 23,
+   "comments": 0,
+   "author": "Georgelemental",
+   "snapshot_at": "2027-01-01T06:59:05"
   },
   {
    "rank": 30,
-   "story_id": 51109911,
-   "title": "Simulation of Gravitation",
-   "domain": "wedesoft.de",
-   "score": 46,
-   "comments": 6,
-   "author": "ibobev",
-   "snapshot_at": "2026-12-31T23:39:26"
+   "story_id": 51139180,
+   "title": "Fil-C Forks",
+   "domain": "fil-c.org",
+   "score": 122,
+   "comments": 4,
+   "author": "pizlonator",
+   "snapshot_at": "2027-01-01T06:59:05"
   }
  ],
  "quality": {
@@ -980,10 +987,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 20833,
-   "fct_stories": 6713
+   "stg_snapshots": 20933,
+   "fct_stories": 6760
   },
-  "newest_snapshot_at": "2026-12-31T23:39:26+00:00",
+  "newest_snapshot_at": "2027-01-01T06:59:05+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
