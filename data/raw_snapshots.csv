@@ -21328,3 +21328,102 @@ snapshot_at,rank,story_id,title,url,author,score,comments,posted_at
 2027-01-02T14:47:10+00:00,98,51150910,Tell HN: Cloudflare took our platform offline over one customer's phishing,,fishsander,107,80,2027-01-01T19:22:16+00:00
 2027-01-02T14:47:10+00:00,99,51156393,How Many Units Should Be in the Metric System? Even NIST Experts Disagree,https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree,Jimmc414,12,14,2027-01-02T04:43:06+00:00
 2027-01-02T14:47:10+00:00,100,51131877,Garry Fabian Miller Captures Nature Without a Camera,https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html,bookofjoe,6,1,2026-12-31T12:26:18+00:00
+2027-01-02T16:18:55+00:00,1,51159838,CoMaps release 2026.12.27 – Indoor maps,https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/,zerof1l,171,43,2027-01-02T13:29:44+00:00
+2027-01-02T16:18:55+00:00,2,51159201,3D cutaway of the USS Enterprise (NCC-1701-D),https://42-decks.vercel.app/,NKosmatos,240,83,2027-01-02T12:08:03+00:00
+2027-01-02T16:18:55+00:00,3,51160922,Old Dell Optiplex running 27B model at 15 tps,https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/,1broseidon,37,22,2027-01-02T15:19:13+00:00
+2027-01-02T16:18:55+00:00,4,51125366,Amazon loads its lorries onto trains to cross the Alps,https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/,edward,20,0,2026-12-30T22:20:21+00:00
+2027-01-02T16:18:55+00:00,5,51155532,Stewart Brand has died,https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html,loganfrederick,774,138,2027-01-02T02:42:33+00:00
+2027-01-02T16:18:55+00:00,6,51156787,Blood language: More sweat and tears than proper benchmarking,https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1,ai_critic,601,224,2027-01-02T05:49:21+00:00
+2027-01-02T16:18:55+00:00,7,51161166,France Wants More ID Checks. Its ID Agency Just Got Hacked. Again,https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks,g-b-r,58,10,2027-01-02T15:42:35+00:00
+2027-01-02T16:18:55+00:00,8,51157653,Maple Mono 8: open-source rounded monospace font with variable weight,https://font.subf.dev/?v=8,gpessia,194,57,2027-01-02T08:15:53+00:00
+2027-01-02T16:18:55+00:00,9,51124004,Toronto Subway (Typeface),https://en.wikipedia.org/wiki/Toronto_Subway_(typeface),tripdout,43,8,2026-12-30T20:33:37+00:00
+2027-01-02T16:18:55+00:00,10,51160209,"The Death of the Screen, for the Better",https://vedtam.go.ro/blog/the-death-of-the-screen/,vedtam,23,20,2027-01-02T14:11:25+00:00
+2027-01-02T16:18:55+00:00,11,51147014,Ask HN: What tools are you using to avoid AI lock in?,,newswangerd,682,597,2027-01-01T14:12:19+00:00
+2027-01-02T16:18:55+00:00,12,51160202,CP/M 2.2 on Physical Hardware,https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html,AlexeyBrin,14,2,2027-01-02T14:10:34+00:00
+2027-01-02T16:18:55+00:00,13,51160450,I don't get the 'Weight-Space Programming' hype,https://char.lt/blog/2027/01/on-weight-space-programming/,g0xA52A2A,50,29,2027-01-02T14:31:53+00:00
+2027-01-02T16:18:55+00:00,14,51156201,StarCraft Ghost Full Game Restored (Mostly),https://ghost.hack.build,virgilvox,285,91,2027-01-02T04:13:42+00:00
+2027-01-02T16:18:55+00:00,15,51126426,My 250-kilowatt home radar system,https://beala.substack.com/p/my-250-kilowatt-home-radar-system,beala,229,35,2026-12-30T23:56:19+00:00
+2027-01-02T16:18:55+00:00,16,51120015,Show HN: Japanese Bug Fights but it's just a signed distance field,https://hellojomp.com/sdf/,hellojomp,38,4,2026-12-30T15:30:57+00:00
+2027-01-02T16:18:55+00:00,17,51122560,3D printing: How we print our own server parts,https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/,_____k,235,115,2026-12-30T18:55:50+00:00
+2027-01-02T16:18:55+00:00,18,51120632,Fonts Can Do What?,https://techiavellian.com/fonts-can-do-what,Bluestein,79,21,2026-12-30T16:18:18+00:00
+2027-01-02T16:18:55+00:00,19,51154827,2026 in LLMs: The year of tools in a loop,https://simonwillison.net/2027/Jan/1/2026-in-llms/,simonw,384,190,2027-01-02T01:14:47+00:00
+2027-01-02T16:18:55+00:00,20,51148915,TRELLIS.3,https://microsoft.github.io/TRELLIS.3/,lasajar,856,269,2027-01-01T17:06:58+00:00
+2027-01-02T16:18:55+00:00,21,51159124,Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie,https://data.pewdiepie.com/,wiradikusuma,162,135,2027-01-02T11:58:16+00:00
+2027-01-02T16:18:55+00:00,22,51152617,"Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",https://spacexsi.com/legal/terms-of-service,cwal37,389,76,2027-01-01T21:44:14+00:00
+2027-01-02T16:18:55+00:00,23,51130398,How many hours does it take to make a friend?,https://journals.sagepub.com/doi/epub/10.1177/0265407518761225,AFF87,127,62,2026-12-31T09:24:37+00:00
+2027-01-02T16:18:55+00:00,24,51159760,Greece becomes first EU country to ban social media for children under 15,https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15,muhuhuhaha,148,141,2027-01-02T13:19:07+00:00
+2027-01-02T16:18:55+00:00,25,51147917,"What if the bottleneck is software demand, not supply?",https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/,lokicik,679,577,2027-01-01T15:43:02+00:00
+2027-01-02T16:18:55+00:00,26,51146566,Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer,https://ooopsie.dev/,mattgodbolt,274,110,2027-01-01T13:29:19+00:00
+2027-01-02T16:18:55+00:00,27,51092557,"Vim flaw allows Linux, macOS command execution when opening files",https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh,wondersky,312,89,2026-12-28T19:09:21+00:00
+2027-01-02T16:18:55+00:00,28,51160796,Anthropic Apologizes for Sharing Claude Chat and Location Data,https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data,emrekayalar,17,2,2027-01-02T15:07:19+00:00
+2027-01-02T16:18:55+00:00,29,51136885,River-1-Base: 2.66T-parameter open-weight model,https://river.ai/river-1-base,jasondavies,1140,273,2026-12-31T18:35:42+00:00
+2027-01-02T16:18:55+00:00,30,51151577,The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader,https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/,ChrisArchitect,253,83,2027-01-01T20:14:16+00:00
+2027-01-02T16:18:55+00:00,31,51130128,Turn your Mermaid architecture into claymotion,https://suvirbhargav.github.io/claymaid/,suvirb,188,21,2026-12-31T08:43:21+00:00
+2027-01-02T16:18:55+00:00,32,51152038,Detecting speech without AI in just 18 KiB of C,https://arxiv.org/abs/2612.49265,freelaptops,284,52,2027-01-01T20:54:03+00:00
+2027-01-02T16:18:55+00:00,33,51147905,The frustrations of Show HN in the AI age,https://timjansen.id/p/feed/post/21,tjansen,443,254,2027-01-01T15:42:20+00:00
+2027-01-02T16:18:55+00:00,34,51144935,Ask HN: What hidden gems did you ship in 2026?,,philbo,236,546,2027-01-01T10:08:26+00:00
+2027-01-02T16:18:55+00:00,35,51149801,Ask HN: Print magazines worth supporting?,,hentrep,164,228,2027-01-01T18:06:48+00:00
+2027-01-02T16:18:55+00:00,37,51148557,Newer Claude seems more willing to implement user tracking,https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking,ModelForge,331,118,2027-01-01T16:38:30+00:00
+2027-01-02T16:18:55+00:00,38,51153027,Is there anything left in the dream of cold fusion?,https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/,bcaulfield,123,192,2027-01-01T22:25:11+00:00
+2027-01-02T16:18:55+00:00,39,51137544,The Anthropocene Reviewed: Auld Lang Syne (2019) [audio],https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne,NaOH,17,3,2026-12-31T19:22:03+00:00
+2027-01-02T16:18:55+00:00,40,51150413,Tell HN: Travis CI shutting down by July 2027,,smsm42,418,112,2027-01-01T18:48:35+00:00
+2027-01-02T16:18:55+00:00,41,51156396,Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf],https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf,Jimmc414,61,31,2027-01-02T04:43:15+00:00
+2027-01-02T16:18:55+00:00,42,51144190,A toy phone sold on Amazon had a hidden program in it to check in and send texts,https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home,felineflock,368,121,2027-01-01T08:13:18+00:00
+2027-01-02T16:18:55+00:00,43,51155182,174 new Polymarket accounts bet 18.6x normal before the Iran strike,https://www.petervijeh.com/projects/iran-strike,p-s-v,385,203,2027-01-02T01:59:26+00:00
+2027-01-02T16:18:55+00:00,44,51159936,Iran's ancient 'wind catchers' beat the heat naturally,https://www.france24.com/en/live-news/20230721-iran-s-ancient-wind-catchers-beat-the-heat-naturally-1,thunderbong,19,0,2027-01-02T13:41:36+00:00
+2027-01-02T16:18:55+00:00,45,51148809,The Kernel is Optional: Running wi-fi drivers in userspace [video],https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace,titusblair,110,16,2027-01-01T16:58:18+00:00
+2027-01-02T16:18:55+00:00,46,51146184,localhost has automatic subdomains,https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/,michalc,998,217,2027-01-01T12:46:10+00:00
+2027-01-02T16:18:55+00:00,47,51144680,"Welp, my thesis problem is probably solved now",https://juliptic.github.io/posts/2026/12/welp/,azhenley,259,211,2027-01-01T09:35:36+00:00
+2027-01-02T16:18:55+00:00,48,51111830,The Bell: A Muon Detecting Christmas Ornament,https://github.com/idlehandsdev/the-bell,mottiden,166,21,2026-12-29T23:25:45+00:00
+2027-01-02T16:18:55+00:00,49,51153896,Outperforming Rust's HashMap with 300 Lines of C,https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/,fredric-cover,85,49,2027-01-01T23:40:58+00:00
+2027-01-02T16:18:55+00:00,50,51147592,Public Domain Day 2027 in Literature,https://standardebooks.org/blog/public-domain-day-2027,contact9879,191,35,2027-01-01T15:09:29+00:00
+2027-01-02T16:18:55+00:00,51,51148479,Chongqing on Cyberpunk 35mm,https://shellzine.net/chongqing-on-cyberpunk-35mm/,zdw,235,66,2027-01-01T16:32:13+00:00
+2027-01-02T16:18:55+00:00,52,51152947,Weirdstuff Warehouse Reopens,https://weirdstuff.com/,bananaboy,81,29,2027-01-01T22:17:40+00:00
+2027-01-02T16:18:55+00:00,53,51154626,OpenAudible has been discontinued,https://openaudible.org/,lousando,90,46,2027-01-02T00:52:42+00:00
+2027-01-02T16:18:55+00:00,54,51148415,6K Monitors,https://etbe.coker.com.au/2027/01/01/6k-monitors/,edward,113,146,2027-01-01T16:26:24+00:00
+2027-01-02T16:18:55+00:00,55,51146328,Ask HN: What career will you switch to when AI replaces developers?,,DGAP,590,1149,2027-01-01T13:04:49+00:00
+2027-01-02T16:18:55+00:00,56,51135410,Show HN: Big Wide – A social network built on RSS,https://bigwide.net/,tjansen,148,51,2026-12-31T16:57:51+00:00
+2027-01-02T16:18:55+00:00,57,51137492,The Last Shelf – A Project to Decentralize Anna's Archive,https://thelastshelf.org/,rzk,1079,239,2026-12-31T19:19:02+00:00
+2027-01-02T16:18:55+00:00,58,51148101,They got hooked on farming in videogames. Now they're trying to do it for real,https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474,vunderba,74,37,2027-01-01T16:00:15+00:00
+2027-01-02T16:18:55+00:00,59,51130214,Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training,https://github.com/Zefan-Cai/LastKV,jacquesm,14,0,2026-12-31T08:55:49+00:00
+2027-01-02T16:18:55+00:00,60,51132961,FreeBSD Is Ready for 2038,https://vivianvoss.net/blog/freebsd-2038,Brajeshwar,115,70,2026-12-31T14:10:22+00:00
+2027-01-02T16:18:55+00:00,61,51160870,"Earth's Rotation Is Becoming More Unstable, Scientists Discover",https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/,Brajeshwar,4,1,2027-01-02T15:13:47+00:00
+2027-01-02T16:18:55+00:00,62,51148099,"Functor, Applicative, Monad",https://vitez.me/functor-applicative-monad,todsacerdoti,114,61,2027-01-01T16:00:09+00:00
+2027-01-02T16:18:55+00:00,63,51125096,How to squeeze a ballet into 64KiB,https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/,zoenolan,63,9,2026-12-30T22:02:08+00:00
+2027-01-02T16:18:55+00:00,64,51150548,2026 Letter,https://danwang.co/2026-letter/,tangled,73,10,2027-01-01T18:57:19+00:00
+2027-01-02T16:18:55+00:00,65,51141341,Open Game Master – Self hosted D&D server with AI dungeon master,https://opengamemaster.com/,illegalbyte2,82,64,2027-01-01T01:22:38+00:00
+2027-01-02T16:18:55+00:00,66,51158939,Public Domain Day 2027,https://publicdomainreview.org/blog/2027/01/public-domain-day-2027/,Kaibeezy,5,0,2027-01-02T11:30:28+00:00
+2027-01-02T16:18:55+00:00,67,51148392,Crusader Kings III and AI Use,https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/,atom058,120,160,2027-01-01T16:24:32+00:00
+2027-01-02T16:18:55+00:00,68,51114427,"Another jaguar spotted in Arizona, raising hope for species in US",https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91,1659447091,188,84,2026-12-30T04:35:53+00:00
+2027-01-02T16:18:55+00:00,69,51147543,Silicon Valley's obsession with AI looks a lot like religion (2024),https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/,kordlessagain,470,432,2027-01-01T15:04:49+00:00
+2027-01-02T16:18:55+00:00,70,51139625,Open Problems in History,https://historyproblems.com/about,whythismatters,237,65,2026-12-31T22:28:34+00:00
+2027-01-02T16:18:55+00:00,71,51139671,Tell HN: Opus 5.5 is aggressively checking licenses,,matt3210,902,658,2026-12-31T22:33:02+00:00
+2027-01-02T16:18:55+00:00,72,51130998,The Art of Spying,https://engelsbergideas.com/essays/the-art-of-spying/,jger15,58,0,2026-12-31T10:40:51+00:00
+2027-01-02T16:18:55+00:00,73,51147904,Italian Radio 1983: A technical discussion,https://nihilarity.com/reconstructing-rock-time/,nihilarity,42,9,2027-01-01T15:42:15+00:00
+2027-01-02T16:18:55+00:00,74,51148106,Show HN: Big Dill – Pickleball in the browser,https://playbigdill.com/,zhengmingw,57,20,2027-01-01T16:00:33+00:00
+2027-01-02T16:18:55+00:00,75,51147777,DINO.mp4: A tiny vision model compiled to H.264,https://github.com/dimentary/dino-mp4,reqo,93,6,2027-01-01T15:29:57+00:00
+2027-01-02T16:18:55+00:00,76,51127953,The Nth Country Experiment,https://en.wikipedia.org/wiki/Nth_Country_Experiment,Overfed1502,25,5,2026-12-31T02:48:44+00:00
+2027-01-02T16:18:55+00:00,77,51136895,Bliss lies on the other side of boredom,https://www.henrikkarlsson.xyz/p/boredom,saikatsg,242,62,2026-12-31T18:36:08+00:00
+2027-01-02T16:18:55+00:00,78,51151467,Fil-C's Legacy Capability Models,https://fil-c.org/legacy_capability_models,pizlonator,68,3,2027-01-01T20:03:12+00:00
+2027-01-02T16:18:55+00:00,79,51141224,Keeping SSH keys off my laptop,https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/,taubek,239,118,2027-01-01T01:13:03+00:00
+2027-01-02T16:18:55+00:00,80,51160174,Moloch Ex Machina,https://www.kasurian.com/moloch-ex-machina/,pashadelics,7,1,2027-01-02T14:08:07+00:00
+2027-01-02T16:18:55+00:00,81,51139122,Squid reveal a different evolutionary route to complex nervous systems,https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/,momentmaker,178,33,2026-12-31T21:37:17+00:00
+2027-01-02T16:18:55+00:00,82,51146010,How not to release historic source code (2024),https://www.os2museum.com/wp/how-not-to-release-historic-source-code/,michalpleban,118,27,2027-01-01T12:23:28+00:00
+2027-01-02T16:18:55+00:00,83,51153254,"Gandi.net outage, looks to be a security incident",https://status.gandi.net,zapu,42,20,2027-01-01T22:43:48+00:00
+2027-01-02T16:18:55+00:00,84,51137210,Optimus Gen 3 plays soccer [video],https://www.youtube.com/watch?v=QdqXwaX1sqg,holler,272,453,2026-12-31T19:00:02+00:00
+2027-01-02T16:18:55+00:00,85,51146651,Happy Super Prime 2027 New Year to All,https://t5k.org/curios/page.php?number_id=6053386,telesilla,60,6,2027-01-01T13:37:24+00:00
+2027-01-02T16:18:55+00:00,86,51148773,Show HN: mi1gba – Run Monkey Island 1 on a GBA,https://github.com/iamjackg/mi1gba,iamjackg,27,2,2027-01-01T16:56:17+00:00
+2027-01-02T16:18:55+00:00,87,51134890,Claude Sift Beacon Evidence,https://github.com/DavidBellamy/claude-sift-beacon-evidence,saaaaaam,971,623,2026-12-31T16:22:24+00:00
+2027-01-02T16:18:55+00:00,88,51137603,Humans will walk on the Moon again before HS2 is finished,https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished,speckx,160,265,2026-12-31T19:26:24+00:00
+2027-01-02T16:18:55+00:00,89,51158394,Human alignment is the real danger of AI,https://hunch.net/?p=13764073,Anon84,3,0,2027-01-02T10:08:24+00:00
+2027-01-02T16:18:55+00:00,90,51142435,We got a copy of a scammer's computer drive,https://techxplore.com/news/2026-12-scammer-revealed.html,the-mitr,61,19,2027-01-01T03:22:05+00:00
+2027-01-02T16:18:55+00:00,91,51133672,ChatGPT Desktop uploads local code with training and analytics off,https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass,ff00rr,1501,747,2026-12-31T15:01:25+00:00
+2027-01-02T16:18:55+00:00,92,51148930,"Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",https://github.com/calebj0seph/yonder,calebj0seph,29,5,2027-01-01T17:07:50+00:00
+2027-01-02T16:18:55+00:00,93,51110706,Analysing 2048 on a 3×3 board,https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/,Jimmc414,46,0,2026-12-29T21:53:56+00:00
+2027-01-02T16:18:55+00:00,94,51118325,Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor,https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html,frostbyte7,54,22,2026-12-30T12:55:45+00:00
+2027-01-02T16:18:55+00:00,95,51131787,Performance Prompts,https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html,mfrw,366,63,2026-12-31T12:15:39+00:00
+2027-01-02T16:18:55+00:00,96,51143406,Dow dumped record amount of likely cancer-causing toxin into Mississippi River,https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/,Jimmc414,623,229,2027-01-01T05:54:22+00:00
+2027-01-02T16:18:55+00:00,97,51159069,Teaching Novice Computing and Programming in the Agentic AI Era,https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/,nemoniac,48,50,2027-01-02T11:48:35+00:00
+2027-01-02T16:18:55+00:00,98,51128948,Espix: A small Unix-like operating system for the ESP32,https://github.com/RoanBrand/espix,sohkamyung,139,33,2026-12-31T05:17:39+00:00
+2027-01-02T16:18:55+00:00,99,51149357,SpaceX takes ownership of all inputs to Grok,https://twitter.com/Senerman/status/2138786177440219534,xqcgrek2,323,107,2027-01-01T17:37:41+00:00
+2027-01-02T16:18:55+00:00,100,51145206,"Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",https://github.com/ianchitdas/Cadence,anchit555,117,37,2027-01-01T10:46:35+00:00
