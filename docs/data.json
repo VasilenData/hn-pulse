@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:42:35+00:00",
+ "generated_at": "2027-01-02T06:25:52+00:00",
  "mart_daily_summary": [
   {
    "day": "2026-10-29",
@@ -455,20 +455,27 @@
    "distinct_stories": 190,
    "avg_score": 176.1,
    "avg_comments": 84.3
+  },
+  {
+   "day": "2027-01-02",
+   "snapshots": 1,
+   "distinct_stories": 99,
+   "avg_score": 190.3,
+   "avg_comments": 100.5
   }
  ],
  "mart_top_domains": [
   {
    "domain": "github.com",
-   "stories": 562,
-   "avg_peak_score": 155.0,
-   "total_comments": 34065
+   "stories": 561,
+   "avg_peak_score": 153.9,
+   "total_comments": 33415
   },
   {
    "domain": "twitter.com",
-   "stories": 162,
-   "avg_peak_score": 236.0,
-   "total_comments": 19434
+   "stories": 163,
+   "avg_peak_score": 234.9,
+   "total_comments": 19452
   },
   {
    "domain": "theguardian.com",
@@ -479,8 +486,8 @@
   {
    "domain": "nytimes.com",
    "stories": 74,
-   "avg_peak_score": 161.9,
-   "total_comments": 5936
+   "avg_peak_score": 160.5,
+   "total_comments": 5593
   },
   {
    "domain": "reuters.com",
@@ -491,14 +498,14 @@
   {
    "domain": "arxiv.org",
    "stories": 68,
-   "avg_peak_score": 90.4,
-   "total_comments": 2044
+   "avg_peak_score": 92.0,
+   "total_comments": 2054
   },
   {
    "domain": "youtube.com",
    "stories": 64,
-   "avg_peak_score": 86.0,
-   "total_comments": 3040
+   "avg_peak_score": 86.1,
+   "total_comments": 3054
   },
   {
    "domain": "arstechnica.com",
@@ -507,28 +514,28 @@
    "total_comments": 2896
   },
   {
+   "domain": "wsj.com",
+   "stories": 37,
+   "avg_peak_score": 87.6,
+   "total_comments": 3050
+  },
+  {
    "domain": "bbc.com",
    "stories": 37,
    "avg_peak_score": 66.1,
    "total_comments": 2236
   },
   {
+   "domain": "en.wikipedia.org",
+   "stories": 37,
+   "avg_peak_score": 35.8,
+   "total_comments": 430
+  },
+  {
    "domain": "openai.com",
    "stories": 36,
    "avg_peak_score": 349.2,
    "total_comments": 9041
-  },
-  {
-   "domain": "wsj.com",
-   "stories": 36,
-   "avg_peak_score": 88.9,
-   "total_comments": 3031
-  },
-  {
-   "domain": "en.wikipedia.org",
-   "stories": 36,
-   "avg_peak_score": 36.1,
-   "total_comments": 425
   },
   {
    "domain": "reddit.com",
@@ -539,7 +546,7 @@
   {
    "domain": "theregister.com",
    "stories": 35,
-   "avg_peak_score": 100.5,
+   "avg_peak_score": 100.7,
    "total_comments": 1933
   },
   {
@@ -552,38 +559,38 @@
  "mart_hourly_activity": [
   {
    "posted_hour_utc": 0,
-   "stories": 255,
-   "avg_peak_score": 134.0
+   "stories": 256,
+   "avg_peak_score": 133.8
   },
   {
    "posted_hour_utc": 1,
-   "stories": 216,
-   "avg_peak_score": 139.5
+   "stories": 220,
+   "avg_peak_score": 139.2
   },
   {
    "posted_hour_utc": 2,
-   "stories": 193,
-   "avg_peak_score": 155.0
+   "stories": 198,
+   "avg_peak_score": 152.9
   },
   {
    "posted_hour_utc": 3,
    "stories": 203,
-   "avg_peak_score": 121.4
+   "avg_peak_score": 121.6
   },
   {
    "posted_hour_utc": 4,
-   "stories": 187,
-   "avg_peak_score": 123.4
+   "stories": 192,
+   "avg_peak_score": 120.9
   },
   {
    "posted_hour_utc": 5,
-   "stories": 184,
-   "avg_peak_score": 117.3
+   "stories": 185,
+   "avg_peak_score": 116.8
   },
   {
    "posted_hour_utc": 6,
-   "stories": 121,
-   "avg_peak_score": 159.7
+   "stories": 122,
+   "avg_peak_score": 158.4
   },
   {
    "posted_hour_utc": 7,
@@ -592,18 +599,18 @@
   },
   {
    "posted_hour_utc": 8,
-   "stories": 139,
-   "avg_peak_score": 174.8
+   "stories": 140,
+   "avg_peak_score": 174.2
   },
   {
    "posted_hour_utc": 9,
    "stories": 150,
-   "avg_peak_score": 161.0
+   "avg_peak_score": 161.2
   },
   {
    "posted_hour_utc": 10,
    "stories": 165,
-   "avg_peak_score": 199.7
+   "avg_peak_score": 200.5
   },
   {
    "posted_hour_utc": 11,
@@ -613,364 +620,364 @@
   {
    "posted_hour_utc": 12,
    "stories": 243,
-   "avg_peak_score": 246.2
+   "avg_peak_score": 246.7
   },
   {
    "posted_hour_utc": 13,
    "stories": 292,
-   "avg_peak_score": 177.4
+   "avg_peak_score": 178.2
   },
   {
    "posted_hour_utc": 14,
    "stories": 438,
-   "avg_peak_score": 186.0
+   "avg_peak_score": 186.9
   },
   {
    "posted_hour_utc": 15,
    "stories": 475,
-   "avg_peak_score": 173.6
+   "avg_peak_score": 174.2
   },
   {
    "posted_hour_utc": 16,
    "stories": 436,
-   "avg_peak_score": 176.3
+   "avg_peak_score": 177.0
   },
   {
    "posted_hour_utc": 17,
    "stories": 466,
-   "avg_peak_score": 178.1
+   "avg_peak_score": 178.5
   },
   {
    "posted_hour_utc": 18,
-   "stories": 461,
+   "stories": 462,
    "avg_peak_score": 191.2
   },
   {
    "posted_hour_utc": 19,
    "stories": 424,
-   "avg_peak_score": 180.0
+   "avg_peak_score": 180.4
   },
   {
    "posted_hour_utc": 20,
    "stories": 424,
-   "avg_peak_score": 143.6
+   "avg_peak_score": 144.3
   },
   {
    "posted_hour_utc": 21,
-   "stories": 399,
-   "avg_peak_score": 153.5
+   "stories": 400,
+   "avg_peak_score": 153.3
   },
   {
    "posted_hour_utc": 22,
    "stories": 360,
-   "avg_peak_score": 117.1
+   "avg_peak_score": 117.6
   },
   {
    "posted_hour_utc": 23,
-   "stories": 287,
-   "avg_peak_score": 161.4
+   "stories": 290,
+   "avg_peak_score": 160.2
   }
  ],
  "mart_front_page_now": [
   {
    "rank": 1,
-   "story_id": 51148915,
-   "title": "TRELLIS.3",
-   "domain": "microsoft.github.io",
-   "score": 619,
-   "comments": 208,
-   "author": "lasajar",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51155532,
+   "title": "Stewart Brand has died",
+   "domain": "nytimes.com",
+   "score": 317,
+   "comments": 52,
+   "author": "loganfrederick",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 2,
-   "story_id": 51147014,
-   "title": "Ask HN: What tools are you using to avoid AI lock in?",
-   "domain": "news.ycombinator.com",
-   "score": 88,
-   "comments": 117,
-   "author": "newswangerd",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51156201,
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "domain": "ghost.hack.build",
+   "score": 73,
+   "comments": 20,
+   "author": "virgilvox",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 3,
-   "story_id": 51146566,
-   "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-   "domain": "ooopsie.dev",
-   "score": 127,
-   "comments": 87,
-   "author": "mattgodbolt",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51147014,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "domain": "news.ycombinator.com",
+   "score": 450,
+   "comments": 410,
+   "author": "newswangerd",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 4,
-   "story_id": 51151577,
-   "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-   "domain": "blog.archive.org",
-   "score": 117,
-   "comments": 30,
-   "author": "ChrisArchitect",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51154827,
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "domain": "simonwillison.net",
+   "score": 157,
+   "comments": 76,
+   "author": "simonw",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 5,
-   "story_id": 51152038,
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "domain": "arxiv.org",
-   "score": 91,
-   "comments": 22,
-   "author": "freelaptops",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51148915,
+   "title": "TRELLIS.3",
+   "domain": "microsoft.github.io",
+   "score": 763,
+   "comments": 243,
+   "author": "lasajar",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 6,
-   "story_id": 51147917,
-   "title": "What if the bottleneck is software demand, not supply?",
-   "domain": "codemanship.wordpress.com",
-   "score": 417,
-   "comments": 419,
-   "author": "lokicik",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51156396,
+   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+   "domain": "csb.gov",
+   "score": 19,
+   "comments": 6,
+   "author": "Jimmc414",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 7,
-   "story_id": 51153027,
-   "title": "Is there anything left in the dream of cold fusion?",
-   "domain": "quantamagazine.org",
-   "score": 33,
-   "comments": 25,
-   "author": "bcaulfield",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51122560,
+   "title": "3D printing: How we print our own server parts",
+   "domain": "hetzner.com",
+   "score": 26,
+   "comments": 9,
+   "author": "_____k",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 8,
-   "story_id": 51148809,
-   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-   "domain": "media.ccc.de",
-   "score": 30,
-   "comments": 0,
-   "author": "titusblair",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 9,
-   "story_id": 51146184,
-   "title": "localhost has automatic subdomains",
-   "domain": "charemza.name",
-   "score": 834,
-   "comments": 191,
-   "author": "michalc",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 10,
    "story_id": 51092557,
    "title": "Vim flaw allows Linux, macOS command execution when opening files",
    "domain": "github.com",
-   "score": 40,
-   "comments": 7,
+   "score": 202,
+   "comments": 53,
    "author": "wondersky",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 9,
+   "story_id": 51146566,
+   "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+   "domain": "ooopsie.dev",
+   "score": 212,
+   "comments": 101,
+   "author": "mattgodbolt",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 10,
+   "story_id": 51156718,
+   "title": "Stewart Brand Has Died",
+   "domain": "oldvcr.blogspot.com",
+   "score": 17,
+   "comments": 2,
+   "author": "notfried",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 11,
+   "story_id": 51151577,
+   "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+   "domain": "blog.archive.org",
+   "score": 205,
+   "comments": 67,
+   "author": "ChrisArchitect",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 12,
-   "story_id": 51150413,
-   "title": "Tell HN: Travis CI shutting down by July 2027",
-   "domain": "news.ycombinator.com",
-   "score": 284,
-   "comments": 78,
-   "author": "smsm42",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51147917,
+   "title": "What if the bottleneck is software demand, not supply?",
+   "domain": "codemanship.wordpress.com",
+   "score": 552,
+   "comments": 495,
+   "author": "lokicik",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 13,
-   "story_id": 51144935,
-   "title": "Ask HN: What hidden gems did you ship in 2026?",
-   "domain": "news.ycombinator.com",
-   "score": 41,
-   "comments": 88,
-   "author": "philbo",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51130128,
+   "title": "Turn your Mermaid architecture into claymotion",
+   "domain": "suvirbhargav.github.io",
+   "score": 75,
+   "comments": 7,
+   "author": "suvirb",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 14,
-   "story_id": 51142435,
-   "title": "We got a copy of a scammer's computer drive",
-   "domain": "techxplore.com",
-   "score": 29,
-   "comments": 8,
-   "author": "the-mitr",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51152038,
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "domain": "arxiv.org",
+   "score": 199,
+   "comments": 32,
+   "author": "freelaptops",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 15,
-   "story_id": 51147905,
-   "title": "The frustrations of Show HN in the AI age",
-   "domain": "timjansen.id",
-   "score": 260,
-   "comments": 166,
-   "author": "tjansen",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51155182,
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "domain": "petervijeh.com",
+   "score": 219,
+   "comments": 122,
+   "author": "p-s-v",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 16,
-   "story_id": 51147904,
-   "title": "Italian Radio 1983: A technical discussion",
-   "domain": "nihilarity.com",
-   "score": 27,
-   "comments": 3,
-   "author": "nihilarity",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 17,
-   "story_id": 51150548,
-   "title": "2026 Letter",
-   "domain": "danwang.co",
-   "score": 38,
-   "comments": 3,
-   "author": "tangled",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 18,
-   "story_id": 51152947,
-   "title": "Weirdstuff Warehouse Reopens",
-   "domain": "weirdstuff.com",
-   "score": 22,
-   "comments": 6,
-   "author": "bananaboy",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 19,
-   "story_id": 51148557,
-   "title": "Newer Claude seems more willing to implement user tracking",
-   "domain": "lesswrong.com",
-   "score": 236,
-   "comments": 82,
-   "author": "ModelForge",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 20,
-   "story_id": 51148415,
-   "title": "6K Monitors",
-   "domain": "etbe.coker.com.au",
-   "score": 33,
-   "comments": 35,
-   "author": "edward",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 21,
-   "story_id": 51149801,
-   "title": "Ask HN: Print magazines worth supporting?",
-   "domain": "news.ycombinator.com",
-   "score": 57,
-   "comments": 85,
-   "author": "hentrep",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 22,
-   "story_id": 51125096,
-   "title": "How to squeeze a ballet into 64KiB",
-   "domain": "arnaud-carre.github.io",
-   "score": 30,
-   "comments": 2,
-   "author": "zoenolan",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 23,
-   "story_id": 51147715,
-   "title": "BigTime \u2013 Characterizing Large Time Service Providers",
-   "domain": "dl.acm.org",
-   "score": 16,
-   "comments": 0,
-   "author": "Bender",
-   "snapshot_at": "2027-01-01T23:42:29"
-  },
-  {
-   "rank": 24,
    "story_id": 51146328,
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "domain": "news.ycombinator.com",
-   "score": 365,
-   "comments": 776,
+   "score": 494,
+   "comments": 989,
    "author": "DGAP",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
-   "rank": 25,
-   "story_id": 51151467,
-   "title": "Fil-C's Legacy Capability Models",
-   "domain": "fil-c.org",
-   "score": 52,
-   "comments": 2,
-   "author": "pizlonator",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "rank": 17,
+   "story_id": 51144935,
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "domain": "news.ycombinator.com",
+   "score": 141,
+   "comments": 317,
+   "author": "philbo",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 18,
+   "story_id": 51147905,
+   "title": "The frustrations of Show HN in the AI age",
+   "domain": "timjansen.id",
+   "score": 349,
+   "comments": 214,
+   "author": "tjansen",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 19,
+   "story_id": 51136885,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "domain": "river.ai",
+   "score": 1097,
+   "comments": 267,
+   "author": "jasondavies",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 20,
+   "story_id": 51130998,
+   "title": "The Art of Spying",
+   "domain": "engelsbergideas.com",
+   "score": 35,
+   "comments": 0,
+   "author": "jger15",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 21,
+   "story_id": 51150413,
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "domain": "news.ycombinator.com",
+   "score": 371,
+   "comments": 97,
+   "author": "smsm42",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 22,
+   "story_id": 51153027,
+   "title": "Is there anything left in the dream of cold fusion?",
+   "domain": "quantamagazine.org",
+   "score": 83,
+   "comments": 138,
+   "author": "bcaulfield",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 23,
+   "story_id": 51154626,
+   "title": "OpenAudible has been discontinued",
+   "domain": "openaudible.org",
+   "score": 64,
+   "comments": 31,
+   "author": "lousando",
+   "snapshot_at": "2027-01-02T06:25:45"
+  },
+  {
+   "rank": 24,
+   "story_id": 51148557,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "domain": "lesswrong.com",
+   "score": 289,
+   "comments": 105,
+   "author": "ModelForge",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 26,
-   "story_id": 51148479,
-   "title": "Chongqing on Cyberpunk 35mm",
-   "domain": "shellzine.net",
-   "score": 191,
-   "comments": 49,
-   "author": "zdw",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51149801,
+   "title": "Ask HN: Print magazines worth supporting?",
+   "domain": "news.ycombinator.com",
+   "score": 105,
+   "comments": 158,
+   "author": "hentrep",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 27,
-   "story_id": 51148106,
-   "title": "Show HN: Big Dill \u2013 Pickleball in the browser",
-   "domain": "playbigdill.com",
-   "score": 22,
-   "comments": 7,
-   "author": "zhengmingw",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51153896,
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "domain": "fredric-cover.me",
+   "score": 61,
+   "comments": 28,
+   "author": "fredric-cover",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 28,
-   "story_id": 51111830,
-   "title": "The Bell: A Muon Detecting Christmas Ornament",
-   "domain": "github.com",
-   "score": 119,
-   "comments": 17,
-   "author": "mottiden",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51148809,
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "domain": "media.ccc.de",
+   "score": 78,
+   "comments": 7,
+   "author": "titusblair",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 29,
-   "story_id": 51148101,
-   "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
-   "domain": "wsj.com",
-   "score": 19,
-   "comments": 8,
-   "author": "vunderba",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51152947,
+   "title": "Weirdstuff Warehouse Reopens",
+   "domain": "weirdstuff.com",
+   "score": 68,
+   "comments": 22,
+   "author": "bananaboy",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 30,
-   "story_id": 51147592,
-   "title": "Public Domain Day 2027 in Literature",
-   "domain": "standardebooks.org",
-   "score": 168,
-   "comments": 31,
-   "author": "contact9879",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51156393,
+   "title": "How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
+   "domain": "nist.gov",
+   "score": 9,
+   "comments": 5,
+   "author": "Jimmc414",
+   "snapshot_at": "2027-01-02T06:25:45"
   },
   {
    "rank": 31,
-   "story_id": 51146651,
-   "title": "Happy Super Prime 2027 New Year to All",
-   "domain": "t5k.org",
-   "score": 44,
-   "comments": 4,
-   "author": "telesilla",
-   "snapshot_at": "2027-01-01T23:42:29"
+   "story_id": 51148415,
+   "title": "6K Monitors",
+   "domain": "etbe.coker.com.au",
+   "score": 93,
+   "comments": 124,
+   "author": "edward",
+   "snapshot_at": "2027-01-02T06:25:45"
   }
  ],
  "quality": {
@@ -987,10 +994,10 @@
   "contracts_enforced": 6,
   "models_total": 6,
   "rows": {
-   "stg_snapshots": 21131,
-   "fct_stories": 6849
+   "stg_snapshots": 21230,
+   "fct_stories": 6872
   },
-  "newest_snapshot_at": "2027-01-01T23:42:29+00:00",
+  "newest_snapshot_at": "2027-01-02T06:25:45+00:00",
   "newest_snapshot_age_hours": 0.0
  }
 }
